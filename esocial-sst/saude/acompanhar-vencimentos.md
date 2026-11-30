@@ -51,9 +51,11 @@ Filtre por **Situação**, **Unidade** ou **Nome ou matrícula**. Cada colaborad
 {% endstep %}
 
 {% step %}
-### Emita o ASO
+### Gere os ASOs periódicos
 
-Para quem está vencido ou a vencer, [emita o ASO periódico](emitir-aso.md).
+Marque os colaboradores, ou deixe sem marcar para usar o filtro da tela (sem filtro, os vencidos). Clique em **Gerar ASOs periódicos**. Em **Gerar ASOs periódicos?**, informe a **Data do ASO** e clique em **Gerar**. Até 200 por vez.
+
+O resultado mostra quantos ASOs foram criados em rascunho e, em **Ficaram de fora**, quem não entrou e por quê. Clique em **Abrir os ASOs** para completar o médico e os resultados de cada um, ou em **Gerar os próximos**, se restarem mais. Veja [Emitir um ASO](emitir-aso.md).
 {% endstep %}
 {% endstepper %}
 
@@ -64,6 +66,22 @@ Para quem está vencido ou a vencer, [emita o ASO periódico](emitir-aso.md).
 <summary>Aparece "Sem GHE" ou "GHE sem matriz de exames".</summary>
 
 Use **Abrir o colaborador** para incluí-lo num GHE, ou **Montar a matriz** para montar a do GHE.
+
+</details>
+
+<details>
+
+<summary>Quem não pode ser marcado?</summary>
+
+Quem está sem GHE ou com o GHE sem matriz de exames. Quem já tem um ASO periódico em rascunho fica de fora da geração.
+
+</details>
+
+<details>
+
+<summary>Como tiro a lista para fora?</summary>
+
+Clique em **Exportar Excel** ou **Exportar PDF**.
 
 </details>
 

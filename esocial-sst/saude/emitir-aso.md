@@ -78,6 +78,22 @@ Escolha o **Resultado**: Apto ou Inapto. Clique em **Salvar rascunho** e depois 
 
 <details>
 
+<summary>Preciso criar os periódicos um a um?</summary>
+
+Não. Em **Vencimentos**, use **Gerar ASOs periódicos** para criar vários de uma vez. Veja [Acompanhar os vencimentos](acompanhar-vencimentos.md).
+
+</details>
+
+<details>
+
+<summary>Como exporto a lista de ASOs?</summary>
+
+Em **ASOs**, filtre (inclusive pela **Data do ASO**, de uma data a outra) e clique em **Exportar Excel** ou **Exportar PDF**.
+
+</details>
+
+<details>
+
 <summary>Aparece que os GHEs não têm matriz de exames.</summary>
 
 Inclua os exames à mão ou [monte a matriz](montar-matriz-exames.md).
