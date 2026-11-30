@@ -87,7 +87,7 @@ Clique em **Publicar versão** (com o número da versão). Só a versão publica
       "nome": "Demandas no trabalho",
       "sentido": "maior_pior",
       "faixas": { "favoravel_ate": 33.3, "desfavoravel_desde": 66.7 },
-      "fatores": [],
+      "fatores": ["Excesso de demandas no trabalho (sobrecarga)"],
       "itens": [
         { "codigo": "D1", "texto": "Seu trabalho acumula?", "escala": "freq5", "invertido": false }
       ]
@@ -99,7 +99,7 @@ Clique em **Publicar versão** (com o número da versão). Só a versão publica
 * **escalas:** as opções de resposta. O menor valor vira 0 e o maior vira 100.
 * **sentido:** `maior_pior` (ex.: exigências) ou `maior_melhor` (ex.: apoio da chefia).
 * **faixas:** onde termina o favorável e começa o desfavorável, de 0 a 100.
-* **fatores:** deixe vazio e marque os fatores do Guia na tela, depois de colar.
+* **fatores:** os fatores do Guia que a dimensão mede, pelo nome, igual à lista **Fatores do Guia do MTE** do editor. Acento e maiúscula não fazem diferença. O nome que não bater fica de fora: marque na tela depois de colar.
 * **itens:** as perguntas. `escala` é a `chave` de uma escala; `invertido` vale `true` na pergunta escrita ao contrário.
 
 Limites: de 1 a 10 escalas, de 1 a 40 dimensões e até 200 perguntas.
@@ -112,6 +112,7 @@ Limites: de 1 a 10 escalas, de 1 a 40 dimensões e até 200 perguntas.
 | "Publique o questionário antes de usar numa campanha." | Publique o rascunho. |
 | "Não há rascunho para publicar." | Faça uma mudança no conteúdo antes de publicar. |
 | "O texto não é um JSON com escalas e dimensoes." | Confira o texto colado com o formato acima. |
+| "Fatores não encontrados, que ficam de fora: .... Marque na tela depois de colar." | Corrija o nome no texto ou marque o fator na tela. |
 
 ## Dúvidas comuns
 
