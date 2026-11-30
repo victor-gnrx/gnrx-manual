@@ -55,6 +55,7 @@
 
 ## APR
 
+* [Ajustar um modelo de APR ou PT](configuracoes/ajustar-modelo.md)
 * [Fazer uma APR](apr/fazer-apr.md)
 
 ## Permissões de Trabalho
@@ -68,7 +69,6 @@
 
 ## Configurações
 
-* [Ajustar um modelo de APR ou PT](configuracoes/ajustar-modelo.md)
 * [Ajustar o bloqueio e a validade](configuracoes/bloqueio-e-validade.md)
 * [Definir os treinamentos exigidos](configuracoes/treinamentos-exigidos.md)
 * [Turnos](estruturas/turnos/README.md)

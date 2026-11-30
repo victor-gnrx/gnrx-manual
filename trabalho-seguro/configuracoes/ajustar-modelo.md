@@ -35,15 +35,23 @@ layout:
 {% step %}
 ### Copie o modelo
 
-Clique em **Configurações › Modelos**. Os modelos da GNRx não mudam: clique em **Copiar para a empresa**. Para um modelo do zero, clique em **Novo modelo**.
+Clique em **APR › Modelos de APR** ou em **Permissões de Trabalho › Modelos de PT**. Os modelos da GNRx não mudam: clique em **Copiar para a empresa**. Para um modelo do zero, clique em **Novo modelo**.
 
 <figure><img src="../.gitbook/assets/ts-modelos-01.png" alt="Lista de modelos com Copiar para a empresa e Já copiado: abrir cópia"><figcaption><p>Modelos</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Ajuste os itens
+### Informe as normas
 
-Para cada item, escolha o **Tipo** entre os 11 do checklist: conformidade, informação, texto, texto longo, número, data, hora, data e hora, única opção, múltiplas opções e imagem. Marque **Obrigatório** se precisar.
+Em normas, digite a norma e tecle Enter. Só o número já vira a NR (35 vira NR-35). A NR da atividade aparece como sugestão.
+{% endstep %}
+
+{% step %}
+### Inclua e ajuste os itens
+
+Clique em **Item nesta seção** ou em **Adicionar item**, no fim. Na janela **Novo item**, escolha o **Tipo** entre os 11 do checklist: conformidade, informação, texto, texto longo, número, data, hora, data e hora, única opção, múltiplas opções e imagem. Marque **Obrigatório** se precisar. Clique em **Incluir item**.
+
+Para mudar um item, use os ícones da linha: Editar, Subir, Descer e Excluir. Ao editar, a janela é **Editar item ...** e o botão é **Aplicar**.
 {% endstep %}
 
 {% step %}
