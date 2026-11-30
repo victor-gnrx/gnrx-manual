@@ -68,7 +68,7 @@ Em **Emissão automática**, o interruptor **Emitir a OS automaticamente (na adm
 Clique em **Salvar**. As próximas OS já saem assim.
 
 {% hint style="warning" %}
-A emissão automática só começa depois que a configuração for salva uma vez. Enquanto isso, aparece "Ainda não salva: a emissão automática só começa depois que a configuração for salva uma vez. Confira e salve.", e o **Salvar** fica liberado mesmo sem mudança.
+A emissão automática só começa depois que a configuração for salva uma vez. Enquanto isso, aparece "Ainda não salva: a emissão automática só começa depois que a configuração for salva uma vez. Confira e salve.", e o **Salvar** fica liberado mesmo sem mudança. O painel também avisa, com o link **Abrir a configuração**.
 {% endhint %}
 {% endstep %}
 {% endstepper %}

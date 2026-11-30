@@ -58,6 +58,14 @@ Clique em **Registrar ciência**. Escolha **Escrita** (o colaborador assina na t
 
 <details>
 
+<summary>Como vejo as OS sem ciência há muito tempo?</summary>
+
+No painel, **Aguardando ciência** mostra quantas estão há mais de 30 dias, e aparece o aviso "... OS aguardam a ciência há mais de 30 dias.". Colha a ciência delas primeiro.
+
+</details>
+
+<details>
+
 <summary>Emiti a OS errada.</summary>
 
 Enquanto ela aguarda a ciência, clique em **Cancelar OS** e informe o motivo. O colaborador volta a ficar pendente.

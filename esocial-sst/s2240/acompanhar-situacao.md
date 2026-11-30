@@ -53,7 +53,7 @@ Cada colaborador aparece como **Em dia**, **Sem S-2240**, **Condições mudaram*
 {% step %}
 ### Corrija o que falta
 
-O impedimento que se repete aparece uma vez só, no topo, em **O que mais impede o envio nesta página:**, com quantos colaboradores ele pega e o link para corrigir. Na linha do colaborador fica "... impedimentos comuns (no topo da lista)". Os outros aparecem em vermelho na linha, com o link: **Abrir o colaborador**, **Abrir a unidade**, **Abrir a configuração**, **Abrir o inventário** ou **Abrir o GHE**. Nos impedimentos de medição, o link abre direto o inventário ou o GHE certo. Corrija e volte à lista.
+O impedimento que se repete aparece uma vez só, no topo, em **O que mais impede o envio:**, com quantos colaboradores ele pega em todas as páginas do filtro e o link para corrigir. Na linha do colaborador fica "... impedimentos comuns (no topo da lista)". Os outros aparecem em vermelho na linha. Os links levam a **Abrir as unidades** (CNPJ), **Abrir os colaboradores** (CPF, matrícula, setor, GHE), **Abrir a configuração**, **Abrir o inventário** ou **Abrir o GHE** (medição). Nos impedimentos de medição, o link abre direto o inventário ou o GHE certo. Corrija e volte à lista.
 {% endstep %}
 {% endstepper %}
 
