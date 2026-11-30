@@ -1,5 +1,5 @@
 ---
-description: "Defina o texto da OS, o PGR de referência e a reemissão automática."
+description: "Defina o texto da OS, o PGR de referência e a emissão automática."
 icon: gear
 layout:
   width: default
@@ -23,7 +23,7 @@ layout:
 
 # Configurar a Ordem de Serviço
 
-**Para que serve:** definir o texto que vai em toda OS, citar o PGR da empresa (mesmo feito fora do GNRx) e, com o GRO / PGR, emitir as OS sozinho ao publicar o inventário.
+**Para que serve:** definir o texto que vai em toda OS, citar o PGR da empresa (mesmo feito fora do GNRx) e deixar a GNRx emitir as OS sozinha.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de alterar o texto padrão, a reemissão automática e o PGR de referência da OS.
@@ -57,9 +57,9 @@ Em **Texto da OS**, ligue **Texto próprio da empresa** e escreva o texto, com a
 {% endstep %}
 
 {% step %}
-### Ligue a emissão automática, se tiver o GRO
+### Confira a emissão automática
 
-Na seção **Com o GRO**, ligue **Emitir sozinha ao publicar o inventário**: ao publicar, o GNRx emite a OS de quem ficou pendente na unidade. Sem o módulo GRO / PGR, essa seção não aparece.
+A emissão automática vem ligada e vale com ou sem o GRO / PGR. De hora em hora, a GNRx emite sozinha a OS do colaborador admitido e de quem mudou de cargo, de GHE ou de riscos. Com o GRO, ela também emite quando sai uma versão nova do inventário. Desligada, a emissão é só pelo botão, em **Ordens de Serviço**.
 {% endstep %}
 
 {% step %}
@@ -76,6 +76,14 @@ Clique em **Salvar**. As próximas OS já saem assim.
 <summary>A data do PGR pode ser futura?</summary>
 
 Não. Use a data em que o PGR foi emitido.
+
+</details>
+
+<details>
+
+<summary>Quem fica de fora da emissão automática?</summary>
+
+Quem está sem GHE. Ele aparece na situação da OS até ser incluído num GHE.
 
 </details>
 

@@ -71,6 +71,14 @@ Só se você pedir. Clique em **Usar a matriz nova**. As linhas fora da matriz n
 
 <details>
 
+<summary>O painel mostra "Revisar após acidente".</summary>
+
+A unidade teve acidente ou doença do trabalho depois da publicação do inventário, inclusive pela CAT direta do eSocial SST. A NR-1 (item 1.5.4.4.6) manda rever a avaliação de riscos. Abra a revisão: o aviso aparece como em andamento e some quando a nova versão é publicada.
+
+</details>
+
+<details>
+
 <summary>A OS dos colaboradores muda?</summary>
 
 Com a Ordem de Serviço do Trabalho Seguro, sim. Quando a versão nova é publicada, a OS de cada um fica pendente para reemitir.

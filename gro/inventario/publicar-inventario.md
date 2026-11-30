@@ -74,7 +74,7 @@ Clique em **Publicar**. Aparece **Inventário publicado** com o resumo: ações 
 
 <summary>O que o GNRx faz ao publicar?</summary>
 
-Cria uma ação para cada medida proposta. Inclui nos GHEs os riscos, os EPIs implantados e os treinamentos. Com a Ordem de Serviço do Trabalho Seguro e **Emitir sozinha ao publicar o inventário** ligado, emite a OS de quem ficou pendente. Ele só acrescenta: nunca apaga o que já estava no GHE.
+Cria uma ação para cada medida proposta. Inclui nos GHEs os riscos, os EPIs implantados e os treinamentos. Com a Ordem de Serviço do Trabalho Seguro e a emissão automática ligada, emite a OS de quem ficou pendente. Ele só acrescenta: nunca apaga o que já estava no GHE.
 
 </details>
 

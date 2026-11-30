@@ -83,6 +83,14 @@ Porque os riscos vieram do cadastro do GHE, que não avalia o risco. Com o módu
 
 <details>
 
+<summary>Preciso emitir sempre pelo botão?</summary>
+
+Não. Com a emissão automática ligada (o padrão), a GNRx emite sozinha, de hora em hora, a OS de quem foi admitido ou mudou de cargo, GHE ou riscos. O botão serve para emitir na hora. Veja [Configurar a Ordem de Serviço](../configuracoes/configurar-os.md).
+
+</details>
+
+<details>
+
 <summary>E a OS antiga?</summary>
 
 Fica como substituída, na aba **Emitidas**. Cada colaborador tem uma OS valendo.
