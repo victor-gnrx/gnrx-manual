@@ -26,7 +26,7 @@ layout:
 **Para que serve:** reunir num módulo a análise de risco da tarefa (APR), a liberação do trabalho de risco (Permissão de Trabalho, inclusive a PET) e a Ordem de Serviço da NR-1 de cada colaborador.
 
 {% hint style="info" %}
-O Trabalho Seguro é um módulo com três funcionalidades. A empresa contrata as que quiser, e cada usuário é liberado em cada uma. No menu, **Trabalho Seguro** mostra só os grupos das funcionalidades liberadas: **APR**, **Permissões de Trabalho** e **Ordem de Serviço**. O painel mostra só os blocos delas. No bloco **Ordem de Serviço**, veja **Pendentes** (precisam de OS nova), **Aguardando ciência**, **Cientes** e **Emitidas** nos últimos 30 dias, e clique em **Emitir as OS**. Em tela menor, o menu mostra só os ícones: passe o mouse para ver o nome.
+O Trabalho Seguro é um módulo com três funcionalidades. A empresa contrata as que quiser, e cada usuário é liberado em cada uma. No menu, **Trabalho Seguro** mostra só os grupos das funcionalidades liberadas: **APR**, **Permissões de Trabalho** e **Ordem de Serviço**. O painel mostra só os blocos delas. No bloco **Ordem de Serviço**, veja **Pendentes** (precisam de OS nova), **Aguardando ciência**, **Cientes** e **Emitidas** nos últimos 30 dias, e clique em **Emitir as OS**. Em notebook, o menu usa os nomes curtos **APR**, **PT** e **OS**; em tela pequena, só os ícones. Passe o mouse para ver o nome completo.
 {% endhint %}
 
 ## As três funcionalidades
