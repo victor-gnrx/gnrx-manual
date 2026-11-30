@@ -1,0 +1,89 @@
+---
+description: "Informe a data de início, as declarações de EPC e EPI e os responsáveis pelos registros ambientais."
+icon: gear
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+---
+
+# Configurar o eSocial SST
+
+**Para que serve:** informar o que vale para todos os S-2240 da empresa: a data de início dos eventos de SST, as declarações de EPC e EPI e os responsáveis pelos registros ambientais.
+
+{% hint style="info" %}
+**Quem pode fazer:** Gestor ou Administrador, com a permissão de alterar a obrigatoriedade, as declarações de EPC/EPI e os responsáveis do eSocial SST.
+{% endhint %}
+
+## Antes de começar
+
+* Tenha o nome, o CPF e o número no conselho (CREA, CRM ou outro) de cada responsável pelos registros ambientais.
+
+## Passo a passo
+
+{% stepper %}
+{% step %}
+### Abra a configuração
+
+No módulo eSocial SST, abra a **Configuração do eSocial SST**.
+
+<figure><img src="../.gitbook/assets/esst-configuracao-01.png" alt="Configuração do eSocial SST com a data, as declarações e os responsáveis"><figcaption><p>Configuração do eSocial SST</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Informe a data de início
+
+Informe a data em que a empresa passou a enviar os eventos de SST ao eSocial, conforme o grupo dela. Nenhum S-2240 começa antes dessa data.
+{% endstep %}
+
+{% step %}
+### Declare EPC e EPI
+
+Declare se os EPCs são eficazes e se os EPIs são eficazes. Declare também se a empresa cumpre os requisitos da NR-6: medida de proteção, condição de funcionamento, uso ininterrupto, validade, troca periódica e higienização. Uma resposta vale para todos.
+{% endstep %}
+
+{% step %}
+### Cadastre os responsáveis
+
+Inclua cada responsável pelos registros ambientais: nome, CPF, conselho (CREA, CRM ou outro, com a sigla), número e UF. Sem responsável, nenhum S-2240 sai.
+{% endstep %}
+
+{% step %}
+### Salve
+
+Salve. Aparece "Configuração do eSocial SST salva".
+{% endstep %}
+{% endstepper %}
+
+## Deu errado?
+
+| Mensagem na tela | O que fazer |
+| --- | --- |
+| "A obrigatoriedade dos eventos de SST começou entre 13/10/2021 e hoje: confira a data do grupo da empresa." | Corrija a data. |
+| "Responsável repetido (mesmo CPF)." | Tire o responsável duplicado. |
+| "CPF inválido do responsável ...." | Corrija o CPF. |
+| "UF inválida do órgão de classe de ...." | Corrija a UF do conselho. |
+
+## Dúvidas comuns
+
+<details>
+
+<summary>Preciso declarar EPC e EPI mesmo sem usar?</summary>
+
+O eSocial só pede quando há EPC implementado ou EPI utilizado. Mas, sem a declaração, o colaborador que precisa dela fica com impedimento.
+
+</details>
