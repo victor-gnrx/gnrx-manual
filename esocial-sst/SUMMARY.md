@@ -60,6 +60,16 @@
 * [Transmitir o S-2240 pela GNRx](s2240/transmitir.md)
 * [Baixar o XML e informar o recibo](s2240/baixar-xml.md)
 
+## CAT e afastamento
+
+* [Abrir uma CAT direta](cats/abrir-cat-direta.md)
+* [Acompanhar as CATs pendentes](cats/acompanhar-cats.md)
+* [Preencher e enviar a CAT](cats/preencher-e-enviar-cat.md)
+
+## Eventos
+
+* [Ver o painel de eventos do eSocial](eventos/painel-de-eventos.md)
+
 ## Configurações
 
 * [Configurar o eSocial SST](configuracoes/configurar-esocial-sst.md)

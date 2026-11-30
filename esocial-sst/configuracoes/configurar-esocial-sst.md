@@ -23,7 +23,7 @@ layout:
 
 # Configurar o eSocial SST
 
-**Para que serve:** informar o que vale para todos os S-2240 da empresa: a data de início dos eventos de SST, as declarações de EPC e EPI e os responsáveis pelos registros ambientais.
+**Para que serve:** informar o que vale para todos os S-2240 da empresa: a data de início dos eventos de SST, as declarações de EPC e EPI, os responsáveis pelos registros ambientais e o envio automático.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de alterar a obrigatoriedade, as declarações de EPC/EPI e os responsáveis do eSocial SST.
@@ -63,6 +63,12 @@ Em **Responsáveis pelos registros ambientais**, clique em **Responsável**. Pre
 {% endstep %}
 
 {% step %}
+### Ligue o envio automático, se quiser
+
+Ligue o envio automático para a GNRx transmitir sozinha, uma vez por dia a partir das 6h, o S-2240 de quem está pendente e sem impedimento, até 200 por dia. Ele usa o certificado A1 de **Configurações › Empregador e certificado**. Vem desligado.
+{% endstep %}
+
+{% step %}
 ### Salve
 
 Salve. Aparece "Configuração do eSocial SST salva".
@@ -79,6 +85,14 @@ Salve. Aparece "Configuração do eSocial SST salva".
 | "UF inválida do órgão de classe de ...." | Corrija a UF do conselho. |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>A CAT também vai no envio automático?</summary>
+
+Não. A CAT e o afastamento são casos concretos: alguém confere antes de enviar.
+
+</details>
 
 <details>
 
