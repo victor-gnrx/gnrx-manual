@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Registre o afastamento
 
-Abra a CAT em **Eventos › CATs**. No fim, em **Afastamento e eSocial (S-2230)**, clique em **Registrar afastamento**. Informe o **Primeiro dia afastado**, o **Retorno previsto**, se foi **Acidente de trânsito** e a **Observação**. Clique em **Registrar**.
+Abra a CAT em **Eventos › CATs**. No fim, em **Afastamento e eSocial (S-2230)**, clique em **Registrar afastamento**. Informe o **Primeiro dia afastado**, o **Retorno previsto**, **Acidente de trânsito?** (ou **Não foi de trânsito**) e a **Observação**. Clique em **Registrar**.
 
 <figure><img src="../.gitbook/assets/esst-afastamento-01.png" alt="Seção Afastamento e eSocial com o botão Registrar afastamento"><figcaption><p>Afastamento e eSocial (S-2230)</p></figcaption></figure>
 {% endstep %}
@@ -63,7 +63,7 @@ Quando a pessoa voltar, clique em **Registrar retorno** e informe o **Primeiro d
 
 <summary>Onde vejo os afastamentos enviados?</summary>
 
-Em **Eventos › Afastamentos**, com a situação e o retorno do eSocial. Para registrar um novo, abra a CAT do acidente.
+Em **Eventos › Afastamentos**, com a situação e o retorno do eSocial. Clique num deles para abrir **Afastamento de ...**, onde você envia o início, registra o retorno e envia o término. Para registrar um afastamento novo, abra a CAT do acidente.
 
 </details>
 
