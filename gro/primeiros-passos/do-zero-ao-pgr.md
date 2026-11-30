@@ -87,7 +87,7 @@ Cada medida proposta virou uma ação em **Plano de ação**: complete o 5W2H e 
 {% endstepper %}
 
 {% hint style="info" %}
-Com o módulo Ordem de Serviço, a OS de cada colaborador sai deste inventário. Depois de publicar, clique em **Ver OS pendentes** e emita. A emissão e a ciência estão no manual do módulo Ordem de Serviço.
+Com a Ordem de Serviço do Trabalho Seguro, a OS de cada colaborador sai deste inventário. Depois de publicar, clique em **Ver OS pendentes** e emita. A emissão e a ciência estão no manual do Trabalho Seguro, em Ordem de Serviço.
 {% endhint %}
 
 ## Dúvidas comuns

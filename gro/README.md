@@ -29,7 +29,7 @@ layout:
 O GRO / PGR é um módulo. Ele aparece no seletor de módulos. O menu tem **Estruturas**, **Gerenciamento de riscos** (Inventário de riscos, Caracterização, Plano de ação e Modelo do PGR) e **Configurações**.
 {% endhint %}
 
-O inventário é a base de tudo. Ele usa o que já está cadastrado nas unidades, nos GHEs e nos cargos. Quando você publica, o GNRx devolve aos GHEs os riscos, os EPIs e os treinamentos, e cria as ações do plano. Com o módulo Ordem de Serviço, a OS de cada colaborador sai do inventário publicado.
+O inventário é a base de tudo. Ele usa o que já está cadastrado nas unidades, nos GHEs e nos cargos. Quando você publica, o GNRx devolve aos GHEs os riscos, os EPIs e os treinamentos, e cria as ações do plano. Com a Ordem de Serviço do Trabalho Seguro, a OS de cada colaborador sai do inventário publicado.
 
 ## Comece por aqui
 

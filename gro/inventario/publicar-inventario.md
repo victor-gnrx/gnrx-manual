@@ -53,7 +53,7 @@ Se algo impedir, aparece o quadro **Para publicar:** com o que falta.
 {% step %}
 ### Publique
 
-Clique em **Publicar**. Aparece **Inventário publicado** com o resumo: ações criadas no plano, riscos, EPIs e treinamentos incluídos nos GHEs e, com o módulo Ordem de Serviço, as OS emitidas.
+Clique em **Publicar**. Aparece **Inventário publicado** com o resumo: ações criadas no plano, riscos, EPIs e treinamentos incluídos nos GHEs e, com a Ordem de Serviço do Trabalho Seguro, as OS emitidas.
 
 <figure><img src="../.gitbook/assets/gro-publicar-02.png" alt="Janela Inventário publicado com o resumo do que foi criado"><figcaption><p>Inventário publicado</p></figcaption></figure>
 {% endstep %}
@@ -74,7 +74,7 @@ Clique em **Publicar**. Aparece **Inventário publicado** com o resumo: ações 
 
 <summary>O que o GNRx faz ao publicar?</summary>
 
-Cria uma ação para cada medida proposta. Inclui nos GHEs os riscos, os EPIs implantados e os treinamentos. Com o módulo Ordem de Serviço e **Emitir sozinha ao publicar o inventário** ligado, emite a OS de quem ficou pendente. Ele só acrescenta: nunca apaga o que já estava no GHE.
+Cria uma ação para cada medida proposta. Inclui nos GHEs os riscos, os EPIs implantados e os treinamentos. Com a Ordem de Serviço do Trabalho Seguro e **Emitir sozinha ao publicar o inventário** ligado, emite a OS de quem ficou pendente. Ele só acrescenta: nunca apaga o que já estava no GHE.
 
 </details>
 
