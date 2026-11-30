@@ -62,6 +62,10 @@
 * [Acompanhar a adesão](campanhas/acompanhar-adesao.md)
 * [Ver o resultado do questionário](campanhas/ver-resultado.md)
 * [Registrar um levantamento qualitativo](avaliacoes/registrar-levantamento.md)
+* [Fazer a análise técnica dos fatores](avaliacoes/analisar-fatores.md)
+* [Levar os fatores ao inventário](avaliacoes/levar-ao-inventario.md)
+* [Criar o plano de ação psicossocial](avaliacoes/plano-de-acao.md)
+* [Registrar a participação dos trabalhadores](avaliacoes/registrar-participacao.md)
 * [Concluir uma avaliação](avaliacoes/concluir-avaliacao.md)
 * [Responder a pesquisa (trabalhador)](campanhas/responder-pesquisa.md)
 

@@ -78,12 +78,30 @@ Acompanhe a adesão, encerre a campanha e veja o resultado por grupo. Veja [Acom
 {% endstep %}
 
 {% step %}
-### Conclua a avaliação
+### Analise cada fator
 
-Veja [Concluir uma avaliação](../avaliacoes/concluir-avaliacao.md).
+O responsável técnico decide, por fator e grupo, se o risco está presente ou não identificado, com justificativa. Veja [Fazer a análise técnica](../avaliacoes/analisar-fatores.md).
+
+<figure><img src="../.gitbook/assets/psico-analise-01.png" alt="Grade de fatores por grupo com as evidências e os indicadores da unidade"><figcaption><p>Análise técnica</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Leve ao inventário e monte o plano
+
+Leve os fatores presentes ao inventário do GRO ou aos riscos do GHE. Crie as ações por fator e grupo. Veja [Levar ao inventário](../avaliacoes/levar-ao-inventario.md) e [Criar o plano de ação](../avaliacoes/plano-de-acao.md).
+
+<figure><img src="../.gitbook/assets/psico-plano-01.png" alt="Plano de ação com as ações por fator e grupo"><figcaption><p>Plano de ação</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Registre a participação e conclua
+
+Registre a consulta ou a devolutiva aos trabalhadores e conclua a avaliação. Veja [Registrar a participação](../avaliacoes/registrar-participacao.md) e [Concluir uma avaliação](../avaliacoes/concluir-avaliacao.md).
+
+<figure><img src="../.gitbook/assets/psico-participacao-01.png" alt="Registro de participação com o tipo, a data e o número de participantes"><figcaption><p>Participação</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
 {% hint style="info" %}
-Em breve: a análise técnica por fator, o plano de ação e a AEP psicossocial em PDF.
+Em breve: a AEP psicossocial em PDF e em Word.
 {% endhint %}

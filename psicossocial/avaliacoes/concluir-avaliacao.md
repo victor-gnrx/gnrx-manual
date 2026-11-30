@@ -32,6 +32,7 @@ layout:
 ## Antes de começar
 
 * Registre pelo menos um método: um questionário encerrado ou um [levantamento](registrar-levantamento.md).
+* Faça a [análise técnica](analisar-fatores.md) dos fatores.
 * Encerre ou cancele as campanhas abertas.
 
 ## Passo a passo
@@ -59,8 +60,17 @@ Conclua a avaliação.
 | "Encerre ou cancele as campanhas abertas e em rascunho antes de concluir." | [Encerre a campanha](../campanhas/acompanhar-adesao.md) ou cancele. |
 | "Registre pelo menos um método (questionário encerrado ou levantamento) antes de concluir." | Encerre o questionário ou registre um levantamento. |
 | "Informe o responsável técnico antes de concluir." | Edite a avaliação e informe o responsável. |
+| "Registre a análise técnica dos fatores antes de concluir (o questionário sozinho não basta, pelo MTE)." | Faça a [análise técnica](analisar-fatores.md). |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>O plano e a participação continuam depois de concluir?</summary>
+
+Sim. Você segue acompanhando as ações e pode registrar a devolutiva depois.
+
+</details>
 
 <details>
 
