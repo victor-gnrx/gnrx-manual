@@ -53,13 +53,13 @@ Veja a lista de quem ainda não respondeu e lembre essas pessoas. A lista diz **
 {% step %}
 ### Gere código novo, se preciso
 
-Para quem perdeu o código, gere um novo. O anterior deixa de valer.
+Para quem perdeu o código, clique em **Gerar código novo**. O anterior deixa de valer.
 {% endstep %}
 
 {% step %}
 ### Encerre
 
-No fim do período, encerre a campanha. O resultado só aparece depois disso.
+No fim do período, clique em **Encerrar**. O resultado só aparece depois disso.
 {% endstep %}
 {% endstepper %}
 

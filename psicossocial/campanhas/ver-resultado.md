@@ -47,7 +47,7 @@ Na campanha encerrada, abra o resultado.
 {% step %}
 ### Leia o semáforo
 
-Cada dimensão em cada grupo sai como favorável, atenção ou desfavorável, numa escala de 0 a 100. Ao lado, os fatores do Guia que a dimensão mede.
+Cada dimensão em cada grupo sai como **Favorável**, **Atenção** ou **Desfavorável**, numa escala de 0 a 100. Ao lado, os fatores do Guia que a dimensão mede.
 {% endstep %}
 
 {% step %}

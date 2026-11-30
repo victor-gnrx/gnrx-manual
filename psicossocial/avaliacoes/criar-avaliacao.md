@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Escolha a unidade e o recorte
 
-No módulo Psicossocial, crie uma avaliação. Escolha a unidade e o recorte: GHE, setor ou cargo. **Use o GHE**: ele bate com o PGR.
+No módulo Psicossocial, clique em **Nova avaliação**. Escolha a unidade e o recorte: GHE, setor ou cargo. **Use o GHE**: ele bate com o PGR.
 
 <figure><img src="../.gitbook/assets/psico-avaliacao-01.png" alt="Nova avaliação com a unidade, o recorte e os grupos"><figcaption><p>Nova avaliação</p></figcaption></figure>
 {% endstep %}

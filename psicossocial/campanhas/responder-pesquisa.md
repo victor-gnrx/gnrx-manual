@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra a pesquisa
 
-Abra o link no celular ou no computador. Se recebeu o código impresso, abra a página da pesquisa e digite o código, com ou sem hífen.
+Abra o link no celular ou no computador. Se recebeu o código impresso, abra a página **/pesquisa** do GNRx e digite o código, com ou sem hífen, em letra maiúscula ou minúscula.
 
 <figure><img src="../.gitbook/assets/psico-responder-01.png" alt="Página da pesquisa com a mensagem de abertura sobre o anonimato"><figcaption><p>Abertura da pesquisa</p></figcaption></figure>
 {% endstep %}

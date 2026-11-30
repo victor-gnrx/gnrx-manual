@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Crie o questionário
 
-No módulo Psicossocial, abra os questionários e crie um novo. Dê o nome e, se quiser, a sigla, a descrição, a fonte e a licença.
+No módulo Psicossocial, abra os questionários e clique em **Novo questionário**. Dê o nome e, se quiser, a sigla, a descrição, a fonte e a licença. Marque **Questionário validado no Brasil** só se tiver o estudo de validação.
 
 <figure><img src="../.gitbook/assets/psico-questionario-01.png" alt="Editor do questionário com escalas, dimensões e itens"><figcaption><p>Questionário</p></figcaption></figure>
 {% endstep %}
@@ -54,15 +54,55 @@ Cadastre as escalas de resposta (ex.: de "Nunca" a "Sempre"), com 2 a 11 opçõe
 {% step %}
 ### Monte as dimensões e os itens
 
-Para cada dimensão (ex.: Demandas no trabalho), diga se a nota alta é pior ou melhor, ligue aos fatores do Guia do MTE e inclua os itens. Marque o item invertido, quando houver.
+Para cada dimensão (ex.: Demandas no trabalho), escolha **Maior é pior** ou **Maior é melhor**, ajuste **Favorável até** e **Desfavorável a partir de** e marque os **Fatores do Guia do MTE**. Inclua as perguntas. Marque **Invertida** na pergunta escrita no sentido contrário ao da dimensão. Clique em **Salvar rascunho**.
+
+Se o questionário já está pronto num arquivo, use **Colar JSON**. Veja o formato em [Colar o conteúdo pronto](#colar-o-conteudo-pronto).
 {% endstep %}
 
 {% step %}
 ### Publique
 
-Publique o rascunho. Só a versão publicada pode ir para uma campanha.
+Clique em **Publicar versão** (com o número da versão). Só a versão publicada pode ir para uma campanha.
 {% endstep %}
 {% endstepper %}
+
+## Colar o conteúdo pronto
+
+**Colar JSON** troca as escalas e as dimensões da tela pelo texto colado. Nada é gravado até você clicar em **Salvar rascunho**. O texto segue este formato:
+
+```json
+{
+  "escalas": [
+    { "chave": "freq5", "opcoes": [
+      { "valor": 0, "rotulo": "Nunca" },
+      { "valor": 1, "rotulo": "Raramente" },
+      { "valor": 2, "rotulo": "Às vezes" },
+      { "valor": 3, "rotulo": "Frequentemente" },
+      { "valor": 4, "rotulo": "Sempre" }
+    ] }
+  ],
+  "dimensoes": [
+    {
+      "chave": "demandas",
+      "nome": "Demandas no trabalho",
+      "sentido": "maior_pior",
+      "faixas": { "favoravel_ate": 33.3, "desfavoravel_desde": 66.7 },
+      "fatores": [],
+      "itens": [
+        { "codigo": "D1", "texto": "Seu trabalho acumula?", "escala": "freq5", "invertido": false }
+      ]
+    }
+  ]
+}
+```
+
+* **escalas:** as opções de resposta. O menor valor vira 0 e o maior vira 100.
+* **sentido:** `maior_pior` (ex.: exigências) ou `maior_melhor` (ex.: apoio da chefia).
+* **faixas:** onde termina o favorável e começa o desfavorável, de 0 a 100.
+* **fatores:** deixe vazio e marque os fatores do Guia na tela, depois de colar.
+* **itens:** as perguntas. `escala` é a `chave` de uma escala; `invertido` vale `true` na pergunta escrita ao contrário.
+
+Limites: de 1 a 10 escalas, de 1 a 40 dimensões e até 200 perguntas.
 
 ## Deu errado?
 
@@ -71,6 +111,7 @@ Publique o rascunho. Só a versão publicada pode ir para uma campanha.
 | "Para marcar como validado, informe a fonte (o estudo de validação da versão brasileira)." | Informe a fonte ou desmarque validado. |
 | "Publique o questionário antes de usar numa campanha." | Publique o rascunho. |
 | "Não há rascunho para publicar." | Faça uma mudança no conteúdo antes de publicar. |
+| "O texto não é um JSON com escalas e dimensoes." | Confira o texto colado com o formato acima. |
 
 ## Dúvidas comuns
 

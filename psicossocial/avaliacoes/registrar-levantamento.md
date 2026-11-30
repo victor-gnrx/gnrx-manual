@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra os levantamentos
 
-Na avaliação, abra a aba Levantamentos e inclua um novo.
+Na avaliação, abra a aba **Levantamentos** e clique em **Novo levantamento**.
 
 <figure><img src="../.gitbook/assets/psico-levantamento-01.png" alt="Levantamento qualitativo com os fatores do Guia do MTE"><figcaption><p>Levantamento</p></figcaption></figure>
 {% endstep %}

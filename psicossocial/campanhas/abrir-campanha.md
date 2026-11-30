@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Crie a campanha
 
-Na avaliação, abra a aba Questionários e crie uma campanha. Escolha o questionário, a data de abertura e a de fechamento (até 90 dias). Ajuste a mensagem de abertura, se quiser.
+Na avaliação, abra a aba **Questionários** e clique em **Nova campanha**. Escolha o questionário, a data de abertura e a de fechamento (até 90 dias). Ajuste a mensagem de abertura, se quiser.
 
 <figure><img src="../.gitbook/assets/psico-campanha-01.png" alt="Nova campanha com o questionário, o período e a mensagem"><figcaption><p>Nova campanha</p></figcaption></figure>
 {% endstep %}
@@ -48,20 +48,20 @@ Na avaliação, abra a aba Questionários e crie uma campanha. Escolha o questio
 {% step %}
 ### Abra
 
-Abra a campanha. O GNRx gera um código para cada trabalhador dos grupos.
+Escolha o canal, **Código impresso** ou **Link**, e clique em **Abrir e gerar códigos**. O GNRx gera um código para cada trabalhador dos grupos.
 {% endstep %}
 
 {% step %}
 ### Entregue os códigos agora
 
-Imprima a lista para distribuir ou copie o link de cada um para mandar.
+Imprima a lista para distribuir ou copie o link de cada um para mandar. Depois, clique em **Já guardei os códigos**.
 
 <figure><img src="../.gitbook/assets/psico-campanha-02.png" alt="Lista de códigos de acesso para imprimir ou copiar o link"><figcaption><p>Códigos de acesso</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
 {% hint style="warning" %}
-Os códigos aparecem **uma vez só**, na abertura. O GNRx não guarda o código legível. Imprima ou copie antes de fechar a tela.
+Os códigos aparecem **uma vez só**, na abertura. O GNRx não guarda o código legível. Imprima ou copie antes de clicar em **Já guardei os códigos**.
 {% endhint %}
 
 ## Deu errado?
@@ -78,7 +78,7 @@ Os códigos aparecem **uma vez só**, na abertura. O GNRx não guarda o código 
 
 <summary>Um trabalhador perdeu o código.</summary>
 
-Gere um código novo para ele. O antigo deixa de valer. Veja [Acompanhar a adesão](acompanhar-adesao.md).
+Clique em **Gerar código novo** para ele. O antigo deixa de valer. Veja [Acompanhar a adesão](acompanhar-adesao.md).
 
 </details>
 

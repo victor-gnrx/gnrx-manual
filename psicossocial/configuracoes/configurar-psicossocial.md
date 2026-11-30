@@ -49,7 +49,7 @@ Informe o número mínimo de respostas para um grupo mostrar resultado, de 3 a 5
 {% step %}
 ### Ajuste a matriz, se não tiver o GRO
 
-Sem o módulo GRO / PGR, ajuste a matriz de risco do módulo. Com o GRO, a matriz é a dele, e essa parte não aparece.
+Sem o módulo GRO / PGR, ajuste a matriz de risco do módulo. Para voltar à matriz da GNRx, clique em **Voltar ao padrão**. Com o GRO, a matriz é a dele, e essa parte não aparece.
 {% endstep %}
 
 {% step %}
