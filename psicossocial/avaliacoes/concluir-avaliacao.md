@@ -1,0 +1,71 @@
+---
+description: "Conclua ou cancele uma avaliação psicossocial."
+icon: flag-checkered
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+---
+
+# Concluir uma avaliação
+
+**Para que serve:** fechar a avaliação depois de registrar os métodos.
+
+{% hint style="info" %}
+**Quem pode fazer:** Gestor ou Administrador, com a permissão de criar avaliações, campanhas de questionário e levantamentos.
+{% endhint %}
+
+## Antes de começar
+
+* Registre pelo menos um método: um questionário encerrado ou um [levantamento](registrar-levantamento.md).
+* Encerre ou cancele as campanhas abertas.
+
+## Passo a passo
+
+{% stepper %}
+{% step %}
+### Confira o responsável
+
+Na avaliação, confira se o responsável técnico está informado.
+{% endstep %}
+
+{% step %}
+### Conclua
+
+Conclua a avaliação.
+
+<figure><img src="../.gitbook/assets/psico-concluir-01.png" alt="Avaliação pronta para concluir"><figcaption><p>Concluir a avaliação</p></figcaption></figure>
+{% endstep %}
+{% endstepper %}
+
+## Deu errado?
+
+| Mensagem na tela | O que fazer |
+| --- | --- |
+| "Encerre ou cancele as campanhas abertas e em rascunho antes de concluir." | [Encerre a campanha](../campanhas/acompanhar-adesao.md) ou cancele. |
+| "Registre pelo menos um método (questionário encerrado ou levantamento) antes de concluir." | Encerre o questionário ou registre um levantamento. |
+| "Informe o responsável técnico antes de concluir." | Edite a avaliação e informe o responsável. |
+
+## Dúvidas comuns
+
+<details>
+
+<summary>Como cancelo uma avaliação?</summary>
+
+Cancele e informe o motivo. Antes, encerre ou cancele a campanha aberta.
+
+</details>

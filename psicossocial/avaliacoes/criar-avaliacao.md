@@ -1,0 +1,81 @@
+---
+description: "Crie a avaliação psicossocial de uma unidade, com o recorte e os grupos."
+icon: clipboard-check
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+---
+
+# Criar uma avaliação
+
+**Para que serve:** começar a avaliação psicossocial de uma unidade, escolhendo como os trabalhadores serão agrupados.
+
+{% hint style="info" %}
+**Quem pode fazer:** Gestor ou Administrador, com a permissão de criar avaliações, campanhas de questionário e levantamentos.
+{% endhint %}
+
+## Antes de começar
+
+* Lote os colaboradores na unidade e nos [GHEs](../estruturas/ghes/criar-ghe.md).
+
+## Passo a passo
+
+{% stepper %}
+{% step %}
+### Escolha a unidade e o recorte
+
+No módulo Psicossocial, crie uma avaliação. Escolha a unidade e o recorte: GHE, setor ou cargo. **Use o GHE**: ele bate com o PGR.
+
+<figure><img src="../.gitbook/assets/psico-avaliacao-01.png" alt="Nova avaliação com a unidade, o recorte e os grupos"><figcaption><p>Nova avaliação</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Escolha os grupos
+
+Marque os grupos que entram, com o número de pessoas de cada um. Grupo com menos pessoas que o corte mínimo não vai mostrar resultado de questionário: para ele, use o [levantamento qualitativo](registrar-levantamento.md).
+{% endstep %}
+
+{% step %}
+### Informe o responsável e a preparação
+
+Informe o responsável técnico e o registro. Na preparação, anote o contexto: afastamentos, acidentes e queixas. O Guia do MTE pede para reunir esses dados.
+{% endstep %}
+
+{% step %}
+### Salve
+
+Salve. A avaliação começa em planejamento e passa para andamento sozinha, quando abre o primeiro questionário ou entra o primeiro levantamento.
+{% endstep %}
+{% endstepper %}
+
+## Deu errado?
+
+| Mensagem na tela | O que fazer |
+| --- | --- |
+| "A unidade não tem colaboradores ativos ligados a esse recorte. Confira a lotação e os GHEs." | Lote os colaboradores e coloque-os nos GHEs. |
+| "O início não pode ser no futuro." | Use a data de hoje ou uma anterior. |
+
+## Dúvidas comuns
+
+<details>
+
+<summary>Posso trocar o recorte depois?</summary>
+
+Não. O recorte e os grupos ficam travados na criação, com o nome e o número de pessoas daquele momento. Para outro recorte, crie outra avaliação.
+
+</details>
