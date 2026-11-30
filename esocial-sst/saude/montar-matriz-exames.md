@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Escolha o GHE
 
-No eSocial SST, clique em **Configurações › Matriz de exames** e escolha o GHE.
+No eSocial SST, clique em **Configurações › Matriz de exames**. A lista mostra os GHEs, com os de selo **Sem matriz** primeiro, o número de colaboradores e quantos exames há. Embaixo do título, a tela avisa quantos GHEs estão sem matriz: os colaboradores deles ficam fora dos vencimentos. Clique no GHE.
 
 <figure><img src="../.gitbook/assets/esst-saude-matriz-01.png" alt="Matriz de exames de um GHE com as colunas dos tipos de ASO"><figcaption><p>Matriz de exames</p></figcaption></figure>
 {% endstep %}
@@ -53,7 +53,7 @@ Clique em **Incluir exame** para cada exame. Marque as colunas **Admissional**, 
 {% step %}
 ### Salve
 
-Clique em **Salvar matriz**. A matriz sugere os exames do ASO e calcula os vencimentos.
+Clique em **Salvar matriz**. A matriz sugere os exames do ASO e calcula os vencimentos. Para voltar à lista, clique em **Todos os GHEs**.
 {% endstep %}
 {% endstepper %}
 
@@ -66,6 +66,14 @@ Clique em **Salvar matriz**. A matriz sugere os exames do ASO e calcula os venci
 | "Exame repetido na matriz." | Tire o exame duplicado. |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>Vários GHEs têm os mesmos exames.</summary>
+
+Monte e salve a matriz de um. Clique em **Copiar para outros GHEs…**, marque os GHEs (ou use **Marcar todos** ou **Só os sem matriz**) e clique em **Copiar para ... GHEs**. A matriz dos GHEs que já tinham uma é substituída, e a tela avisa quantos são.
+
+</details>
 
 <details>
 

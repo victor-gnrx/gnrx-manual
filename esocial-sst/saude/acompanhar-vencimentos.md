@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra os vencimentos
 
-No eSocial SST, clique em **Saúde ocupacional › Vencimentos**. No topo, os números **Vencido**, **A vencer**, **Sem registro** e **Em dia**: clique num deles para filtrar. A tela abre em **Vencido**.
+No eSocial SST, clique em **Saúde ocupacional › Vencimentos**. No topo, os números **Vencido**, **A vencer**, **Sem registro** e **Em dia**: clique num deles para filtrar. A tela já abre na situação mais urgente que tem gente: **Vencido**, depois **Sem registro**, depois **A vencer**.
 
 <figure><img src="../.gitbook/assets/esst-saude-vencimentos-01.png" alt="Vencimentos com os números no topo e a lista de colaboradores"><figcaption><p>Vencimentos</p></figcaption></figure>
 {% endstep %}
@@ -53,7 +53,7 @@ Filtre por **Situação**, **Unidade** ou **Nome ou matrícula**. Cada colaborad
 {% step %}
 ### Gere os ASOs periódicos
 
-Marque os colaboradores, ou deixe sem marcar para usar o filtro da tela (sem filtro, os vencidos). Clique em **Gerar ASOs periódicos**. Em **Gerar ASOs periódicos?**, informe a **Data do ASO** e clique em **Gerar**. Até 200 por vez.
+Marque os colaboradores, ou deixe sem marcar para usar o filtro da tela. Clique em **Gerar ASOs periódicos**. Em **Gerar ASOs periódicos?**, informe a **Data do ASO** e clique em **Gerar**. Até 200 por vez. Sem ninguém na situação, o botão fica desligado: marque colaboradores ou troque o filtro.
 
 O resultado mostra quantos ASOs foram criados em rascunho e, em **Ficaram de fora**, quem não entrou e por quê. Clique em **Abrir os ASOs** para completar o médico e os resultados de cada um, ou em **Gerar os próximos**, se restarem mais. Veja [Emitir um ASO](emitir-aso.md).
 {% endstep %}

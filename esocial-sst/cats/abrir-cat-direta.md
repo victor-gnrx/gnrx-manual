@@ -53,7 +53,7 @@ Em **O acidente**, escolha o **Colaborador acidentado**, a **Data e hora** e o *
 {% step %}
 ### Diga onde foi
 
-Em **Onde**, escolha a **Unidade** e o **Setor** e informe o **Local exato**.
+Em **Onde**, a **Unidade** e o **Setor** já vêm da lotação do colaborador; troque se o acidente foi em outro lugar. Informe o **Local exato**.
 {% endstep %}
 
 {% step %}
