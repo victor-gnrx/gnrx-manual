@@ -71,6 +71,14 @@ Envie no fim. Aparece "Sua resposta foi recebida".
 
 <details>
 
+<summary>Posso responder pelo app?</summary>
+
+Sim, sem código. Veja [Responder a pesquisa pelo app](responder-pelo-app.md).
+
+</details>
+
+<details>
+
 <summary>A empresa vai saber o que eu respondi?</summary>
 
 Não. A resposta é gravada sem nome e sem código, e o resultado só aparece somado por grupo. Veja [Entender o anonimato](../primeiros-passos/entender-o-anonimato.md).

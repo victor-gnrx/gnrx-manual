@@ -64,6 +64,7 @@
 * [Ver o resultado do questionário](campanhas/ver-resultado.md)
 * [Registrar um levantamento qualitativo](avaliacoes/registrar-levantamento.md)
 * [Fazer a análise técnica dos fatores](avaliacoes/analisar-fatores.md)
+* [Sugerir a análise com IA](avaliacoes/sugerir-analise-ia.md)
 * [Levar os fatores ao inventário](avaliacoes/levar-ao-inventario.md)
 * [Criar o plano de ação psicossocial](avaliacoes/plano-de-acao.md)
 * [Registrar a participação dos trabalhadores](avaliacoes/registrar-participacao.md)
@@ -72,6 +73,7 @@
 * [Baixar a devolutiva aos trabalhadores](avaliacoes/baixar-devolutiva.md)
 * [Reaplicar uma avaliação e comparar](avaliacoes/reaplicar-avaliacao.md)
 * [Responder a pesquisa (trabalhador)](campanhas/responder-pesquisa.md)
+* [Responder a pesquisa pelo app (trabalhador)](campanhas/responder-pelo-app.md)
 
 ## Configurações
 

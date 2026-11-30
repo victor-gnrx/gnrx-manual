@@ -100,6 +100,14 @@ Não. A análise usa a matriz do GRO / PGR ou a da configuração, e ela fica co
 
 <details>
 
+<summary>A IA pode ajudar?</summary>
+
+Sim, com um rascunho para você revisar. Veja [Sugerir a análise com IA](sugerir-analise-ia.md).
+
+</details>
+
+<details>
+
 <summary>Errei uma análise.</summary>
 
 Abra a célula e grave de novo, ou clique em **Remover análise**.

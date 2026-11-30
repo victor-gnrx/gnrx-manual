@@ -69,6 +69,22 @@ Não. O texto livre poderia citar nomes. Quem quiser relatar um caso concreto de
 
 <details>
 
+<summary>E pelo app GNRx Colaborador?</summary>
+
+É tão anônimo quanto pelo link. O app não usa código: o GNRx marca só que a pessoa respondeu e grava a resposta sem ligação com ela.
+
+</details>
+
+<details>
+
+<summary>E a sugestão por IA?</summary>
+
+A IA lê só dados somados, nunca respostas individuais nem o texto livre dos levantamentos.
+
+</details>
+
+<details>
+
 <summary>O que o trabalhador lê antes de responder?</summary>
 
 Uma mensagem de abertura que explica o anonimato. A empresa pode trocar o texto ao criar a campanha.
