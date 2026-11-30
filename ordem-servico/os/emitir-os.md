@@ -32,7 +32,7 @@ layout:
 ## Antes de começar
 
 * Coloque cada colaborador em um [GHE](../estruturas/ghes/criar-ghe.md).
-* Sem o módulo GRO / PGR, cadastre os riscos de cada GHE. A OS sai deles.
+* Sem o módulo GRO / PGR, cadastre os riscos de cada GHE. A OS sai deles: a tela mostra "Os riscos da OS vêm do cadastro de cada GHE." e o link **Conferir os riscos dos GHEs**.
 * Se quiser, [configure a OS](../configuracoes/configurar-os.md) com o texto e o PGR de referência.
 
 ## Passo a passo
@@ -41,7 +41,7 @@ layout:
 {% step %}
 ### Abra as pendências
 
-Clique em **Ordens de Serviço**. Deixe ligado **Só quem precisa de OS**. A coluna **Situação da OS** diz o motivo: sem OS, mudança de função, novo inventário ou mudança nos riscos do GHE.
+Clique em **Ordens de Serviço**, aba **Pendentes**. A coluna **Riscos vêm de** mostra **Inventário do PGR** ou **Cadastro do GHE**. A coluna **Situação da OS** diz o motivo: sem OS, mudança de função, novo inventário ou **Mudaram os riscos do GHE**.
 
 <figure><img src="../.gitbook/assets/os-emitir-01.png" alt="Ordens de Serviço com os colaboradores pendentes e o botão de emitir"><figcaption><p>OS pendentes</p></figcaption></figure>
 {% endstep %}
@@ -85,6 +85,6 @@ Porque os riscos vieram do cadastro do GHE, que não avalia o risco. Com o módu
 
 <summary>E a OS antiga?</summary>
 
-Fica como substituída. Cada colaborador tem uma OS valendo.
+Fica como substituída, na aba **Emitidas**. Cada colaborador tem uma OS valendo.
 
 </details>

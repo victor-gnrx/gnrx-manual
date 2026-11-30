@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Abra a OS
 
-Em **Ordens de Serviço**, clique em **Ver OS** no colaborador. Confira com ele os riscos, os itens de proteção e os treinamentos.
+Em **Ordens de Serviço**, clique em **Ver OS** no colaborador. Confira com ele os riscos, os itens de proteção e os treinamentos. A seção de riscos mostra a fonte: **Fonte: Inventário do PGR** ou **Fonte: Cadastro do GHE**.
 
 <figure><img src="../.gitbook/assets/os-ciencia-01.png" alt="Ordem de Serviço aguardando ciência com os riscos, EPIs e treinamentos"><figcaption><p>Ordem de Serviço</p></figcaption></figure>
 {% endstep %}

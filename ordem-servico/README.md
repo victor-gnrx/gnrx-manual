@@ -26,7 +26,7 @@ layout:
 **Para que serve:** entregar a cada colaborador a Ordem de Serviço da NR-1 (item 1.4.1) com os riscos, as medidas, os EPIs e os treinamentos da função, e colher a ciência dele.
 
 {% hint style="info" %}
-A Ordem de Serviço é um módulo. Ele aparece no seletor de módulos e funciona sozinho: você não precisa ter o PGR feito no GNRx.
+A Ordem de Serviço é um módulo. Ele aparece no seletor de módulos e funciona sozinho: você não precisa ter o PGR feito no GNRx. O menu tem **Estruturas**, **Ordens de Serviço** e **Configurações**. Ao entrar, o módulo abre em **Ordens de Serviço**.
 {% endhint %}
 
 ## De onde vêm os riscos
