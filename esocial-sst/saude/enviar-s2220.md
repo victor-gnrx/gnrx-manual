@@ -40,21 +40,21 @@ layout:
 {% step %}
 ### Abra os pendentes
 
-No eSocial SST, abra o S-2220. A lista mostra os ASOs concluídos que nunca foram enviados ou que foram rejeitados, com o que impede o envio.
+No eSocial SST, clique em **Saúde ocupacional › S-2220**. A lista mostra os ASOs concluídos que nunca foram enviados ou que foram rejeitados, com o que impede o envio.
 
-<figure><img src="../.gitbook/assets/esst-s2220-01.png" alt="Lista de ASOs pendentes de S-2220 com os impedimentos"><figcaption><p>S-2220 pendentes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-s2220-01.png" alt="Lista de ASOs pendentes de S-2220 com os impedimentos"><figcaption><p>S-2220</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Transmita ou baixe o XML
 
-Marque os ASOs (até 50) ou escolha a unidade (até 200 por vez) e transmita pela GNRx. Ou baixe o XML de um ASO para a folha ou a clínica transmitir.
+Marque os ASOs e clique em **Transmitir selecionados** (até 50), ou escolha a **Unidade** e clique em **Transmitir os da unidade**. Para a folha ou a clínica transmitir, baixe o **XML** do ASO.
 {% endstep %}
 
 {% step %}
 ### Acompanhe o retorno
 
-O retorno do eSocial aparece no ASO e no [painel de eventos](../eventos/painel-de-eventos.md). Se a folha transmitiu, informe o número do recibo no ASO.
+O retorno do eSocial aparece no ASO e no [painel de eventos](../eventos/painel-de-eventos.md). Se a folha transmitiu, clique em **Informar recibo**.
 {% endstep %}
 {% endstepper %}
 
@@ -73,7 +73,7 @@ O retorno do eSocial aparece no ASO e no [painel de eventos](../eventos/painel-d
 
 <summary>O S-2220 entra no envio automático?</summary>
 
-Sim. Com o envio automático ligado, o S-2220 dos ASOs concluídos vai junto com o S-2240.
+Sim. Com **Transmitir o S-2240 e o S-2220 sozinhos** ligado, ele vai junto com o S-2240.
 
 </details>
 
@@ -81,6 +81,6 @@ Sim. Com o envio automático ligado, o S-2220 dos ASOs concluídos vai junto com
 
 <summary>O ASO estava errado e já foi enviado.</summary>
 
-Se o eSocial ainda não aceitou, cancele o ASO e refaça. A correção de um S-2220 aceito fica para depois.
+Se o eSocial ainda não aceitou, cancele o ASO e refaça.
 
 </details>

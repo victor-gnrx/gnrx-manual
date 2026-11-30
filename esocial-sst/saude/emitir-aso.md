@@ -37,29 +37,29 @@ layout:
 
 {% stepper %}
 {% step %}
-### Crie o ASO
+### Escolha o colaborador e o tipo
 
-Na saúde ocupacional, crie um ASO. Escolha o colaborador e o tipo: admissional, periódico, retorno ao trabalho, mudança de risco, monitoração pontual ou demissional. A GNRx já traz os riscos do GHE, o coordenador do PCMSO e os exames da matriz para o tipo.
+No eSocial SST, clique em **Saúde ocupacional › ASOs** e depois em **Novo ASO**. Em **Colaborador e exame**, escolha o **Colaborador**, a **Data do ASO** e o **Tipo**. Aparecem o cargo, o setor, a unidade, os riscos e o coordenador do PCMSO, e os exames da matriz já entram.
 
-<figure><img src="../.gitbook/assets/esst-saude-aso-01.png" alt="ASO em rascunho com os riscos e os exames da matriz"><figcaption><p>ASO em rascunho</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-saude-aso-01.png" alt="Novo ASO com as seções Colaborador e exame, Médico examinador e Exames"><figcaption><p>Novo ASO</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Informe o médico
+
+Em **Médico examinador**, escolha o **Médico** do cadastro ou **Outro médico (da clínica)**, com **Nome**, **CRM** e **UF**.
 {% endstep %}
 
 {% step %}
 ### Registre os exames
 
-Informe a data e o resultado de cada exame (normal, alterado, estável ou agravamento). Na audiometria, diga se é referencial ou sequencial. Nos exames "outros", descreva o procedimento na observação.
-{% endstep %}
-
-{% step %}
-### Registre o resultado
-
-Escolha o médico que fez o exame clínico e o resultado: apto ou inapto.
+Em **Exames**, confira cada linha: **Exame**, **Data** e **Resultado do exame** (Normal, Alterado, Estável ou Agravamento). Na audiometria, escolha a **Ordem da audiometria**: Referencial ou Sequencial. Nos exames "outros", preencha a **Observação**. Para incluir um exame, clique em **Exame**.
 {% endstep %}
 
 {% step %}
 ### Conclua e baixe
 
-Confira o que falta, se a tela mostrar, e conclua. Depois, baixe o ASO em PDF ou Word. Veja também [Enviar o S-2220](enviar-s2220.md).
+Escolha o **Resultado**: Apto ou Inapto. Clique em **Salvar rascunho** e depois em **Concluir**. Se faltar algo, a lista **Para concluir:** mostra o quê. Concluído, baixe em **PDF** ou **Word** e [envie o S-2220](enviar-s2220.md).
 {% endstep %}
 {% endstepper %}
 
@@ -67,14 +67,22 @@ Confira o que falta, se a tela mostrar, e conclua. Depois, baixe o ASO em PDF ou
 
 | Mensagem na tela | O que fazer |
 | --- | --- |
-| "Informe se o trabalhador está apto ou inapto." | Escolha o resultado. |
-| "Informe o médico que realizou o exame clínico (nome, CRM e UF)." | Escolha ou informe o médico. |
-| "Audiometria: informe se é referencial ou sequencial." | Escolha a ordem da audiometria. |
-| "Exame ...: descreva o procedimento na observação." | Escreva a observação do exame "outros". |
+| "Informe se o trabalhador está apto ou inapto." | Escolha o **Resultado**. |
+| "Informe o médico que realizou o exame clínico (nome, CRM e UF)." | Preencha o **Médico examinador**. |
+| "Audiometria: informe se é referencial ou sequencial." | Escolha a **Ordem da audiometria**. |
+| "Exame ...: descreva o procedimento na observação." | Preencha a **Observação** do exame. |
 | "Exame ...: a data do exame não pode ser depois da data do ASO." | Corrija a data. |
 | "Informe ao menos um exame realizado (o exame clínico conta)." | Inclua pelo menos o exame clínico. |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>Aparece que os GHEs não têm matriz de exames.</summary>
+
+Inclua os exames à mão ou [monte a matriz](montar-matriz-exames.md).
+
+</details>
 
 <details>
 
@@ -88,6 +96,6 @@ O ASO sai com "Ausência de riscos ocupacionais específicos.".
 
 <summary>Errei um ASO concluído.</summary>
 
-Cancele e refaça, enquanto ele não foi aceito pelo eSocial nem tem recibo informado.
+Clique em **Cancelar ASO** e refaça. Dá para cancelar enquanto ele não foi aceito pelo eSocial nem tem recibo informado.
 
 </details>

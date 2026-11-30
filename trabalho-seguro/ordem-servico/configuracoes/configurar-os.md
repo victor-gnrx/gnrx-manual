@@ -59,7 +59,7 @@ Em **Texto da OS**, ligue **Texto próprio da empresa** e escreva o texto, com a
 {% step %}
 ### Confira a emissão automática
 
-A emissão automática vem ligada e vale com ou sem o GRO / PGR. De hora em hora, a GNRx emite sozinha a OS do colaborador admitido e de quem mudou de cargo, de GHE ou de riscos. Com o GRO, ela também emite quando sai uma versão nova do inventário. Desligada, a emissão é só pelo botão, em **Ordens de Serviço**.
+Em **Emissão automática**, o interruptor **Emitir a OS automaticamente (na admissão e quando cargo, GHE ou riscos mudarem)** vem ligado e vale com ou sem o GRO / PGR. De hora em hora, a GNRx emite sozinha a OS do colaborador admitido e de quem mudou de cargo, de GHE ou de riscos. Com o GRO, ela também emite quando sai uma versão nova do inventário. Desligada, a emissão é só pelo botão, em **Ordens de Serviço**.
 {% endstep %}
 
 {% step %}

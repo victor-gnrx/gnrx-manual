@@ -39,21 +39,27 @@ layout:
 {% step %}
 ### Envie o arquivo
 
-Na saúde ocupacional, importe o ASO e escolha o arquivo. A IA começa a ler.
+No eSocial SST, clique em **Saúde ocupacional › Importar ASO**. Arraste o arquivo ou clique em **Escolher arquivo**.
+{% endstep %}
 
-<figure><img src="../.gitbook/assets/esst-saude-importar-01.png" alt="Formulário do ASO preenchido pela IA ao lado do arquivo original"><figcaption><p>Importar ASO</p></figcaption></figure>
+{% step %}
+### Espere a leitura
+
+Aparece "A IA está lendo o documento. Leva alguns segundos.". A importação também fica em **Importações recentes**.
 {% endstep %}
 
 {% step %}
 ### Confira ao lado do original
 
-Quando a leitura terminar, o formulário vem preenchido, com o arquivo ao lado. Confira cada campo e os avisos: colaborador não encontrado pelo CPF ou exame não reconhecido.
+O original fica à esquerda e o formulário, já preenchido, à direita. Confira cada campo e a lista **Confira:**, com os avisos (ex.: colaborador não achado pelo CPF ou exame não reconhecido).
+
+<figure><img src="../.gitbook/assets/esst-saude-importar-01.png" alt="Original do ASO à esquerda e o formulário preenchido pela IA à direita"><figcaption><p>Revisar o ASO importado</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Salve o ASO
+### Crie o ASO
 
-Salve. O ASO entra em rascunho e segue como os outros: [conclua](emitir-aso.md) e [envie o S-2220](enviar-s2220.md).
+Clique em **Criar o ASO**. Ele entra em rascunho e segue como os outros: [conclua](emitir-aso.md) e [envie o S-2220](enviar-s2220.md).
 {% endstep %}
 {% endstepper %}
 
@@ -67,7 +73,7 @@ Nada vira ASO sem a sua conferência. A IA só preenche o formulário.
 | --- | --- |
 | "CPF não encontrado no ASO: escolha o colaborador." | Escolha o colaborador à mão. |
 | "Envie o ASO em PDF ou foto (JPG, PNG, WEBP)." | Envie o arquivo num desses formatos. |
-| A leitura falhou | Tente ler de novo ou descarte e lance o ASO à mão. |
+| A leitura falhou | Clique em **Ler de novo** ou em **Descartar** e lance o ASO em **Novo ASO**. |
 
 ## Dúvidas comuns
 

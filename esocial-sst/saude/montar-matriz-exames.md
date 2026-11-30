@@ -23,7 +23,7 @@ layout:
 
 # Montar a matriz de exames por GHE
 
-**Para que serve:** dizer, para cada GHE, quais exames entram em cada tipo de ASO: admissional, periódico (a cada N meses), retorno ao trabalho, mudança de risco e demissional.
+**Para que serve:** dizer, para cada GHE, quais exames entram em cada tipo de ASO: admissional, periódico (a cada N meses), retorno, mudança de risco e demissional.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de cadastrar exames, médicos, a matriz de exames por GHE e a configuração da saúde ocupacional.
@@ -37,23 +37,23 @@ layout:
 
 {% stepper %}
 {% step %}
-### Abra a matriz do GHE
+### Escolha o GHE
 
-Na saúde ocupacional, abra a matriz de exames e escolha o GHE.
+No eSocial SST, clique em **Configurações › Matriz de exames** e escolha o GHE.
 
-<figure><img src="../.gitbook/assets/esst-saude-matriz-01.png" alt="Matriz de exames de um GHE com os tipos de ASO e a periodicidade"><figcaption><p>Matriz de exames</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-saude-matriz-01.png" alt="Matriz de exames de um GHE com as colunas dos tipos de ASO"><figcaption><p>Matriz de exames</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Marque os exames
+### Inclua os exames
 
-Inclua cada exame e marque em quais ASOs ele entra. No periódico, informe a cada quantos meses (de 1 a 60).
+Clique em **Incluir exame** para cada exame. Marque as colunas **Admissional**, **Retorno**, **Mudança de risco** e **Demissional**. Em **Periódico (meses)**, informe de 1 a 60. Em branco, o exame não entra no periódico.
 {% endstep %}
 
 {% step %}
 ### Salve
 
-Salve. A matriz é usada para sugerir os exames do ASO e para calcular os vencimentos.
+Clique em **Salvar matriz**. A matriz sugere os exames do ASO e calcula os vencimentos.
 {% endstep %}
 {% endstepper %}
 

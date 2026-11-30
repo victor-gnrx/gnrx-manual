@@ -39,15 +39,15 @@ layout:
 {% step %}
 ### Abra os vencimentos
 
-Na saúde ocupacional, abra os vencimentos. Escolha a unidade e, se quiser, a situação.
+No eSocial SST, clique em **Saúde ocupacional › Vencimentos**. No topo, os números **Vencido**, **A vencer**, **Sem registro** e **Em dia**: clique num deles para filtrar. A tela abre em **Vencido**.
 
-<figure><img src="../.gitbook/assets/esst-saude-vencimentos-01.png" alt="Lista de vencimentos com os exames vencidos e a vencer"><figcaption><p>Vencimentos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-saude-vencimentos-01.png" alt="Vencimentos com os números no topo e a lista de colaboradores"><figcaption><p>Vencimentos</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Leia a situação
+### Veja os exames
 
-Cada colaborador aparece como vencido, a vencer (dentro da antecedência configurada), sem registro (nunca fez o exame) ou em dia. Ele leva a pior situação entre os exames dele.
+Filtre por **Situação**, **Unidade** ou **Nome ou matrícula**. Cada colaborador mostra quando vence e cada exame com o último feito (ou "nunca feito") e o próximo vencimento. Ele leva a pior situação entre os exames dele.
 {% endstep %}
 
 {% step %}
@@ -61,9 +61,9 @@ Para quem está vencido ou a vencer, [emita o ASO periódico](emitir-aso.md).
 
 <details>
 
-<summary>Um colaborador aparece no fim, sem situação.</summary>
+<summary>Aparece "Sem GHE" ou "GHE sem matriz de exames".</summary>
 
-Ele não tem GHE ou o GHE não tem matriz de exames. Monte a matriz.
+Use **Abrir o colaborador** para incluí-lo num GHE, ou **Montar a matriz** para montar a do GHE.
 
 </details>
 

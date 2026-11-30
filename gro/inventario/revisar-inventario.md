@@ -73,7 +73,7 @@ Só se você pedir. Clique em **Usar a matriz nova**. As linhas fora da matriz n
 
 <summary>O painel mostra "Revisar após acidente".</summary>
 
-A unidade teve acidente ou doença do trabalho depois da publicação do inventário, inclusive pela CAT direta do eSocial SST. A NR-1 (item 1.5.4.4.6) manda rever a avaliação de riscos. Abra a revisão: o aviso aparece como em andamento e some quando a nova versão é publicada.
+A unidade teve acidente ou doença do trabalho depois da publicação do inventário, inclusive pela CAT direta do eSocial SST. A NR-1 (item 1.5.4.4.6) manda rever a avaliação de riscos. No painel, a seção **Revisar após acidente** mostra a unidade, a versão e quantas ocorrências houve depois da publicação. Clique em **Abrir revisão**. O aviso passa a **Revisão em andamento** e some quando a nova versão é publicada.
 
 </details>
 

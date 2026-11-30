@@ -65,7 +65,7 @@ Em **Responsáveis pelos registros ambientais**, clique em **Responsável**. Pre
 {% step %}
 ### Ligue o envio automático, se quiser
 
-Em **Envio automático**, ligue **Transmitir o S-2240 sozinho**. Uma vez por dia, a partir das 6h, a GNRx transmite o S-2240 de quem está pendente e sem impedimento, até 200 por dia, e o S-2220 dos ASOs concluídos. Ele usa o certificado A1 de **Configurações › Empregador e certificado**. Vem desligado.
+Em **Envio automático**, ligue **Transmitir o S-2240 e o S-2220 sozinhos**. Uma vez por dia, a partir das 6h, a GNRx transmite o S-2240 de quem está pendente e sem impedimento, até 200 por dia, e o S-2220 dos ASOs concluídos. Ele usa o certificado A1 de **Configurações › Empregador e certificado**. Vem desligado.
 {% endstep %}
 
 {% step %}
