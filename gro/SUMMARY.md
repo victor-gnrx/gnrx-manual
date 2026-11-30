@@ -67,11 +67,11 @@
 * [Baixar o PGR](inventario/baixar-pgr.md)
 * [Criar ou completar uma ação do plano](plano-acao/criar-acao.md)
 * [Concluir uma ação do plano](plano-acao/concluir-acao.md)
+* [Ajustar o modelo do PGR](configuracoes/modelo-pgr.md)
 
 ## Configurações
 
 * [Ajustar a matriz e as regras](configuracoes/matriz-e-regras.md)
-* [Ajustar o modelo do PGR](configuracoes/modelo-pgr.md)
 * [Criar uma atividade padrão](configuracoes/atividades-padrao.md)
 * [Ajustar a biblioteca de agentes](configuracoes/biblioteca-agentes.md)
 * [Turnos](estruturas/turnos/README.md)

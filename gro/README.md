@@ -26,7 +26,7 @@ layout:
 **Para que serve:** montar o inventário de riscos de cada unidade, cuidar do plano de ação, e gerar o PGR em PDF.
 
 {% hint style="info" %}
-O GRO / PGR é um módulo. Ele aparece no seletor de módulos. O menu tem **Estruturas**, **Gerenciamento de riscos** (Inventário de riscos, Caracterização e Plano de ação) e **Configurações**.
+O GRO / PGR é um módulo. Ele aparece no seletor de módulos. O menu tem **Estruturas**, **Gerenciamento de riscos** (Inventário de riscos, Caracterização, Plano de ação e Modelo do PGR) e **Configurações**.
 {% endhint %}
 
 O inventário é a base de tudo. Ele usa o que já está cadastrado nas unidades, nos GHEs e nos cargos. Quando você publica, o GNRx devolve aos GHEs os riscos, os EPIs e os treinamentos, e cria as ações do plano. Com o módulo Ordem de Serviço, a OS de cada colaborador sai do inventário publicado.

@@ -35,7 +35,7 @@ layout:
 {% step %}
 ### Abra o modelo
 
-Clique em **Configurações › Modelo do PGR**.
+Clique em **Gerenciamento de riscos › Modelo do PGR**.
 
 <figure><img src="../.gitbook/assets/gro-modelo-pgr-01.png" alt="Modelo do PGR com a lista de seções e uma seção aberta"><figcaption><p>Modelo do PGR</p></figcaption></figure>
 {% endstep %}
