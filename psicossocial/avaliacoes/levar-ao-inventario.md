@@ -74,6 +74,14 @@ Só a ação concluída entra como medida no inventário. As outras ficam citada
 
 <details>
 
+<summary>Como sei se já levei?</summary>
+
+Na identificação da avaliação, **Levada ao inventário em** mostra a data.
+
+</details>
+
+<details>
+
 <summary>Posso levar de novo?</summary>
 
 Sim. Só acrescenta: o que já estava fica como está.

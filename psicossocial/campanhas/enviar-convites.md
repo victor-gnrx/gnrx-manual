@@ -33,7 +33,7 @@ layout:
 
 * [Abra a campanha](abrir-campanha.md).
 * Cadastre o e-mail ou o telefone dos colaboradores.
-* Para o WhatsApp, a empresa precisa da conta do WhatsApp ativa e do modelo de mensagem do convite configurado e aprovado pela Meta, com o nome e o link da pesquisa.
+* Para o WhatsApp, a empresa precisa da conta do WhatsApp ativa e do template do convite aprovado pela Meta, com os parâmetros nome e link. Informe o nome dele em [Configurar o Psicossocial](../configuracoes/configurar-psicossocial.md).
 
 ## Passo a passo
 
@@ -41,7 +41,7 @@ layout:
 {% step %}
 ### Envie
 
-Na campanha aberta, use o envio por e-mail e WhatsApp.
+Na campanha aberta, clique em **Enviar por e-mail/WhatsApp**. Confira o aviso em **Enviar por e-mail e WhatsApp?** e clique em **Enviar**.
 
 <figure><img src="../.gitbook/assets/psico-convites-01.png" alt="Resultado do envio com os convites por e-mail e WhatsApp e quem ficou sem contato"><figcaption><p>Envio dos convites</p></figcaption></figure>
 {% endstep %}
@@ -49,13 +49,13 @@ Na campanha aberta, use o envio por e-mail e WhatsApp.
 {% step %}
 ### Confira o resultado
 
-O GNRx mostra quantos convites saíram por e-mail e por WhatsApp e quem ficou sem contato.
+Abre **Convites enviados**, com quantos códigos novos foram gerados e quantos convites saíram por e-mail e por WhatsApp. Embaixo, a lista de quem não tem e-mail nem telefone.
 {% endstep %}
 
 {% step %}
 ### Entregue o código a quem ficou sem contato
 
-Quem não tem e-mail nem telefone continua com o código impresso. Se ele não tiver um, use **Gerar código novo** e imprima.
+Quem não tem e-mail nem telefone continua com o código impresso. Se perdeu, clique em **Gerar código novo** na aba **Pendentes** e imprima.
 {% endstep %}
 {% endstepper %}
 
@@ -73,9 +73,9 @@ Quem recebe o convite por e-mail ou WhatsApp ganha um código novo, e o código 
 
 <details>
 
-<summary>O WhatsApp não saiu.</summary>
+<summary>Aparece "O WhatsApp não saiu: falta a conta da empresa ativa ou o template do convite na Configuração."</summary>
 
-Confira se a conta do WhatsApp da empresa está ativa e se o modelo do convite está configurado e aprovado pela Meta.
+Ative a conta do WhatsApp da empresa e informe o **Nome do template** em [Configurar o Psicossocial](../configuracoes/configurar-psicossocial.md). Enquanto isso, o convite sai só por e-mail.
 
 </details>
 

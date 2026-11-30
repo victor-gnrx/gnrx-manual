@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Reaplique
 
-Na avaliação concluída, reaplique. O GNRx cria uma avaliação nova na mesma unidade, com o mesmo recorte, os grupos que ainda têm colaboradores e o mesmo responsável técnico.
+Na avaliação concluída, clique em **Reaplicar** e confirme em **Reaplicar a avaliação?**. O GNRx cria uma avaliação nova na mesma unidade, com o mesmo recorte, os grupos que ainda têm colaboradores e o mesmo responsável técnico, e abre a avaliação nova. O título dela termina com "· reaplicação".
 {% endstep %}
 
 {% step %}
@@ -51,7 +51,7 @@ Na nova avaliação, [abra a campanha](../campanhas/abrir-campanha.md) com o mes
 {% step %}
 ### Compare
 
-Depois de encerrar a campanha, abra a comparação. Ela mostra o antes e o depois de cada dimensão, por grupo, com setas, e a análise técnica dos fatores lado a lado.
+Depois de encerrar a campanha, clique na aba **Comparação**. Em **Questionário**, cada dimensão mostra "antes · depois" por grupo, com seta verde para melhora e vermelha para piora, e "Melhorou na unidade" ou "Piorou na unidade". Em **Análise técnica**, cada fator mostra a situação antes e depois. Para ver a avaliação anterior, clique em **Abrir a anterior**.
 
 <figure><img src="../.gitbook/assets/psico-comparacao-01.png" alt="Comparação antes e depois por dimensão e por fator"><figcaption><p>Comparação</p></figcaption></figure>
 {% endstep %}
@@ -71,6 +71,6 @@ Depois de encerrar a campanha, abra a comparação. Ela mostra o antes e o depoi
 
 <summary>Um grupo aparece sem valor na comparação.</summary>
 
-Num dos dois lados, ele não passou do corte mínimo de respostas.
+Aparece "—": num dos dois lados, o grupo não passou do corte mínimo de respostas.
 
 </details>

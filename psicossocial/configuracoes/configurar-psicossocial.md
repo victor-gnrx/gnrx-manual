@@ -23,7 +23,7 @@ layout:
 
 # Configurar o Psicossocial
 
-**Para que serve:** definir o corte mínimo de respostas por grupo e, sem o GRO / PGR, a matriz de risco do módulo.
+**Para que serve:** definir o corte mínimo de respostas por grupo, o template do convite por WhatsApp e, sem o GRO / PGR, a matriz de risco do módulo.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de alterar o corte mínimo de respostas e a matriz do Psicossocial.
@@ -50,6 +50,12 @@ Informe o número mínimo de respostas para um grupo mostrar resultado, de 3 a 5
 ### Ajuste a matriz, se não tiver o GRO
 
 Sem o módulo GRO / PGR, ajuste a matriz de risco do módulo. Para voltar à matriz da GNRx, clique em **Voltar ao padrão**. Com o GRO, a matriz é a dele, e essa parte não aparece.
+{% endstep %}
+
+{% step %}
+### Informe o template do WhatsApp, se for usar
+
+Em **Convite por WhatsApp**, informe o **Nome do template** aprovado pela Meta (ex.: convite_pesquisa_trabalho), com os parâmetros nome e link. Vazio, o convite sai só por e-mail.
 {% endstep %}
 
 {% step %}

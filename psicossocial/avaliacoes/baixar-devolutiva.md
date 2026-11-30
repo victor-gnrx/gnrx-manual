@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Baixe
 
-Na avaliação, baixe a devolutiva em PDF ou em Word.
+Na avaliação, clique em **Documentos**. Em **Devolutiva aos trabalhadores**, clique em **Baixar PDF** ou **Baixar Word**.
 
 <figure><img src="../.gitbook/assets/psico-devolutiva-01.png" alt="Devolutiva com o resultado em semáforo e as ações"><figcaption><p>Devolutiva</p></figcaption></figure>
 {% endstep %}
@@ -53,7 +53,7 @@ Apresente aos trabalhadores. A devolutiva traz só o resultado somado, em semáf
 {% step %}
 ### Registre a devolutiva
 
-Depois de entregar, clique em **Registrar devolutiva**, na aba **Participação**. Veja [Registrar a participação](registrar-participacao.md).
+Depois de baixar, aparece "Entregou a devolutiva aos trabalhadores? Registre na aba Participação, como prova de participação.". Depois de entregar, clique em **Registrar devolutiva**: a aba **Participação** abre já no tipo devolutiva. Veja [Registrar a participação](registrar-participacao.md).
 {% endstep %}
 {% endstepper %}
 

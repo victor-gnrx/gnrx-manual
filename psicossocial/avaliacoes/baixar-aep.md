@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Baixe
 
-Na avaliação, baixe a AEP em PDF ou em Word.
+Na avaliação, clique em **Documentos**. Em **AEP psicossocial (NR-17)**, clique em **Baixar PDF** ou **Baixar Word**.
 
 <figure><img src="../.gitbook/assets/psico-aep-01.png" alt="Página da AEP psicossocial em PDF com a análise técnica por fator"><figcaption><p>AEP psicossocial</p></figcaption></figure>
 {% endstep %}
