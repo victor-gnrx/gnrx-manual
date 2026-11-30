@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra a situação
 
-No módulo eSocial SST, abra a lista do S-2240. Escolha a unidade e, se quiser, mostre só os pendentes. Busque pelo nome ou pela matrícula.
+No módulo eSocial SST, clique em **S-2240 › Situação dos colaboradores**. Escolha a **Unidade** e busque em **Nome ou matrícula**. A caixa **Só pendentes** já vem marcada.
 
 <figure><img src="../.gitbook/assets/esst-situacao-01.png" alt="Lista do S-2240 com a situação e as pendências de cada colaborador"><figcaption><p>Situação do S-2240</p></figcaption></figure>
 {% endstep %}
@@ -47,13 +47,13 @@ No módulo eSocial SST, abra a lista do S-2240. Escolha a unidade e, se quiser, 
 {% step %}
 ### Leia a situação
 
-Cada colaborador aparece como **Em dia**, **Sem S-2240**, **Condições mudaram** ou **Envio rejeitado ou com falha**. A coluna da fonte diz se os agentes vêm do inventário de riscos do GRO ou do cadastro do GHE.
+Cada colaborador aparece como **Em dia**, **Sem S-2240**, **Condições mudaram** ou **Envio rejeitado ou com falha**. Embaixo, o status do envio: Assinado, Aguardando o eSocial, Aceito, Rejeitado ou Falha de comunicação. Em **Lotação**, a fonte diz se os agentes vêm do inventário de riscos do GRO ou do cadastro do GHE.
 {% endstep %}
 
 {% step %}
 ### Corrija o que falta
 
-Os impedimentos dizem o que corrigir antes de enviar. Corrija no cadastro indicado e volte à lista.
+Os impedimentos aparecem em vermelho, com o link para corrigir: **Abrir o colaborador**, **Abrir a unidade**, **Abrir a configuração**, **Abrir o inventário** ou **Abrir os GHEs**. Corrija e volte à lista.
 {% endstep %}
 {% endstepper %}
 
@@ -67,7 +67,7 @@ Os impedimentos dizem o que corrigir antes de enviar. Corrija no cadastro indica
 | "...: informe a técnica de medição no inventário." | No GRO / PGR, complete a medição da linha. |
 | "...: a unidade ... da medição não corresponde a uma unidade do eSocial." | Use a unidade de medida aceita pelo eSocial (ex.: dB(A)). |
 | "Declare na configuração a eficácia dos EPIs e os requisitos da NR-06/NR-09." | Faça a declaração na [configuração](../configuracoes/configurar-esocial-sst.md). |
-| "Mais de 5000 colaboradores no filtro: escolha uma unidade." | Filtre por unidade. |
+| "Escolha uma unidade" | O filtro passou de 5.000 colaboradores. Escolha a **Unidade**. |
 
 ## Dúvidas comuns
 
@@ -83,6 +83,6 @@ Qualquer mudança nos agentes, nas medições, no EPC ou no EPI (inclusive o CA)
 
 <summary>Onde vejo os envios anteriores?</summary>
 
-No histórico do colaborador, com o recibo e o retorno do eSocial.
+Clique na linha do colaborador. Na prévia, a seção **Histórico** mostra cada S-2240, com o recibo, o status e o selo **Vigente** ou **Substituído**.
 
 </details>

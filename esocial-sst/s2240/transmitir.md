@@ -31,7 +31,7 @@ layout:
 
 ## Antes de começar
 
-* Envie o certificado A1 e ative a transmissão pela GNRx no empregador, nas configurações do eSocial. É a mesma configuração da CAT.
+* Envie o certificado A1 e ative a transmissão pela GNRx no empregador, em **Configurações › Empregador e certificado**. É a mesma configuração da CAT.
 * Corrija os impedimentos da [lista](acompanhar-situacao.md).
 
 ## Passo a passo
@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Escolha quem enviar
 
-Na lista do S-2240, marque os colaboradores (até 50) ou escolha a unidade para mandar todos os pendentes dela.
+Em **Situação dos colaboradores**, marque os colaboradores e clique em **Transmitir selecionados**, até 50 por vez. Ou escolha a **Unidade**, clique em **Transmitir pendentes da unidade** e confirme. Só dá para marcar quem não tem impedimento nem está aguardando o eSocial. Para um só, abra a prévia e clique em **Transmitir**.
 
 <figure><img src="../.gitbook/assets/esst-transmitir-01.png" alt="Lista do S-2240 com colaboradores marcados para transmitir"><figcaption><p>Transmitir</p></figcaption></figure>
 {% endstep %}
@@ -48,13 +48,13 @@ Na lista do S-2240, marque os colaboradores (até 50) ou escolha a unidade para 
 {% step %}
 ### Transmita
 
-Transmita. A GNRx assina e envia em lotes. O resultado mostra quantos foram enviados e quem ficou de fora, com o motivo.
+A GNRx assina e envia em lotes. O resultado mostra quantos S-2240 foram transmitidos e, em **Ficaram de fora**, quem não foi, com o motivo.
 {% endstep %}
 
 {% step %}
 ### Acompanhe o retorno
 
-A GNRx consulta o eSocial sozinha. A situação passa a mostrar o recibo, ou a rejeição com o motivo.
+O retorno chega sozinho em alguns minutos. O status passa de **Aguardando o eSocial** para **Aceito**, com o recibo, ou **Rejeitado**, com o motivo.
 {% endstep %}
 {% endstepper %}
 
@@ -64,7 +64,8 @@ A GNRx consulta o eSocial sozinha. A situação passa a mostrar o recibo, ou a r
 | --- | --- |
 | "Envie o certificado digital A1 nas Configurações do eSocial." | Envie o certificado. |
 | "A transmissão ao eSocial pela GNRx não está ativada para o empregador ...: ative em Configurações do eSocial, ou baixe o XML." | Ative a transmissão ou [baixe o XML](baixar-xml.md). |
-| "Sem empregador do eSocial." | Cadastre o empregador nas configurações do eSocial. |
+| "Sem empregador do eSocial." | Cadastre o empregador em **Configurações › Empregador e certificado**. |
+| "Até 50 colaboradores por envio. Desmarque ...." | Desmarque o excesso ou envie pela unidade. |
 
 ## Dúvidas comuns
 

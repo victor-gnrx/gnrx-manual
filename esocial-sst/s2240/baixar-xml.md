@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Baixe o XML
 
-Na lista do S-2240, baixe o XML do colaborador. Ele sai sem assinatura, para a folha assinar e transmitir.
+Clique na linha do colaborador e em **Baixar XML para a folha**. Em **Baixar o XML para a folha?**, clique em **Baixar XML**. Ele sai sem assinatura, para a folha assinar e transmitir.
 
 <figure><img src="../.gitbook/assets/esst-xml-01.png" alt="Opção de baixar o XML do S-2240 de um colaborador"><figcaption><p>Baixar o XML</p></figcaption></figure>
 {% endstep %}
@@ -53,7 +53,7 @@ Mande o arquivo para a folha ou a contabilidade transmitir.
 {% step %}
 ### Informe o recibo
 
-Quando a folha devolver o número do recibo, informe-o no S-2240 do colaborador.
+Quando a folha devolver o número, abra a prévia do colaborador. Em **Histórico**, clique em **Informar recibo**, preencha o **Número do recibo** e clique em **Salvar recibo**.
 {% endstep %}
 {% endstepper %}
 

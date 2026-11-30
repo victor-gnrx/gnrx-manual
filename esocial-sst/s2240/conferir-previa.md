@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra a prévia
 
-Na lista, abra a prévia do colaborador.
+Na **Situação dos colaboradores**, clique na linha do colaborador.
 
 <figure><img src="../.gitbook/assets/esst-previa-01.png" alt="Prévia do S-2240 com os agentes, a medição e o EPI com CA"><figcaption><p>Prévia do S-2240</p></figcaption></figure>
 {% endstep %}
@@ -47,13 +47,13 @@ Na lista, abra a prévia do colaborador.
 {% step %}
 ### Confira
 
-Confira a data de início da condição, o ambiente (setor e CNPJ), as atividades do cargo, cada agente com a avaliação e a medição, o EPC e o EPI com o CA, e os responsáveis.
+Confira **Ambiente e condição** (Condição desde, Estabelecimento com o CNPJ, Setor, Fonte e Atividades), **Agentes nocivos** (cada agente com a avaliação, a medição, o EPC, o EPI com os CAs e os requisitos da NR-6) e **Responsáveis pelos registros ambientais**. Se houver, **O que impede o envio** traz os links para corrigir.
 {% endstep %}
 
 {% step %}
 ### Leia os avisos
 
-Os avisos não impedem o envio, mas mostram o que ficou de fora. Ex.: agente sem código da Tabela 24 ou EPI sem CA.
+Em **Avisos (não impedem o envio)**, veja o que ficou de fora. Ex.: agente sem código da Tabela 24 ou EPI sem CA.
 {% endstep %}
 {% endstepper %}
 
@@ -63,7 +63,7 @@ Os avisos não impedem o envio, mas mostram o que ficou de fora. Ex.: agente sem
 
 <summary>O colaborador não tem agente nocivo.</summary>
 
-Ele vai como ausência de agente nocivo (09.01.001). Esse código não se mistura com outros.
+A prévia mostra "Sem agente nocivo: o colaborador vai com a ausência de agente, sem medição nem EPC/EPI." O código é o 09.01.001 e não se mistura com outros.
 
 </details>
 

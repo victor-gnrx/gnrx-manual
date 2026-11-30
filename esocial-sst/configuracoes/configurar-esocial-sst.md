@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra a configuração
 
-No módulo eSocial SST, abra a **Configuração do eSocial SST**.
+No módulo eSocial SST, clique em **Configurações › Configuração**. Enquanto nada foi salvo, aparece "Ainda não configurado: sem a obrigatoriedade e um responsável, nenhum S-2240 sai.".
 
 <figure><img src="../.gitbook/assets/esst-configuracao-01.png" alt="Configuração do eSocial SST com a data, as declarações e os responsáveis"><figcaption><p>Configuração do eSocial SST</p></figcaption></figure>
 {% endstep %}
@@ -47,19 +47,19 @@ No módulo eSocial SST, abra a **Configuração do eSocial SST**.
 {% step %}
 ### Informe a data de início
 
-Informe a data em que a empresa passou a enviar os eventos de SST ao eSocial, conforme o grupo dela. Nenhum S-2240 começa antes dessa data.
+Em **Obrigatoriedade**, informe o **Início dos eventos de SST**: a data em que a empresa passou a enviar os eventos de SST ao eSocial, conforme o grupo dela. Nenhum S-2240 começa antes dessa data.
 {% endstep %}
 
 {% step %}
 ### Declare EPC e EPI
 
-Declare se os EPCs são eficazes e se os EPIs são eficazes. Declare também se a empresa cumpre os requisitos da NR-6: medida de proteção, condição de funcionamento, uso ininterrupto, validade, troca periódica e higienização. Uma resposta vale para todos.
+Em **EPC e EPI**, responda **Os EPCs são eficazes?**, **Os EPIs são eficazes?** e **A empresa cumpre os requisitos da NR-6?** (medida de proteção, condição de funcionamento, uso ininterrupto, validade, troca periódica e higienização). Cada uma tem **Sim**, **Não** ou **Sem resposta**, e vale para todos.
 {% endstep %}
 
 {% step %}
 ### Cadastre os responsáveis
 
-Inclua cada responsável pelos registros ambientais: nome, CPF, conselho (CREA, CRM ou outro, com a sigla), número e UF. Sem responsável, nenhum S-2240 sai.
+Em **Responsáveis pelos registros ambientais**, clique em **Responsável**. Preencha **Nome**, **CPF**, **Órgão de classe** (CRM, CREA ou Outros; em Outros, informe a **Sigla**), **Número** e **UF**. Sem responsável, nenhum S-2240 sai.
 {% endstep %}
 
 {% step %}
@@ -79,6 +79,14 @@ Salve. Aparece "Configuração do eSocial SST salva".
 | "UF inválida do órgão de classe de ...." | Corrija a UF do conselho. |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>Onde fica o certificado A1?</summary>
+
+Em **Configurações › Empregador e certificado**. É a mesma tela de empregadores e certificado da CAT.
+
+</details>
 
 <details>
 
