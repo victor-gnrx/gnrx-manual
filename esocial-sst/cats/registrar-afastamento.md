@@ -61,9 +61,9 @@ Quando a pessoa voltar, clique em **Registrar retorno** e informe o **Primeiro d
 
 <details>
 
-<summary>Onde vejo os afastamentos enviados?</summary>
+<summary>Onde vejo os afastamentos?</summary>
 
-Em **Eventos › Afastamentos**, com a situação e o retorno do eSocial. Clique num deles para abrir **Afastamento de ...**, onde você envia o início, registra o retorno e envia o término. Para registrar um afastamento novo, abra a CAT do acidente.
+Em **Eventos › Afastamentos** ficam todos, inclusive os ainda não enviados. A lista abre em **Em aberto**; troque para **Encerrados** ou **Todos** e filtre por **Unidade** ou **Colaborador**. Ela mostra o período e a situação do **Início no eSocial** e do **Término no eSocial**. Clique num deles para abrir **Afastamento de ...**, onde você envia o início, registra o retorno e envia o término. Para registrar um afastamento novo, abra a CAT do acidente.
 
 </details>
 
