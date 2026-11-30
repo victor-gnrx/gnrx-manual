@@ -37,17 +37,17 @@ layout:
 
 {% stepper %}
 {% step %}
-### Abra a participação
+### Clique em Registrar participação
 
-Na avaliação, abra a aba Participação e crie um registro.
+Na avaliação, clique na aba **Participação** e depois em **Registrar participação**. Para a devolutiva do resultado, use **Registrar devolutiva**.
 
-<figure><img src="../.gitbook/assets/psico-participacao-01.png" alt="Registro de participação com o tipo, a data e o número de participantes"><figcaption><p>Participação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-participacao-01.png" alt="Diálogo Registrar participação com o tipo, a data e os participantes"><figcaption><p>Registrar participação</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Preencha
 
-Escolha o tipo: consulta ou escuta, devolutiva do resultado, reunião da CIPA, roda de conversa ou outro. Informe a data, **quantas** pessoas participaram e o que foi feito.
+Escolha o **Tipo**: consulta ou escuta, devolutiva do resultado, reunião da CIPA, roda de conversa ou outro. Informe a **Data**, quantos **Participantes** houve e **O que aconteceu**.
 {% endstep %}
 
 {% step %}
@@ -62,6 +62,14 @@ Não escreva nome de trabalhador no registro. Informe só quantas pessoas partic
 {% endhint %}
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>Onde fica o atalho da devolutiva?</summary>
+
+No resultado da campanha encerrada, clique em **Registrar devolutiva**. A avaliação abre na aba **Participação**, já no tipo devolutiva. O botão aparece enquanto não há devolutiva registrada.
+
+</details>
 
 <details>
 

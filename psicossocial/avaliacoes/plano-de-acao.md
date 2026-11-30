@@ -37,33 +37,35 @@ layout:
 
 {% stepper %}
 {% step %}
-### Abra o plano
+### Clique em Nova ação
 
-Na avaliação, abra a aba Plano de ação e crie uma ação.
+Na avaliação, clique na aba **Plano de ação** e depois em **Nova ação**.
 
-<figure><img src="../.gitbook/assets/psico-plano-01.png" alt="Plano de ação com as ações por fator e grupo"><figcaption><p>Plano de ação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-plano-01.png" alt="Plano de ação com as ações por fator e grupo, prazo e situação"><figcaption><p>Plano de ação</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Preencha o 5W2H
 
-Escolha o fator e o grupo. Preencha o quê, por quê, o responsável, o prazo, o local, como e o custo. Dê a prioridade.
+Escolha o **Fator** e o **Grupo** (ou **Unidade toda**). Preencha **O que fazer**, **Por quê**, **Responsável**, **Prazo**, **Custo (R$)**, **Onde** e **Como**. Escolha a **Prioridade**: Baixa, Média, Alta ou Urgente. Clique em **Incluir ação**.
 {% endstep %}
 
 {% step %}
 ### Acompanhe
 
-Atualize a situação (planejada, em andamento ou concluída) e o andamento em porcentagem.
+Abra a ação e mude a **Situação**: Planejada, Em andamento ou Concluída. Em andamento, ajuste o **Andamento** em porcentagem. Clique em **Salvar**.
 {% endstep %}
 {% endstepper %}
 
-## Deu errado?
-
-{% hint style="warning" %}
-**"Ação concluída não sai do plano: ela é a evidência do que foi feito."**: a ação concluída não pode ser excluída.
-{% endhint %}
-
 ## Dúvidas comuns
+
+<details>
+
+<summary>Não consigo remover uma ação.</summary>
+
+Ação concluída não sai: é a evidência do que foi feito.
+
+</details>
 
 <details>
 

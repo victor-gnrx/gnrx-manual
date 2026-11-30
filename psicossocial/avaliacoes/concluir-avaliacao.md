@@ -41,7 +41,7 @@ layout:
 {% step %}
 ### Confira o responsável
 
-Na avaliação, confira se o responsável técnico está informado.
+Na avaliação, o quadro **Para concluir:** mostra o que falta: o responsável técnico, um método registrado e a análise técnica de pelo menos um fator, na aba **Análise**.
 {% endstep %}
 
 {% step %}

@@ -32,34 +32,35 @@ layout:
 ## Antes de começar
 
 * Faça a [análise técnica](analisar-fatores.md), com pelo menos um fator presente.
-* Com o GRO / PGR, tenha o rascunho do inventário da unidade aberto.
+* Com o GRO / PGR, abra a revisão do inventário da unidade.
 
 ## Passo a passo
 
 {% stepper %}
 {% step %}
-### Leve ao inventário
+### Clique em levar
 
-Na aba Análise, use o botão de levar ao inventário do GRO (ou aos riscos do GHE, sem o GRO).
+Na aba **Análise**, clique em **Levar ao inventário do GRO**. Sem o GRO / PGR, o botão é **Levar aos riscos do GHE**. Ele fica desligado enquanto não há fator presente.
 
-<figure><img src="../.gitbook/assets/psico-integrar-01.png" alt="Resultado da integração com os fatores incluídos e a lista manual"><figcaption><p>Levar ao inventário</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-integrar-01.png" alt="Diálogo Fatores levados com os fatores incluídos e a lista manual"><figcaption><p>Fatores levados</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Confira o resultado
 
-* **Com o GRO / PGR:** cada fator entra como linha no rascunho do inventário da unidade. Revise e publique lá.
-* **Sem o GRO / PGR:** o fator passa a constar nos riscos do GHE, e a Ordem de Serviço passa a citá-lo.
-* **Recorte por setor ou cargo, ou a unidade toda:** não há GHE para a linha. A lista mostra o que você inclui à mão.
+Abre **Fatores levados**:
+
+* **Com o GRO / PGR:** os fatores entram no rascunho do inventário da unidade. Clique em **Abrir o inventário**, revise e publique lá.
+* **Sem o GRO / PGR:** os fatores passam a constar nos riscos do GHE, e a Ordem de Serviço passa a citá-los.
+* **Recorte por setor ou cargo, ou a unidade toda:** não há GHE para a linha. A lista mostra o fator, o grupo e o nível para você incluir à mão.
 {% endstep %}
 {% endstepper %}
 
 ## Deu errado?
 
-| Mensagem na tela | O que fazer |
-| --- | --- |
-| "A unidade não tem rascunho de inventário no GRO. Abra a revisão do inventário e integre de novo." | No GRO / PGR, abra a revisão do inventário e volte aqui. |
-| "Nenhum fator presente na análise: não há o que levar ao inventário ou ao GHE." | Marque os fatores presentes na análise. |
+{% hint style="warning" %}
+**"O inventário da unidade não tem revisão aberta. Abra a revisão do inventário e tente de novo."**: no GRO / PGR, clique em **Abrir revisão** no inventário da unidade e volte aqui.
+{% endhint %}
 
 ## Dúvidas comuns
 

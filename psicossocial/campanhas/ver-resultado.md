@@ -53,7 +53,7 @@ Cada dimensão em cada grupo sai como **Favorável**, **Atenção** ou **Desfavo
 {% step %}
 ### Confira a adesão
 
-Veja a adesão de cada grupo. Abaixo de 60%, aparece um alerta.
+Veja a adesão de cada grupo. Abaixo de 60%, aparece um alerta. Depois de apresentar o resultado aos trabalhadores, clique em **Registrar devolutiva**. Veja [Registrar a participação](../avaliacoes/registrar-participacao.md).
 {% endstep %}
 {% endstepper %}
 

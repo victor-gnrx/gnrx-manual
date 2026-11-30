@@ -38,45 +38,45 @@ layout:
 
 {% stepper %}
 {% step %}
-### Abra a análise
+### Abra a aba Análise
 
-Na avaliação, abra a aba Análise. A grade mostra os fatores por grupo, mais a linha da unidade toda.
+Na avaliação, clique na aba **Análise**. No topo, **Unidade, últimos 12 meses** mostra **Denúncias de assédio**, **Afastamentos** e **Acidentes**. Na grade, as linhas são os fatores, e as colunas são **Unidade toda** e os grupos.
 
 <figure><img src="../.gitbook/assets/psico-analise-01.png" alt="Grade de fatores por grupo com as evidências e os indicadores da unidade"><figcaption><p>Análise técnica</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Veja as evidências
+### Abra a célula
 
-Em cada célula, veja a faixa do questionário e os achados dos levantamentos. Em cima, os indicadores da unidade nos últimos 12 meses: denúncias de assédio, afastamentos e acidentes.
+A célula tracejada ainda não foi analisada. Ela mostra **Analisar** ou as evidências: a faixa do questionário (**Favorável**, **Atenção** ou **Desfavorável**) e quantos achados há nos levantamentos. Clique nela.
 {% endstep %}
 
 {% step %}
-### Decida cada fator
+### Decida o fator
 
-Abra a célula e marque presente ou não identificado. Se presente, informe a exposição, a probabilidade e a severidade: o nível sai da matriz na hora. Escreva sempre a justificativa.
+Confira as **Evidências**. Se quiser, marque **Considerar os indicadores da unidade (denúncias, afastamentos e acidentes)**. Em **Conclusão**, escolha **Presente** ou **Não identificado**. Se presente, escolha a **Exposição** e clique na célula da matriz em **Probabilidade × severidade**: o nível aparece ao lado, com as **Medidas recomendadas** do fator. Escreva a **Justificativa**.
 
-<figure><img src="../.gitbook/assets/psico-analise-02.png" alt="Formulário do fator com presente, matriz e justificativa"><figcaption><p>Decisão do fator</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-analise-02.png" alt="Diálogo do fator com as evidências, a conclusão, a matriz e a justificativa"><figcaption><p>Decisão do fator</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Salve
+### Grave
 
-Salve a análise. Depois, [leve os fatores presentes ao inventário](levar-ao-inventario.md).
+Clique em **Gravar análise**. A célula passa a mostrar o nível, na cor da matriz, ou **Não identificado**. Depois, [leve os fatores presentes ao inventário](levar-ao-inventario.md).
 {% endstep %}
 {% endstepper %}
 
 ## Deu errado?
 
 {% hint style="warning" %}
-**"Informe o responsável técnico da avaliação antes da análise: é ele quem decide sobre os fatores."**: edite a avaliação e informe o responsável técnico.
+**"Informe o responsável técnico (em Editar) para analisar."**: edite a avaliação e informe o responsável técnico.
 {% endhint %}
 
 ## Dúvidas comuns
 
 <details>
 
-<summary>Por que registrar o "não identificado"?</summary>
+<summary>Por que registrar o "Não identificado"?</summary>
 
 Porque é ele que sustenta, na fiscalização, um inventário sem aquele fator. O MTE aceita o inventário sem risco psicossocial quando o processo que afastou o risco está documentado.
 
@@ -84,9 +84,9 @@ Porque é ele que sustenta, na fiscalização, um inventário sem aquele fator. 
 
 <details>
 
-<summary>O número de denúncias não aparece.</summary>
+<summary>As denúncias aparecem como "1 ou 2".</summary>
 
-Com 1 ou 2 denúncias, o número fica escondido, para não identificar ninguém.
+Com 1 ou 2 denúncias, o número exato fica escondido, para não identificar ninguém.
 
 </details>
 
@@ -94,6 +94,14 @@ Com 1 ou 2 denúncias, o número fica escondido, para não identificar ninguém.
 
 <summary>Mudei a matriz. A análise muda?</summary>
 
-Não. A matriz fica congelada na primeira análise da avaliação.
+Não. A análise usa a matriz do GRO / PGR ou a da configuração, e ela fica congelada na primeira análise da avaliação.
+
+</details>
+
+<details>
+
+<summary>Errei uma análise.</summary>
+
+Abra a célula e grave de novo, ou clique em **Remover análise**.
 
 </details>
