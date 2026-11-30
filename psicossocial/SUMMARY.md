@@ -59,6 +59,7 @@
 
 * [Criar uma avaliação](avaliacoes/criar-avaliacao.md)
 * [Abrir o questionário](campanhas/abrir-campanha.md)
+* [Enviar os convites por e-mail e WhatsApp](campanhas/enviar-convites.md)
 * [Acompanhar a adesão](campanhas/acompanhar-adesao.md)
 * [Ver o resultado do questionário](campanhas/ver-resultado.md)
 * [Registrar um levantamento qualitativo](avaliacoes/registrar-levantamento.md)
@@ -67,6 +68,9 @@
 * [Criar o plano de ação psicossocial](avaliacoes/plano-de-acao.md)
 * [Registrar a participação dos trabalhadores](avaliacoes/registrar-participacao.md)
 * [Concluir uma avaliação](avaliacoes/concluir-avaliacao.md)
+* [Baixar a AEP psicossocial](avaliacoes/baixar-aep.md)
+* [Baixar a devolutiva aos trabalhadores](avaliacoes/baixar-devolutiva.md)
+* [Reaplicar uma avaliação e comparar](avaliacoes/reaplicar-avaliacao.md)
 * [Responder a pesquisa (trabalhador)](campanhas/responder-pesquisa.md)
 
 ## Configurações

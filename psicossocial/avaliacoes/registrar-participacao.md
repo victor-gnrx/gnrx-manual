@@ -65,6 +65,14 @@ Não escreva nome de trabalhador no registro. Informe só quantas pessoas partic
 
 <details>
 
+<summary>Tem um documento pronto para a devolutiva?</summary>
+
+Sim. Veja [Baixar a devolutiva aos trabalhadores](baixar-devolutiva.md).
+
+</details>
+
+<details>
+
 <summary>Onde fica o atalho da devolutiva?</summary>
 
 No resultado da campanha encerrada, clique em **Registrar devolutiva**. A avaliação abre na aba **Participação**, já no tipo devolutiva. O botão aparece enquanto não há devolutiva registrada.

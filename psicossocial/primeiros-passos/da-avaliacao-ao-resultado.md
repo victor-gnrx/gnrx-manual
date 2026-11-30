@@ -102,6 +102,4 @@ Registre a consulta ou a devolutiva aos trabalhadores e conclua a avaliação. V
 {% endstep %}
 {% endstepper %}
 
-{% hint style="info" %}
-Em breve: a AEP psicossocial em PDF e em Word.
-{% endhint %}
+Depois de concluir, [baixe a AEP psicossocial](../avaliacoes/baixar-aep.md), o documento da NR-17. Para medir o efeito das medidas, [reaplique a avaliação](../avaliacoes/reaplicar-avaliacao.md).

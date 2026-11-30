@@ -76,6 +76,14 @@ Os códigos aparecem **uma vez só**, na abertura. O GNRx não guarda o código 
 
 <details>
 
+<summary>Posso mandar o link por e-mail ou WhatsApp?</summary>
+
+Sim. Veja [Enviar os convites por e-mail e WhatsApp](enviar-convites.md).
+
+</details>
+
+<details>
+
 <summary>Um trabalhador perdeu o código.</summary>
 
 Clique em **Gerar código novo** para ele. O antigo deixa de valer. Veja [Acompanhar a adesão](acompanhar-adesao.md).

@@ -1,0 +1,68 @@
+---
+description: "Baixe a devolutiva do resultado para apresentar aos trabalhadores."
+icon: bullhorn
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: false
+  tags:
+    visible: true
+  actions:
+    visible: true
+---
+
+# Baixar a devolutiva aos trabalhadores
+
+**Para que serve:** gerar o documento que apresenta aos trabalhadores o resultado somado e o que a empresa vai fazer. Serve para o mural, o e-mail ou a reunião.
+
+{% hint style="info" %}
+**Quem pode fazer:** Supervisor, Gestor ou Administrador, com a permissão de visualizar as avaliações psicossociais e o andamento.
+{% endhint %}
+
+## Antes de começar
+
+* [Encerre a campanha](../campanhas/acompanhar-adesao.md) e monte o [plano de ação](plano-de-acao.md).
+
+## Passo a passo
+
+{% stepper %}
+{% step %}
+### Baixe
+
+Na avaliação, baixe a devolutiva em PDF ou em Word.
+
+<figure><img src="../.gitbook/assets/psico-devolutiva-01.png" alt="Devolutiva com o resultado em semáforo e as ações"><figcaption><p>Devolutiva</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Entregue
+
+Apresente aos trabalhadores. A devolutiva traz só o resultado somado, em semáforo (sem médias nem nomes), as ações e o anonimato explicado.
+{% endstep %}
+
+{% step %}
+### Registre a devolutiva
+
+Depois de entregar, clique em **Registrar devolutiva**, na aba **Participação**. Veja [Registrar a participação](registrar-participacao.md).
+{% endstep %}
+{% endstepper %}
+
+## Dúvidas comuns
+
+<details>
+
+<summary>A devolutiva mostra a nota de cada grupo?</summary>
+
+Não. Mostra só o semáforo de cada dimensão, sem médias.
+
+</details>
