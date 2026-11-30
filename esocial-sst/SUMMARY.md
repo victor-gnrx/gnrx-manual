@@ -67,6 +67,15 @@
 * [Preencher e enviar a CAT](cats/preencher-e-enviar-cat.md)
 * [Registrar o afastamento](cats/registrar-afastamento.md)
 
+## Saúde ocupacional
+
+* [Cadastrar exames e médicos](saude/cadastrar-exames-e-medicos.md)
+* [Montar a matriz de exames por GHE](saude/montar-matriz-exames.md)
+* [Emitir um ASO](saude/emitir-aso.md)
+* [Importar o ASO da clínica](saude/importar-aso.md)
+* [Acompanhar os vencimentos dos exames](saude/acompanhar-vencimentos.md)
+* [Enviar o S-2220](saude/enviar-s2220.md)
+
 ## Eventos
 
 * [Ver o painel de eventos do eSocial](eventos/painel-de-eventos.md)

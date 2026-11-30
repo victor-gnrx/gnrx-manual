@@ -23,7 +23,7 @@ layout:
 
 # Ver o painel de eventos do eSocial
 
-**Para que serve:** ver num só lugar todos os envios da empresa ao eSocial (CAT, afastamento e S-2240), com a situação de cada um.
+**Para que serve:** ver num só lugar todos os envios da empresa ao eSocial (CAT, afastamento, S-2240 e S-2220), com a situação de cada um.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de visualizar a situação do S-2240 dos colaboradores ou a de preencher a CAT (S-2210).
@@ -49,7 +49,7 @@ Use **Evento**, **Situação** (Assinado, Aguardando o eSocial, Aceito, Rejeitad
 {% step %}
 ### Abra a origem
 
-Na lista, veja o evento, o colaborador, a situação e o **Retorno** (o recibo ou a resposta do eSocial). Clique na linha para abrir a CAT, o afastamento ou o S-2240 do colaborador e corrigir.
+Na lista, veja o evento, o colaborador, a situação e o **Retorno** (o recibo ou a resposta do eSocial). Clique na linha para abrir a CAT, o afastamento, o S-2240 ou o ASO do colaborador e corrigir.
 {% endstep %}
 {% endstepper %}
 
