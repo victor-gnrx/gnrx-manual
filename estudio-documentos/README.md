@@ -26,7 +26,7 @@ layout:
 **Para que serve:** definir o visual de todos os PDFs da empresa (cores, fontes, capa, cabeçalho e rodapé) e ligar a assinatura digital ICP-Brasil.
 
 {% hint style="info" %}
-O Estúdio fica em **Configurações › Documentos**, em qualquer módulo. Um tema vale para todos os documentos da empresa. Já usam o tema a OS e o PGR (GRO / PGR) e a APR e a PT (Trabalho Seguro).
+O Estúdio fica em **Configurações › Documentos**, em qualquer módulo. Um tema vale para todos os documentos da empresa. Já usam o tema o PGR, a Ordem de Serviço, a APR e a Permissão de Trabalho.
 {% endhint %}
 
 ## Comece por aqui
