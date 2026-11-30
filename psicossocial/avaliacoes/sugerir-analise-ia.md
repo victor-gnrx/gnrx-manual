@@ -31,6 +31,7 @@ layout:
 
 ## Antes de começar
 
+* Informe o responsável técnico na [avaliação](criar-avaliacao.md). Sem ele, o botão não aparece.
 * Tenha pelo menos uma evidência: um [questionário encerrado](../campanhas/acompanhar-adesao.md) ou um [levantamento](registrar-levantamento.md).
 
 ## Passo a passo
@@ -39,7 +40,7 @@ layout:
 {% step %}
 ### Peça a sugestão
 
-Na aba **Análise**, peça a sugestão da IA. Leia o aviso que acompanha o rascunho.
+Na aba **Análise**, clique em **Sugerir análise com IA**. Aparece "... sugestões da IA na grade. Nada foi gravado.". Acima da grade, a seção **Rascunho da IA** traz o aviso, que aparece sempre, e o resumo.
 
 <figure><img src="../.gitbook/assets/psico-ia-01.png" alt="Grade da análise com as sugestões da IA e a confiança de cada uma"><figcaption><p>Sugestão da IA</p></figcaption></figure>
 {% endstep %}
@@ -47,13 +48,13 @@ Na aba **Análise**, peça a sugestão da IA. Leia o aviso que acompanha o rascu
 {% step %}
 ### Revise cada fator
 
-Cada sugestão preenche a célula com a marca de sugerido pela IA: presente ou não identificado, probabilidade e severidade, a justificativa e a confiança (baixa, média ou alta). Aceite, edite ou descarte.
+As células sugeridas ficam com borda verde tracejada, com "IA · presente" ou "IA · não identificado" e a confiança (baixa, média ou alta). Abra cada uma: o quadro "Sugerido pela IA" fica no topo, e o formulário já vem preenchido. Ajuste o que precisar ou clique em **Descartar sugestão**. Se a célula já tinha uma análise gravada, use **Usar a sugestão** para trocar.
 {% endstep %}
 
 {% step %}
 ### Grave o que você decidiu
 
-Só o que você gravar vale. Clique em **Gravar análise** em cada fator que aceitar. As ações sugeridas viram atalhos para criar a ação no [plano](plano-de-acao.md).
+Só o que você gravar vale. Clique em **Gravar análise** em cada fator que aceitar: a marca da IA some da célula. Em **Ações sugeridas**, clique em **Criar ação** para abrir **Nova ação** já preenchida no [plano](plano-de-acao.md). Para jogar fora o resto, clique em **Descartar rascunho**.
 {% endstep %}
 {% endstepper %}
 
@@ -68,6 +69,8 @@ A IA não grava nada sozinha. Quem decide e salva é o responsável técnico.
 | "Ainda não há evidência para a IA analisar: encerre um questionário ou registre um levantamento." | Encerre um questionário ou registre um levantamento. |
 | "A IA não respondeu agora. Tente de novo em instantes." | Espere um pouco e peça de novo. |
 | "A IA devolveu um rascunho fora do formato. Tente de novo." | Peça de novo. |
+| "IA indisponível: o servidor não está configurado para a sugestão. A análise segue à mão, célula por célula." | Faça a [análise à mão](analisar-fatores.md). Avise o suporte. |
+| "A IA não sugeriu nenhuma análise." | Faça a [análise à mão](analisar-fatores.md). |
 
 ## Dúvidas comuns
 
