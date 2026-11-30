@@ -53,7 +53,7 @@ Cada colaborador aparece como **Em dia**, **Sem S-2240**, **Condições mudaram*
 {% step %}
 ### Corrija o que falta
 
-Os impedimentos aparecem em vermelho, com o link para corrigir: **Abrir o colaborador**, **Abrir a unidade**, **Abrir a configuração**, **Abrir o inventário** ou **Abrir os GHEs**. Corrija e volte à lista.
+Os impedimentos aparecem em vermelho, com o link para corrigir: **Abrir o colaborador**, **Abrir a unidade**, **Abrir a configuração**, **Abrir o inventário** ou **Abrir o GHE**. Nos impedimentos de medição, o link abre direto o inventário ou o GHE certo. Corrija e volte à lista.
 {% endstep %}
 {% endstepper %}
 

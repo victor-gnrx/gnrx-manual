@@ -68,6 +68,14 @@ Quando a folha devolver o número, abra a prévia do colaborador. Em **Históric
 
 <details>
 
+<summary>Informei o recibo errado.</summary>
+
+No **Histórico**, clique em **Corrigir recibo**. A janela **Corrigir o recibo** abre com o número atual. Corrija e salve. Aparece "Recibo corrigido.".
+
+</details>
+
+<details>
+
 <summary>Baixar o XML já conta como enviado?</summary>
 
 Ao baixar, o S-2240 passa a ser o vigente do colaborador, e o anterior fica como substituído. Informe o recibo quando a folha transmitir.
