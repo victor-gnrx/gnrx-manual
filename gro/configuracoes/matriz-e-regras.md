@@ -49,7 +49,7 @@ Em **Matriz de risco**, use de 3 a 5 graus de probabilidade e de severidade. Em 
 {% step %}
 ### Ajuste as regras
 
-Em **Revisar a cada (meses)**, informe de 1 a 24. Em **Ordem de Serviço**, ligue **Emitir sozinha ao publicar** e, se quiser, o **Texto próprio da empresa**. Em **O que vai para o GHE ao publicar**, escolha **Itens de proteção** e **Treinamentos**.
+Em **Revisão do inventário**, informe **Revisar a cada (meses)**: até 24. Se a empresa tem certificação do sistema de gestão de SST, preencha **Certificação do sistema de gestão de SST (opcional)**: aí a revisão vai até 36 meses. Em **Ordem de Serviço**, ligue **Emitir sozinha ao publicar** e, se quiser, o **Texto próprio da empresa**. Em **O que vai para o GHE ao publicar**, escolha **Itens de proteção** e **Treinamentos**.
 {% endstep %}
 
 {% step %}
@@ -81,6 +81,6 @@ Não. A versão publicada fica como foi avaliada.
 
 <summary>O PGRTR da NR-31 revisa a cada 3 anos. Como faço?</summary>
 
-Use o modelo pronto do PGRTR em [Modelo do PGR](modelo-pgr.md). Ele sugere a revisão em 36 meses.
+Use o modelo pronto do PGRTR em [Modelo do PGR](modelo-pgr.md). Com ele, a revisão vai até 36 meses.
 
 </details>

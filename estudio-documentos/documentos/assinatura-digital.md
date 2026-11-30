@@ -31,7 +31,8 @@ layout:
 
 ## Antes de começar
 
-* Envie o certificado A1 (e-CNPJ da empresa ou e-CPF do responsável técnico) na tela do eSocial: **Gestão de Acidentes › Configurações › eSocial**. É o mesmo certificado do eSocial.
+* Tenha o certificado A1 (e-CNPJ da empresa ou e-CPF do responsável técnico), em arquivo .pfx ou .p12, e a senha. É o mesmo cadastro do eSocial: se já foi enviado lá, ele aparece aqui.
+* Para enviar ou trocar o certificado, você precisa da permissão de gerenciar os certificados do eSocial.
 
 ## Passo a passo
 
@@ -47,7 +48,7 @@ Em **Configurações › Documentos**, vá até **Assinatura digital (ICP-Brasil
 {% step %}
 ### Escolha o certificado
 
-Escolha o certificado na lista (e-CNPJ ou e-CPF, com a validade). Se ele não estiver lá, clique em **Enviar ou trocar certificado**.
+Escolha o certificado na lista (e-CNPJ ou e-CPF, com a validade). Se ele não estiver lá, abra **Certificados** e envie o arquivo ali mesmo.
 {% endstep %}
 
 {% step %}
@@ -58,17 +59,18 @@ Baixe um documento. O bloco de assinaturas mostra "Assinado digitalmente com cer
 {% endstepper %}
 
 {% hint style="warning" %}
-**Se o certificado vencer, o PDF não sai** até você trocar. É de propósito: melhor do que entregar sem a assinatura que a empresa espera. Envie o certificado novo no eSocial e escolha-o aqui.
+**Se o certificado vencer, o PDF não sai** até você trocar. É de propósito: melhor do que entregar sem a assinatura que a empresa espera. Envie o certificado novo em **Certificados** e escolha-o na lista.
 {% endhint %}
 
 ## Deu errado?
 
 | Mensagem na tela | O que fazer |
 | --- | --- |
-| "O certificado escolhido para assinar os documentos venceu em .... Envie o novo certificado e escolha-o em Documentos > Assinatura digital." | Envie o certificado novo no eSocial e escolha-o aqui. |
+| "O certificado escolhido para assinar os documentos venceu em .... Envie o novo certificado e escolha-o em Documentos > Assinatura digital." | Envie o certificado novo em **Certificados** e escolha-o na lista. |
 | "O certificado escolhido para assinar os documentos foi desativado. Escolha outro em Documentos > Assinatura digital ou desligue a assinatura." | Escolha outro certificado ou **Sem assinatura digital**. |
 | "Este certificado venceu em ...." | Escolha um certificado na validade. |
-| "Certificado não encontrado ou desativado. Envie o certificado na tela de certificados do eSocial." | Envie o certificado no eSocial. |
+| "Certificado não encontrado ou desativado. Envie o certificado na tela de certificados do eSocial." | Envie o certificado em **Certificados**. |
+| "Peça a um administrador da empresa" | Você não tem a permissão de certificados do eSocial. Peça a um Administrador. |
 
 ## Dúvidas comuns
 

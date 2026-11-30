@@ -108,6 +108,6 @@ Não. O rascunho fica guardado. Você pode avaliar as linhas aos poucos e public
 
 <summary>De quanto em quanto tempo revejo o PGR?</summary>
 
-No prazo de **Revisar a cada (meses)** da [configuração](../configuracoes/matriz-e-regras.md), até 24 meses pela NR-1. A data aparece em **Revisar até**. Para revisar, veja [Abrir uma revisão](../inventario/revisar-inventario.md).
+No prazo de **Revisar a cada (meses)** da [configuração](../configuracoes/matriz-e-regras.md), até 24 meses pela NR-1 (36 com certificação do sistema de gestão de SST ou no PGRTR). A data aparece em **Revisar até**. Para revisar, veja [Abrir uma revisão](../inventario/revisar-inventario.md).
 
 </details>
