@@ -26,7 +26,7 @@ layout:
 **Para que serve:** enviar ao eSocial o S-2240 (condições ambientais do trabalho e agentes nocivos) de cada colaborador, montado a partir do que a empresa já cadastrou.
 
 {% hint style="info" %}
-O eSocial SST é um módulo. Ele aparece no seletor de módulos. O S-2210 (CAT) e o S-2230 (afastamento) continuam no módulo Gestão de Acidentes.
+O eSocial SST é um módulo. Ele aparece no seletor de módulos. O menu tem **Estruturas**, **S-2240** e **Configurações**. O S-2210 (CAT) e o S-2230 (afastamento) continuam no módulo Gestão de Acidentes.
 {% endhint %}
 
 ## De onde vêm os agentes
