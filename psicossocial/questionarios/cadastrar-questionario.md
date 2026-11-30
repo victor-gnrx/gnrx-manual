@@ -56,7 +56,7 @@ Cadastre as escalas de resposta (ex.: de "Nunca" a "Sempre"), com 2 a 11 opçõe
 
 Para cada dimensão (ex.: Demandas no trabalho), escolha **Maior é pior** ou **Maior é melhor**, ajuste **Favorável até** e **Desfavorável a partir de** e marque os **Fatores do Guia do MTE**. Inclua as perguntas. Marque **Invertida** na pergunta escrita no sentido contrário ao da dimensão. Clique em **Salvar rascunho**.
 
-Se o questionário já está pronto num arquivo, use **Colar JSON**. Veja o formato em [Colar o conteúdo pronto](#colar-o-conteudo-pronto).
+Se o questionário já está pronto num arquivo, use **Colar JSON**. O formato está em **Colar o conteúdo pronto**, mais abaixo.
 {% endstep %}
 
 {% step %}
