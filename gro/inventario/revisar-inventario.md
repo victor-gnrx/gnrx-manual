@@ -73,6 +73,6 @@ Só se você pedir. Clique em **Usar a matriz nova**. As linhas fora da matriz n
 
 <summary>A OS dos colaboradores muda?</summary>
 
-Sim. Quando a versão nova é publicada, a OS de cada um fica pendente para reemitir. Veja [Emitir as OS](../os/emitir-os.md).
+Com o módulo Ordem de Serviço, sim. Quando a versão nova é publicada, a OS de cada um fica pendente para reemitir.
 
 </details>

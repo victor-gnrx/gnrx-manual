@@ -42,7 +42,7 @@ layout:
 
 Em **Ordens de Serviço**, clique em **Ver OS** no colaborador. Confira com ele os riscos, os itens de proteção e os treinamentos.
 
-<figure><img src="../.gitbook/assets/gro-os-ciencia-01.png" alt="Ordem de Serviço aguardando ciência com os riscos, EPIs e treinamentos"><figcaption><p>Ordem de Serviço</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/os-ciencia-01.png" alt="Ordem de Serviço aguardando ciência com os riscos, EPIs e treinamentos"><figcaption><p>Ordem de Serviço</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -50,7 +50,7 @@ Em **Ordens de Serviço**, clique em **Ver OS** no colaborador. Confira com ele 
 
 Clique em **Registrar ciência**. Escolha **Escrita** (o colaborador assina na tela) ou **Facial** (o GNRx confere o rosto com o cadastro). Clique em **Confirmar assinatura**. Aparece "Ciência registrada.".
 
-<figure><img src="../.gitbook/assets/gro-os-ciencia-02.png" alt="Janela de assinatura com as opções Escrita e Facial"><figcaption><p>Registrar ciência</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/os-ciencia-02.png" alt="Janela de assinatura com as opções Escrita e Facial"><figcaption><p>Registrar ciência</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -68,6 +68,6 @@ Enquanto ela aguarda a ciência, clique em **Cancelar OS** e informe o motivo. O
 
 <summary>Dá para baixar a OS?</summary>
 
-Sim. Na OS, clique em **Baixar PDF** ou **Baixar Word**. O Word é uma cópia editável; a versão oficial é o PDF.
+Sim. Na OS, clique em **Baixar PDF** ou **Baixar Word**. O Word é uma cópia editável; a versão oficial é o PDF, com a [assinatura digital](../documentos/assinatura-digital.md), se a empresa ligou.
 
 </details>

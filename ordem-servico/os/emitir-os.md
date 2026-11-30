@@ -23,7 +23,7 @@ layout:
 
 # Emitir as Ordens de Serviço
 
-**Para que serve:** entregar a cada colaborador a OS da NR-1 com os riscos, as medidas, os EPIs e os treinamentos dos GHEs dele. A OS fica pendente sozinha quando o cargo, o GHE ou o inventário mudam.
+**Para que serve:** entregar a cada colaborador a OS da NR-1 com os riscos, as medidas, os EPIs e os treinamentos dos GHEs dele.
 
 {% hint style="info" %}
 **Quem pode fazer:** Supervisor, Gestor ou Administrador, com a permissão de emitir, coletar a ciência e cancelar Ordens de Serviço.
@@ -31,8 +31,9 @@ layout:
 
 ## Antes de começar
 
-* Tenha o inventário da unidade [publicado](../inventario/publicar-inventario.md).
-* Coloque cada colaborador em um GHE.
+* Coloque cada colaborador em um [GHE](../estruturas/ghes/criar-ghe.md).
+* Sem o módulo GRO / PGR, cadastre os riscos de cada GHE. A OS sai deles.
+* Se quiser, [configure a OS](../configuracoes/configurar-os.md) com o texto e o PGR de referência.
 
 ## Passo a passo
 
@@ -40,9 +41,9 @@ layout:
 {% step %}
 ### Abra as pendências
 
-Clique em **Ordens de Serviço**. Deixe ligado **Só quem precisa de OS**. A coluna **Situação da OS** diz o motivo: sem OS, mudança de função ou novo inventário.
+Clique em **Ordens de Serviço**. Deixe ligado **Só quem precisa de OS**. A coluna **Situação da OS** diz o motivo: sem OS, mudança de função, novo inventário ou mudança nos riscos do GHE.
 
-<figure><img src="../.gitbook/assets/gro-os-01.png" alt="Ordens de Serviço com os colaboradores pendentes e o botão de emitir"><figcaption><p>OS pendentes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/os-emitir-01.png" alt="Ordens de Serviço com os colaboradores pendentes e o botão de emitir"><figcaption><p>OS pendentes</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -56,7 +57,7 @@ Escolha a unidade e clique em **Emitir para os pendentes da unidade**. Para algu
 
 Aparece **Emissão concluída**. Quem não está em nenhum GHE fica de fora e aparece na lista.
 
-<figure><img src="../.gitbook/assets/gro-os-02.png" alt="Janela Emissão concluída com os colaboradores sem GHE"><figcaption><p>Emissão concluída</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/os-emitir-02.png" alt="Janela Emissão concluída com os colaboradores sem GHE"><figcaption><p>Emissão concluída</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
@@ -74,9 +75,9 @@ Inclua o colaborador em um GHE e emita de novo.
 
 <details>
 
-<summary>Posso emitir sozinho ao publicar?</summary>
+<summary>Por que a OS não mostra o nível de risco?</summary>
 
-Sim. Ligue **Emitir sozinha ao publicar** em [Matriz e regras](../configuracoes/matriz-e-regras.md).
+Porque os riscos vieram do cadastro do GHE, que não avalia o risco. Com o módulo GRO / PGR e o inventário publicado, a OS traz o nível e a exposição.
 
 </details>
 

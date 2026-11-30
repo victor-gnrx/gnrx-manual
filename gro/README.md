@@ -1,5 +1,5 @@
 ---
-description: "Manual do GRO / PGR do GNRx: inventário de riscos, plano de ação, PGR e Ordem de Serviço."
+description: "Manual do GRO / PGR do GNRx: inventário de riscos, plano de ação e PGR."
 icon: shield-halved
 layout:
   width: default
@@ -23,13 +23,13 @@ layout:
 
 # Introdução ao GRO / PGR
 
-**Para que serve:** montar o inventário de riscos de cada unidade, cuidar do plano de ação, gerar o PGR em PDF e entregar a Ordem de Serviço (OS) a cada colaborador.
+**Para que serve:** montar o inventário de riscos de cada unidade, cuidar do plano de ação, e gerar o PGR em PDF.
 
 {% hint style="info" %}
-O GRO / PGR é um módulo. Ele aparece no seletor de módulos. O menu tem **Estruturas**, **Gerenciamento de riscos** (Inventário de riscos, Caracterização e Plano de ação), **Ordens de Serviço** e **Configurações**.
+O GRO / PGR é um módulo. Ele aparece no seletor de módulos. O menu tem **Estruturas**, **Gerenciamento de riscos** (Inventário de riscos, Caracterização e Plano de ação) e **Configurações**.
 {% endhint %}
 
-O inventário é a base de tudo. Ele usa o que já está cadastrado nas unidades, nos GHEs e nos cargos. Quando você publica, o GNRx devolve aos GHEs os riscos, os EPIs e os treinamentos, cria as ações do plano e emite a OS de quem precisa.
+O inventário é a base de tudo. Ele usa o que já está cadastrado nas unidades, nos GHEs e nos cargos. Quando você publica, o GNRx devolve aos GHEs os riscos, os EPIs e os treinamentos, e cria as ações do plano. Com o módulo Ordem de Serviço, a OS de cada colaborador sai do inventário publicado.
 
 ## Comece por aqui
 
@@ -37,4 +37,4 @@ O inventário é a base de tudo. Ele usa o que já está cadastrado nas unidades
 
 ## Tarefas do dia a dia
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Avaliar uma linha</strong></td><td>Probabilidade, severidade e medidas.</td><td><a href="inventario/avaliar-linha.md">inventario/avaliar-linha.md</a></td></tr><tr><td><strong>Publicar o inventário</strong></td><td>A versão que vale.</td><td><a href="inventario/publicar-inventario.md">inventario/publicar-inventario.md</a></td></tr><tr><td><strong>Tratar uma ação</strong></td><td>5W2H e prioridade GUT.</td><td><a href="plano-acao/criar-acao.md">plano-acao/criar-acao.md</a></td></tr><tr><td><strong>Emitir as OS</strong></td><td>Para quem está pendente.</td><td><a href="os/emitir-os.md">os/emitir-os.md</a></td></tr><tr><td><strong>Baixar o PGR</strong></td><td>Em PDF ou em Word.</td><td><a href="inventario/baixar-pgr.md">inventario/baixar-pgr.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Avaliar uma linha</strong></td><td>Probabilidade, severidade e medidas.</td><td><a href="inventario/avaliar-linha.md">inventario/avaliar-linha.md</a></td></tr><tr><td><strong>Publicar o inventário</strong></td><td>A versão que vale.</td><td><a href="inventario/publicar-inventario.md">inventario/publicar-inventario.md</a></td></tr><tr><td><strong>Tratar uma ação</strong></td><td>5W2H e prioridade GUT.</td><td><a href="plano-acao/criar-acao.md">plano-acao/criar-acao.md</a></td></tr><tr><td><strong>Baixar o PGR</strong></td><td>Em PDF ou em Word.</td><td><a href="inventario/baixar-pgr.md">inventario/baixar-pgr.md</a></td></tr></tbody></table>

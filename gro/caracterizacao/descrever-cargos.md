@@ -23,7 +23,7 @@ layout:
 
 # Descrever as atividades e o CBO dos cargos
 
-**Para que serve:** informar o que cada cargo faz e o CBO. Isso vai para o PGR e para a OS.
+**Para que serve:** informar o que cada cargo faz e o CBO. Isso vai para o PGR e, com o módulo Ordem de Serviço, para a OS.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de elaborar e editar o rascunho do inventário de riscos.

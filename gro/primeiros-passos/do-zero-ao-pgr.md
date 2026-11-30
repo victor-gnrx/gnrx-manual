@@ -1,5 +1,5 @@
 ---
-description: "O caminho completo, do cadastro ao PGR publicado e às OS emitidas."
+description: "O caminho completo, do cadastro ao PGR publicado."
 icon: route
 layout:
   width: default
@@ -23,7 +23,7 @@ layout:
 
 # Ir do zero ao PGR publicado
 
-**Para que serve:** mostrar, na ordem, tudo o que você faz para ter o PGR de uma unidade publicado e as OS entregues.
+**Para que serve:** mostrar, na ordem, tudo o que você faz para ter o PGR de uma unidade publicado.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador. Eles têm todas as permissões do GRO / PGR.
@@ -78,14 +78,6 @@ No cartão **Identificação**, clique em **Editar**, informe o responsável e s
 {% endstep %}
 
 {% step %}
-### Emita as OS e colete a ciência
-
-Clique em **Ver OS pendentes** e emita. Depois, registre a ciência de cada colaborador. Veja [Emitir as OS](../os/emitir-os.md).
-
-<figure><img src="../.gitbook/assets/gro-os-01.png" alt="Ordens de Serviço com os colaboradores pendentes e o botão de emitir"><figcaption><p>OS pendentes</p></figcaption></figure>
-{% endstep %}
-
-{% step %}
 ### Trate o plano e baixe o PGR
 
 Cada medida proposta virou uma ação em **Plano de ação**: complete o 5W2H e a nota GUT. No inventário, clique em **Baixar PGR**. Veja [Criar ou completar uma ação](../plano-acao/criar-acao.md) e [Baixar o PGR](../inventario/baixar-pgr.md).
@@ -93,6 +85,10 @@ Cada medida proposta virou uma ação em **Plano de ação**: complete o 5W2H e 
 <figure><img src="../.gitbook/assets/gro-acao-01.png" alt="Plano de ação ordenado pela prioridade GUT"><figcaption><p>Plano de ação</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
+
+{% hint style="info" %}
+Com o módulo Ordem de Serviço, a OS de cada colaborador sai deste inventário. Depois de publicar, clique em **Ver OS pendentes** e emita. A emissão e a ciência estão no manual do módulo Ordem de Serviço.
+{% endhint %}
 
 ## Dúvidas comuns
 

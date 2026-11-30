@@ -68,11 +68,6 @@
 * [Criar ou completar uma ação do plano](plano-acao/criar-acao.md)
 * [Concluir uma ação do plano](plano-acao/concluir-acao.md)
 
-## Ordens de Serviço
-
-* [Emitir as Ordens de Serviço](os/emitir-os.md)
-* [Registrar a ciência na Ordem de Serviço](os/registrar-ciencia.md)
-
 ## Configurações
 
 * [Ajustar a matriz e as regras](configuracoes/matriz-e-regras.md)
