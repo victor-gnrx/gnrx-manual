@@ -23,43 +23,49 @@ layout:
 
 # Abrir uma CAT direta
 
-**Para que serve:** registrar a CAT (S-2210) de um acidente ou de uma doença do trabalho quando a empresa não tem o módulo Gestão de Acidentes. Quem tem Acidentes continua abrindo a CAT pela ocorrência.
+**Para que serve:** registrar a CAT (S-2210) de um acidente ou de uma doença do trabalho quando a empresa não tem o módulo Gestão de Acidentes.
 
 {% hint style="info" %}
-**Quem pode fazer:** Gestor ou Administrador, com a permissão de preencher a CAT (S-2210) e informar o recibo. Os dados da lesão pedem também a permissão de ver dados de saúde.
+**Quem pode fazer:** Gestor ou Administrador, com a permissão de preencher a CAT (S-2210) e informar o recibo. A lesão pede também a permissão de ver dados de saúde.
 {% endhint %}
 
 ## Antes de começar
 
-* Configure o empregador e o certificado A1, se for transmitir pela GNRx.
+* Para transmitir pela GNRx, configure o empregador e o certificado A1 em **Configurações › Empregador e certificado**.
 
 ## Passo a passo
 
 {% stepper %}
 {% step %}
-### Abra a CAT direta
+### Abra a Nova CAT
 
-No módulo eSocial SST, abra a CAT direta.
+No eSocial SST, clique em **Eventos › Nova CAT**. Embaixo do título aparece o prazo legal da CAT.
 
-<figure><img src="../.gitbook/assets/esst-cat-direta-01.png" alt="Formulário da CAT direta com o colaborador, o tipo, a data e a lesão"><figcaption><p>CAT direta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-cat-direta-01.png" alt="Tela Nova CAT com as seções O acidente, Onde e Lesão"><figcaption><p>Nova CAT</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Preencha o acidente
+### Descreva o acidente
 
-Escolha o colaborador e o tipo: acidente sem afastamento, com afastamento, fatal, de trajeto ou doença relacionada ao trabalho. Informe a data e a hora, a descrição, a unidade, o setor e o local. Diga se houve afastamento e a previsão de retorno.
+Em **O acidente**, escolha o **Colaborador acidentado**, a **Data e hora** e o **Tipo**: Acidente sem afastamento, Acidente com afastamento, Acidente fatal, Acidente de trajeto ou Doença relacionada ao trabalho. No trajeto e na doença, marque **Houve afastamento**, se houve. Com afastamento, informe o **Retorno previsto**. Escreva **O que aconteceu**.
+{% endstep %}
+
+{% step %}
+### Diga onde foi
+
+Em **Onde**, escolha a **Unidade** e o **Setor** e informe o **Local exato**.
 {% endstep %}
 
 {% step %}
 ### Informe a lesão
 
-Informe a lesão, a parte do corpo atingida, o lado, o agente causador e a natureza da lesão. Sem a permissão de ver dados de saúde, esses campos ficam para o formulário da CAT.
+Em **Lesão**, informe a **Parte atingida**, o **Agente causador**, a **Natureza** e a **Descrição da lesão**. Sem acesso a dados de saúde, aparece "A lesão é dado de saúde: quem tem acesso a ela completa na CAT.".
 {% endstep %}
 
 {% step %}
-### Salve e complete a CAT
+### Abra a CAT
 
-Salve. A GNRx abre a CAT em rascunho. Daí em diante, é a mesma CAT de sempre: complete, valide e transmita ou baixe o XML. Veja [Preencher e enviar a CAT](preencher-e-enviar-cat.md).
+Clique em **Abrir a CAT**. Aparece "CAT aberta em rascunho (OC-...). Complete e envie ao eSocial." e a CAT abre. Daí em diante, é a mesma CAT de sempre. Veja [Preencher e enviar a CAT](preencher-e-enviar-cat.md).
 {% endstep %}
 {% endstepper %}
 
@@ -67,17 +73,17 @@ Salve. A GNRx abre a CAT em rascunho. Daí em diante, é a mesma CAT de sempre: 
 
 <details>
 
-<summary>E o afastamento (S-2230)?</summary>
+<summary>A empresa tem a Gestão de Acidentes.</summary>
 
-Ele é registrado sobre a mesma CAT direta, como na Gestão de Acidentes.
+Então a CAT nasce da ocorrência, e a página aponta para **Registrar a ocorrência**.
 
 </details>
 
 <details>
 
-<summary>A empresa contratou o módulo de Acidentes depois.</summary>
+<summary>E o afastamento (S-2230)?</summary>
 
-A CAT direta aparece lá como ocorrência, com o colaborador acidentado.
+Ele é registrado dentro da CAT. Veja [Registrar o afastamento](registrar-afastamento.md).
 
 </details>
 

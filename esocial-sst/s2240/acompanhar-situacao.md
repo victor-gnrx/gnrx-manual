@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra a situação
 
-No módulo eSocial SST, clique em **S-2240 › Situação dos colaboradores**. Escolha a **Unidade** e busque em **Nome ou matrícula**. A caixa **Só pendentes** já vem marcada.
+No módulo eSocial SST, clique em **Eventos › Condições ambientais (S-2240)**. Escolha a **Unidade** e busque em **Nome ou matrícula**. A caixa **Só pendentes** já vem marcada.
 
 <figure><img src="../.gitbook/assets/esst-situacao-01.png" alt="Lista do S-2240 com a situação e as pendências de cada colaborador"><figcaption><p>Situação do S-2240</p></figcaption></figure>
 {% endstep %}

@@ -65,6 +65,7 @@
 * [Abrir uma CAT direta](cats/abrir-cat-direta.md)
 * [Acompanhar as CATs pendentes](cats/acompanhar-cats.md)
 * [Preencher e enviar a CAT](cats/preencher-e-enviar-cat.md)
+* [Registrar o afastamento](cats/registrar-afastamento.md)
 
 ## Eventos
 

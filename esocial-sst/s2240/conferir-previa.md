@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra a prévia
 
-Na **Situação dos colaboradores**, clique na linha do colaborador.
+Em **Eventos › Condições ambientais (S-2240)**, clique na linha do colaborador.
 
 <figure><img src="../.gitbook/assets/esst-previa-01.png" alt="Prévia do S-2240 com os agentes, a medição e o EPI com CA"><figcaption><p>Prévia do S-2240</p></figcaption></figure>
 {% endstep %}

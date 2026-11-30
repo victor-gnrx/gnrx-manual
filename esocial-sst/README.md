@@ -26,7 +26,7 @@ layout:
 **Para que serve:** enviar ao eSocial todos os eventos de SST: a CAT (S-2210), o afastamento do acidentado (S-2230) e o S-2240 (condições ambientais do trabalho), montado a partir do que a empresa já cadastrou.
 
 {% hint style="info" %}
-O eSocial SST é um módulo. Ele aparece no seletor de módulos. O menu tem **Estruturas**, **S-2240** e **Configurações**.
+O eSocial SST é um módulo. Ele aparece no seletor de módulos. A tela inicial é o **Painel de eventos**. Em **Eventos** ficam **CATs**, **Nova CAT**, **Afastamentos** e **Condições ambientais (S-2240)**.
 {% endhint %}
 
 ## A CAT e o afastamento

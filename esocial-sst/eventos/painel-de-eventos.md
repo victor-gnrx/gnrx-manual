@@ -1,5 +1,5 @@
 ---
-description: "Veja todos os envios da empresa ao eSocial, com o status e o link para a origem."
+description: "Veja todos os envios da empresa ao eSocial, com a situação e o link para a origem."
 icon: table-list
 layout:
   width: default
@@ -23,7 +23,7 @@ layout:
 
 # Ver o painel de eventos do eSocial
 
-**Para que serve:** ver num só lugar todos os envios da empresa ao eSocial (CAT, afastamento e S-2240), com o status de cada um.
+**Para que serve:** ver num só lugar todos os envios da empresa ao eSocial (CAT, afastamento e S-2240), com a situação de cada um.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de visualizar a situação do S-2240 dos colaboradores ou a de preencher a CAT (S-2210).
@@ -35,21 +35,21 @@ layout:
 {% step %}
 ### Abra o painel
 
-No módulo eSocial SST, abra o painel de eventos. Os cartões do topo contam os eventos por tipo e status.
+No eSocial SST, clique em **Painel de eventos**. É a tela inicial do módulo. Em cima, a tabela mostra, para cada evento, quantos estão **Aguardando**, **Aceitos** e **Rejeitados ou com falha**. Clique num número para filtrar a lista.
 
-<figure><img src="../.gitbook/assets/esst-eventos-01.png" alt="Painel de eventos do eSocial com os cartões e a lista de envios"><figcaption><p>Painel de eventos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-eventos-01.png" alt="Painel de eventos com a tabela de números por evento e a lista de envios"><figcaption><p>Painel de eventos</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Filtre
 
-Filtre pelo tipo de evento (S-2210, S-2230, S-2240 e outros), pelo status, pela unidade ou pelo nome do colaborador.
+Use **Evento**, **Situação** (Assinado, Aguardando o eSocial, Aceito, Rejeitado ou Falha de comunicação), **Unidade** e a busca **Colaborador**.
 {% endstep %}
 
 {% step %}
 ### Abra a origem
 
-Cada evento mostra o status (assinado, enviado, aceito, rejeitado ou falha), o recibo e a resposta do eSocial. Abra a origem para corrigir: a CAT, o afastamento ou o histórico do S-2240 do colaborador.
+Na lista, veja o evento, o colaborador, a situação e o **Retorno** (o recibo ou a resposta do eSocial). Clique na linha para abrir a CAT, o afastamento ou o S-2240 do colaborador e corrigir.
 {% endstep %}
 {% endstepper %}
 
@@ -59,14 +59,22 @@ Cada evento mostra o status (assinado, enviado, aceito, rejeitado ou falha), o r
 
 <summary>Não vejo a CAT que comecei.</summary>
 
-O rascunho da CAT ainda não é um evento. Ele aparece quando a CAT é assinada ou enviada.
+O rascunho da CAT ainda não é um evento. Use a linha **CATs em rascunho, ainda não enviadas**, que leva às CATs.
 
 </details>
 
 <details>
 
-<summary>O que é o ambiente de testes?</summary>
+<summary>O que é "produção restrita"?</summary>
 
-É a produção restrita do eSocial: o envio não vale como entrega. O painel mostra em qual ambiente cada evento foi.
+É o ambiente de testes do eSocial: o envio não vale como entrega.
+
+</details>
+
+<details>
+
+<summary>O que é "· retificação"?</summary>
+
+O evento corrige um envio anterior.
 
 </details>
