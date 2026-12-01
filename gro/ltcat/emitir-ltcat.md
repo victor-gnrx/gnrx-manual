@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Confira as pendências
 
-No rascunho, veja a lista do que falta para emitir: os elementos obrigatórios do laudo (IN 128/2022, art. 276) e as linhas ainda para conferir.
+No rascunho, a seção **Para emitir** lista o que falta: os elementos obrigatórios do laudo (IN 128/2022, art. 276) e os agentes ainda para conferir. Com tudo certo, aparece "Tudo pronto. O laudo pode ser emitido."
 
 <figure><img src="../.gitbook/assets/gro-ltcat-03.png" alt="LTCAT com a lista de pendências para emitir"><figcaption><p>Pendências</p></figcaption></figure>
 {% endstep %}
@@ -47,13 +47,13 @@ No rascunho, veja a lista do que falta para emitir: os elementos obrigatórios d
 {% step %}
 ### Emita
 
-Emita o LTCAT. O laudo emitido antes, se houver, passa a ser substituído. Depois de emitido, tudo fica só para leitura.
+Clique em **Emitir**. O botão fica travado enquanto houver pendência. O laudo emitido antes, se houver, passa a **Substituído**. Depois de emitido, tudo fica só para leitura, e **Para emitir** vira **Resumo**.
 {% endstep %}
 
 {% step %}
 ### Baixe o laudo
 
-Baixe em PDF ou Word. O PDF sai no tema da empresa e com a [assinatura digital](../documentos/assinatura-digital.md), se ela estiver ligada. O rascunho sai marcado "RASCUNHO" e sem assinatura.
+Clique em **Baixar PDF** ou **Baixar Word**. O PDF sai no tema da empresa e com a [assinatura digital](../documentos/assinatura-digital.md), se ela estiver ligada. O rascunho sai marcado "RASCUNHO" e sem assinatura.
 {% endstep %}
 {% endstepper %}
 
@@ -69,7 +69,7 @@ Baixe em PDF ou Word. O PDF sai no tema da empresa e com a [assinatura digital](
 
 <summary>O inventário mudou depois do laudo.</summary>
 
-O LTCAT avisa que o inventário mudou. Gere a revisão: ela sai do inventário novo, com o mesmo número e a versão seguinte, e copia o cabeçalho.
+A lista mostra "Inventário mudou (v...): gere a revisão". Abra o laudo e clique em **Gerar revisão**: ela sai do inventário novo, com o mesmo número e a versão seguinte, e copia o cabeçalho.
 
 </details>
 
@@ -77,6 +77,6 @@ O LTCAT avisa que o inventário mudou. Gere a revisão: ela sai do inventário n
 
 <summary>Posso apagar um laudo emitido?</summary>
 
-Não. O emitido é histórico. Só o rascunho pode ser excluído.
+Não. O emitido é histórico. Só o rascunho tem **Excluir rascunho**.
 
 </details>

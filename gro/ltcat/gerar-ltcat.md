@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Gere o rascunho
 
-No GRO, abra o LTCAT, escolha a unidade e gere o rascunho. Cada linha é um GHE com um agente da Tabela 24 do eSocial, com a medição, a exposição e as medidas do inventário.
+Clique em **Gerenciamento de riscos › LTCAT e PPP** e depois em **Gerar LTCAT**. Escolha a **Unidade** e clique em **Gerar rascunho**. Em **Agentes por GHE**, cada GHE traz os agentes da Tabela 24 do eSocial, com a medição, a exposição e as medidas do inventário.
 
 <figure><img src="../.gitbook/assets/gro-ltcat-01.png" alt="LTCAT em rascunho com as linhas agrupadas por GHE"><figcaption><p>LTCAT em rascunho</p></figcaption></figure>
 {% endstep %}
@@ -47,13 +47,13 @@ No GRO, abra o LTCAT, escolha a unidade e gere o rascunho. Cada linha é um GHE 
 {% step %}
 ### Preencha o cabeçalho
 
-Informe o profissional (engenheiro de segurança do trabalho ou médico do trabalho), o nome, o registro, a data da avaliação, o objetivo e a metodologia.
+Em **Profissional e avaliação**, clique em **Editar**. Escolha a **Formação** (Engenheiro de segurança do trabalho ou Médico do trabalho) e informe **Nome do profissional**, **Registro no conselho**, **Data da avaliação**, **Objetivo**, **Metodologia**, **Conclusão geral** e **Observações**. Salve.
 {% endstep %}
 
 {% step %}
 ### Confira a conclusão de cada linha
 
-A GNRx sugere se a linha enseja aposentadoria especial e o tempo (15, 20 ou 25 anos). As linhas marcadas para conferir pedem a sua decisão. Abra a linha, ajuste a exposição, a eficácia de EPC e EPI e a fundamentação, e salve. Salvar confirma a conclusão.
+Cada agente mostra a conclusão sugerida ("Enseja · 25 anos" ou "Não enseja") e o grau. Os que têm o selo **Confira** pedem a sua decisão. Clique em **Conferir**. Ajuste **Exposição**, **EPC eficaz** e **EPI eficaz** e os outros campos. Em **Conclusão**, escolha **Enseja aposentadoria especial** ou **Não enseja**, o **Tempo para a aposentadoria** (o padrão é **Pelo Anexo IV**) e a **Fundamentação**. Clique em **Confirmar conclusão**.
 
 <figure><img src="../.gitbook/assets/gro-ltcat-02.png" alt="Linha do LTCAT com a medição, a exposição e a conclusão"><figcaption><p>Conclusão da linha</p></figcaption></figure>
 {% endstep %}

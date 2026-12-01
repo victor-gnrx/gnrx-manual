@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra o relatório
 
-No LTCAT emitido, abra o relatório para a folha. Leia o aviso do topo.
+No LTCAT emitido, clique em **Relatório para a folha**. Abre **Aposentadoria especial na folha**. Leia o aviso do topo e, se quiser, filtre pelo **Grau**.
 
 <figure><img src="../.gitbook/assets/gro-ltcat-folha-01.png" alt="Relatório para a folha com o grau de exposição de cada colaborador"><figcaption><p>Relatório para a folha</p></figcaption></figure>
 {% endstep %}
@@ -53,7 +53,7 @@ Cada colaborador lotado num GHE do laudo aparece com o cargo, o GHE, o grau de e
 {% step %}
 ### Exporte
 
-Exporte em CSV e mande para a folha.
+Clique em **Exportar CSV** e mande para a folha. Para o PPP de alguém, clique em **PPP** na linha dele.
 {% endstep %}
 {% endstepper %}
 

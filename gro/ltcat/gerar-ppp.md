@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Escolha o colaborador
 
-Gere o PPP pela busca de colaborador na tela do LTCAT, pela linha do colaborador no [relatório para a folha](relatorio-folha.md) ou pela ficha do colaborador.
+Em **Gerenciamento de riscos › LTCAT e PPP**, clique em **Gerar PPP** e busque o **Colaborador** (a busca inclui os inativos). Também há o botão **PPP** na linha do [relatório para a folha](relatorio-folha.md) e na ficha do colaborador, em **Estruturas › Colaboradores**.
 
 <figure><img src="../.gitbook/assets/gro-ppp-01.png" alt="Busca de colaborador para gerar o PPP"><figcaption><p>Gerar PPP</p></figcaption></figure>
 {% endstep %}
@@ -47,7 +47,7 @@ Gere o PPP pela busca de colaborador na tela do LTCAT, pela linha do colaborador
 {% step %}
 ### Baixe
 
-Baixe em PDF ou Word. O PPP traz o cadastro e o histórico de GHE e CATs (seção I), os registros ambientais dos LTCAT (seção II), os exames dos ASOs concluídos (seção III) e a declaração do representante legal (seção IV).
+Clique em **Baixar PDF** ou **Baixar Word**. O PPP traz o cadastro e o histórico de GHE e CATs (seção I), os registros ambientais dos LTCAT (seção II), os exames dos ASOs concluídos (seção III) e a declaração do representante legal (seção IV).
 {% endstep %}
 {% endstepper %}
 
