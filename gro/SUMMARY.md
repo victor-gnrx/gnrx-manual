@@ -69,6 +69,13 @@
 * [Concluir uma ação do plano](plano-acao/concluir-acao.md)
 * [Ajustar o modelo do PGR](configuracoes/modelo-pgr.md)
 
+## LTCAT e PPP
+
+* [Gerar o LTCAT](ltcat/gerar-ltcat.md)
+* [Emitir o LTCAT](ltcat/emitir-ltcat.md)
+* [Gerar o relatório para a folha](ltcat/relatorio-folha.md)
+* [Gerar o PPP](ltcat/gerar-ppp.md)
+
 ## Configurações
 
 * [Ajustar a matriz e as regras](configuracoes/matriz-e-regras.md)
