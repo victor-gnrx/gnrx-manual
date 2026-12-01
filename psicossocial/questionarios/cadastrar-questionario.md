@@ -118,6 +118,14 @@ Limites: de 1 a 10 escalas, de 1 a 40 dimensões e até 200 perguntas.
 
 <details>
 
+<summary>Preciso cadastrar um questionário?</summary>
+
+Não necessariamente. O catálogo já traz o **HSE-IT** publicado, com a fonte e a licença. Escolha-o direto na campanha.
+
+</details>
+
+<details>
+
 <summary>Posso mudar o questionário publicado?</summary>
 
 A versão publicada não muda. Ao editar, o GNRx cria a próxima versão em rascunho. As campanhas já feitas continuam com a versão delas.

@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Peça a sugestão
 
-Na aba **Análise**, clique em **Sugerir análise com IA**. Aparece "A IA está analisando, pode levar até 3 minutos. Não feche a tela.". A espera é normal. No fim, aparece "... sugestões da IA na grade. Nada foi gravado.". Acima da grade, a seção **Rascunho da IA** traz o aviso, que aparece sempre, e o resumo.
+Na aba **Análise**, clique em **Sugerir com IA**. Aparece "A IA está analisando, pode levar até 3 minutos. Não feche a tela.". A espera é normal. No fim, aparece "... sugestões da IA na grade. Nada foi gravado.". Acima da grade, a seção **Rascunho da IA** traz o aviso, que aparece sempre, e o resumo.
 
 <figure><img src="../.gitbook/assets/psico-ia-01.png" alt="Grade da análise com as sugestões da IA e a confiança de cada uma"><figcaption><p>Sugestão da IA</p></figcaption></figure>
 {% endstep %}
@@ -73,6 +73,14 @@ A IA não grava nada sozinha. Quem decide e salva é o responsável técnico.
 | "A IA não sugeriu nenhuma análise." | Faça a [análise à mão](analisar-fatores.md). |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>Tem como sugerir sem IA?</summary>
+
+Sim. Clique em **Preencher pela evidência**, ao lado. Veja [Preencher a análise pela evidência](preencher-pela-evidencia.md).
+
+</details>
 
 <details>
 

@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Crie a campanha
 
-Na avaliação, abra a aba **Questionários** e clique em **Nova campanha**. Escolha o questionário, a data de abertura e a de fechamento (até 90 dias). Ajuste a mensagem de abertura, se quiser.
+Na avaliação, abra a aba **Questionários** e clique em **Nova campanha**. Escolha o questionário (o **HSE-IT** já vem pronto), **Abre em** e **Fecha em** (até 90 dias depois). Ajuste a **Mensagem de abertura própria**, se quiser. Clique em **Salvar rascunho**.
 
 <figure><img src="../.gitbook/assets/psico-campanha-01.png" alt="Nova campanha com o questionário, o período e a mensagem"><figcaption><p>Nova campanha</p></figcaption></figure>
 {% endstep %}
@@ -54,7 +54,7 @@ Escolha o canal, **Código impresso** ou **Link**, e clique em **Abrir e gerar c
 {% step %}
 ### Entregue os códigos agora
 
-Imprima a lista para distribuir ou copie o link de cada um para mandar. Depois, clique em **Já guardei os códigos**.
+Clique em **Imprimir**, **Baixar CSV** ou **Copiar** para distribuir os códigos e os links. Depois, clique em **Já guardei os códigos**. Para quem não usa celular, baixe o **Formulário para impressão** (PDF ou Word): a pessoa responde no papel e depois lança as respostas na página da pesquisa com o próprio código.
 
 <figure><img src="../.gitbook/assets/psico-campanha-02.png" alt="Lista de códigos de acesso para imprimir ou copiar o link"><figcaption><p>Códigos de acesso</p></figcaption></figure>
 {% endstep %}
@@ -79,6 +79,14 @@ Os códigos aparecem **uma vez só**, na abertura. O GNRx não guarda o código 
 <summary>Posso mandar o link por e-mail ou WhatsApp?</summary>
 
 Sim. Veja [Enviar os convites por e-mail e WhatsApp](enviar-convites.md).
+
+</details>
+
+<details>
+
+<summary>A empresa tem cobrança por avaliação.</summary>
+
+Antes de abrir, a tela avisa quantos créditos vão ser reservados (um por convidado novo) e o saldo. O que não for respondido volta ao encerrar. Veja [Ver os créditos de avaliação](../configuracoes/creditos-de-avaliacao.md).
 
 </details>
 

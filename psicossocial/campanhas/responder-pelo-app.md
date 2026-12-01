@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra a pesquisa
 
-Na tela inicial do app, toque no cartão da pesquisa sobre o trabalho. Ele aparece quando há uma pesquisa aberta para você.
+Você recebe um aviso no celular quando a pesquisa abre. Na tela inicial do app, toque no cartão **Pesquisa sobre o trabalho**, ou abra **Saúde no trabalho › Pesquisas**. Leia a mensagem e toque em **Começar**.
 
 <figure><img src="../.gitbook/assets/psico-app-01.png" alt="Tela inicial do app com o cartão da pesquisa sobre o trabalho"><figcaption><p>Cartão da pesquisa</p></figcaption></figure>
 {% endstep %}
@@ -60,6 +60,14 @@ Envie no fim. Aparece a confirmação de que a resposta foi recebida.
 {% endstepper %}
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>Depois, vejo o resultado?</summary>
+
+Sim, quando a avaliação for concluída. Veja [Ver a devolutiva no app](../app/ver-devolutiva.md). Se precisar de ajuda, veja [Onde buscar ajuda](../app/onde-buscar-ajuda.md).
+
+</details>
 
 <details>
 

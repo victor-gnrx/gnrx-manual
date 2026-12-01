@@ -78,6 +78,14 @@ Não escreva nome de trabalhador no levantamento. Registre só quantas pessoas p
 
 <details>
 
+<summary>Posso anexar fotos e atas?</summary>
+
+Sim. No levantamento salvo, em **Anexos do levantamento**, escolha o **Arquivo** (PDF, PNG ou JPEG, até 10 MB), escreva a **Descrição** e clique em **Enviar anexo**. São até 20 por levantamento. Não anexe nada que identifique um trabalhador: ata com lista de presença, foto com rosto ou documento com nome.
+
+</details>
+
+<details>
+
 <summary>Preciso do questionário também?</summary>
 
 Não. O MTE aceita a avaliação sem questionário. Nos grupos pequenos, o levantamento é o caminho.

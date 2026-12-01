@@ -47,7 +47,7 @@ Na avaliação, clique na aba **Plano de ação** e depois em **Nova ação**.
 {% step %}
 ### Preencha o 5W2H
 
-Escolha o **Fator** e o **Grupo** (ou **Unidade toda**). Preencha **O que fazer**, **Por quê**, **Responsável**, **Prazo**, **Custo (R$)**, **Onde** e **Como**. Escolha a **Prioridade**: Baixa, Média, Alta ou Urgente. Clique em **Incluir ação**.
+Escolha o **Fator** e o **Grupo** (ou **Unidade toda**). Preencha **O que fazer**, **Por quê**, **Responsável**, **Prazo**, **Custo (R$)**, **Onde** e **Como**. Escolha a **Prioridade**: Baixa, Média, Alta ou Urgente. Se um colaborador vai tocar a ação pelo app, escolha-o em **Responsável no app (colaborador)**: ele recebe um aviso no celular. Clique em **Incluir ação**.
 {% endstep %}
 
 {% step %}
@@ -58,6 +58,14 @@ Abra a ação e mude a **Situação**: Planejada, Em andamento ou Concluída. Em
 {% endstepper %}
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>Onde vejo o que o colaborador fez pelo app?</summary>
+
+As notas dele aparecem em **Observações**, com a data, e as fotos nas evidências da ação. Veja [Tocar as minhas ações no app](../app/minhas-acoes.md).
+
+</details>
 
 <details>
 

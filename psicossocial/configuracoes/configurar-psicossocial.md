@@ -59,6 +59,12 @@ Em **Convite por WhatsApp**, informe o **Nome do template** aprovado pela Meta (
 {% endstep %}
 
 {% step %}
+### Defina o que o supervisor vê no app
+
+Em **App do colaborador**, ligue ou desligue **Supervisor vê quem da equipe falta responder**. Ligado (o padrão), o supervisor vê os nomes de quem falta, sempre com uma orientação para incentivar sem pressionar. Desligado, ele vê só quantos responderam e pode mandar um lembrete.
+{% endstep %}
+
+{% step %}
 ### Salve
 
 Salve. O corte vale para as campanhas abertas daqui em diante.

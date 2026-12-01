@@ -65,6 +65,14 @@ Não escreva nome de trabalhador no registro. Informe só quantas pessoas partic
 
 <details>
 
+<summary>O DDS conta como participação?</summary>
+
+Sim. O bloco **DDS de saúde mental** lista os DDS feitos na unidade desde o início da avaliação, com tema de saúde mental ou feitos como ação do plano. Eles contam como participação e entram na AEP. Para marcar um, clique em **Agendar DDS de saúde mental**. A presença é registrada no próprio DDS.
+
+</details>
+
+<details>
+
 <summary>Tem um documento pronto para a devolutiva?</summary>
 
 Sim. Veja [Baixar a devolutiva aos trabalhadores](baixar-devolutiva.md).

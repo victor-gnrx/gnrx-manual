@@ -64,6 +64,7 @@
 * [Ver o resultado do questionário](campanhas/ver-resultado.md)
 * [Registrar um levantamento qualitativo](avaliacoes/registrar-levantamento.md)
 * [Fazer a análise técnica dos fatores](avaliacoes/analisar-fatores.md)
+* [Preencher a análise pela evidência](avaliacoes/preencher-pela-evidencia.md)
 * [Sugerir a análise com IA](avaliacoes/sugerir-analise-ia.md)
 * [Levar os fatores ao inventário](avaliacoes/levar-ao-inventario.md)
 * [Criar o plano de ação psicossocial](avaliacoes/plano-de-acao.md)
@@ -75,13 +76,25 @@
 * [Responder a pesquisa (trabalhador)](campanhas/responder-pesquisa.md)
 * [Responder a pesquisa pelo app (trabalhador)](campanhas/responder-pelo-app.md)
 
+## No app GNRx - Colaborador
+
+* [Ver a devolutiva no app](app/ver-devolutiva.md)
+* [Acompanhar a pesquisa da equipe no app (supervisor)](app/minha-equipe.md)
+* [Tocar as minhas ações no app](app/minhas-acoes.md)
+* [Onde buscar ajuda](app/onde-buscar-ajuda.md)
+
 ## Configurações
 
 * [Cadastrar um questionário](questionarios/cadastrar-questionario.md)
 * [Configurar o Psicossocial](configuracoes/configurar-psicossocial.md)
+* [Ver os créditos de avaliação](configuracoes/creditos-de-avaliacao.md)
 * [Escolher o tema dos documentos](documentos/escolher-tema.md)
 * [Personalizar um tema](documentos/personalizar-tema.md)
 * [Ligar a assinatura digital ICP-Brasil](documentos/assinatura-digital.md)
+
+## Para a clínica parceira
+
+* [Acompanhar o Psicossocial das empresas (clínica)](clinica/painel-da-clinica.md)
 
 ## Minha Empresa
 

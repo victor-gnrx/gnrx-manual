@@ -81,6 +81,14 @@ Ative a conta do WhatsApp da empresa e informe o **Nome do template** em [Config
 
 <details>
 
+<summary>A empresa não tem conta do WhatsApp. Dá para mandar pelo celular?</summary>
+
+Sim. Na campanha aberta, clique em **Convites pelo WhatsApp do celular** e em **Gerar os links**. Para cada pessoa sem resposta e com telefone, clique em **Abrir no WhatsApp**: a mensagem abre pronta, numa aba nova, e a pessoa fica marcada como **Aberto**. A lista só aparece agora: mande todos antes de clicar em **Já mandei os convites**. Essas pessoas ganham código novo, e o anterior deixa de valer.
+
+</details>
+
+<details>
+
 <summary>Quem já respondeu recebe de novo?</summary>
 
 Não. O convite vai só para quem ainda não respondeu.
