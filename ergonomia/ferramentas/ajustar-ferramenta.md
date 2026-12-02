@@ -35,7 +35,7 @@ layout:
 {% step %}
 ### Copie ou crie
 
-Na Ergonomia, abra as ferramentas. A GNRx traz os checklists do posto informatizado e dos Anexos I e II da NR-17, o REBA e o NIOSH, só para leitura. Copie uma para a empresa ou crie um checklist do zero.
+Na Ergonomia, abra as ferramentas. A GNRx traz os checklists do posto informatizado e dos Anexos I e II da NR-17 e os métodos REBA, RULA, OWAS, NIOSH, Strain Index e OCRA, só para leitura. Copie uma para a empresa ou crie um checklist do zero.
 
 <figure><img src="../.gitbook/assets/ergo-ferramentas-01.png" alt="Ferramentas da GNRx e da empresa"><figcaption><p>Ferramentas</p></figcaption></figure>
 {% endstep %}
@@ -44,7 +44,7 @@ Na Ergonomia, abra as ferramentas. A GNRx traz os checklists do posto informatiz
 ### Ajuste
 
 * **Checklist:** os itens, o peso de cada um (de 1 a 10) e as faixas da inadequação, com tetos crescentes. A última faixa fica sem teto.
-* **REBA e NIOSH:** só as faixas e os textos de cada classificação. As entradas são as do método.
+* **Métodos (REBA, RULA, OWAS, NIOSH, Strain Index e OCRA):** só as faixas e os textos de cada classificação. As entradas são as do método.
 {% endstep %}
 
 {% step %}

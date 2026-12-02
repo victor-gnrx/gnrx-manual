@@ -63,6 +63,11 @@
 * [Criar o plano de ação da AEP](avaliacoes/plano-de-acao.md)
 * [Levar os fatores ao inventário](avaliacoes/levar-ao-inventario.md)
 
+## AET
+
+* [Abrir uma AET](aet/criar-aet.md)
+* [Concluir a AET](aet/concluir-aet.md)
+
 ## Configurações
 
 * [Ajustar uma ferramenta](ferramentas/ajustar-ferramenta.md)

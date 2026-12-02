@@ -23,7 +23,7 @@ layout:
 
 # Configurar a Ergonomia
 
-**Para que serve:** definir a matriz de risco usada nas AEPs quando a empresa não tem o módulo GRO / PGR.
+**Para que serve:** definir a matriz de risco usada nas AEPs quando a empresa não tem o módulo GRO / PGR, e o porte e o grau de risco da empresa.
 
 {% hint style="info" %}
 **Quem pode fazer:** Gestor ou Administrador, com a permissão de cadastrar e publicar as ferramentas da empresa e alterar a configuração da Ergonomia.
@@ -43,7 +43,9 @@ Na Ergonomia, abra a configuração. Com o GRO / PGR, as AEPs novas usam a matri
 {% step %}
 ### Ajuste a matriz
 
-O padrão é 3 × 3: probabilidade baixa, média e alta; severidade leve, moderada e grave; níveis baixo, moderado, alto e muito alto. Use de 3 a 5 graus em cada eixo. Salve.
+O padrão é 3 × 3: probabilidade baixa, média e alta; severidade leve, moderada e grave; níveis baixo, moderado, alto e muito alto. Use de 3 a 5 graus em cada eixo.
+
+Informe também se a empresa é ME ou EPP e o grau de risco. ME ou EPP de grau 1 ou 2 recebe, na AET, o aviso de que ela pode não ser obrigatória (NR-17, item 17.3.4). Salve.
 {% endstep %}
 {% endstepper %}
 

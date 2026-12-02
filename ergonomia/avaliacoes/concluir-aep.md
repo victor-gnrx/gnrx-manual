@@ -72,6 +72,14 @@ Depois, [crie o plano de ação](plano-de-acao.md) e [leve os fatores ao invent�
 
 <details>
 
+<summary>A AEP indica a AET. E agora?</summary>
+
+Ela aparece nas sugestões da lista de AETs. Veja [Abrir uma AET](../aet/criar-aet.md).
+
+</details>
+
+<details>
+
 <summary>Como reviso uma AEP concluída?</summary>
 
 Abra a revisão. Ela cria a versão seguinte em rascunho, com a descrição, a escuta, os fatores e as ferramentas copiados, e a conclusão em branco. Quando a nova é concluída, a anterior passa a substituída. Só uma revisão em rascunho por vez.
