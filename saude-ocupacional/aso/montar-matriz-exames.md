@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Escolha o GHE
 
-No eSocial SST, clique em **Configurações › Matriz de exames**. A lista mostra os GHEs, com os de selo **Sem matriz** primeiro, o número de colaboradores e quantos exames há. Embaixo do título, a tela avisa quantos GHEs estão sem matriz: os colaboradores deles ficam fora dos vencimentos. Clique no GHE.
+Na Saúde Ocupacional, clique em **Configurações › Matriz de exames**. A lista mostra os GHEs, com os de selo **Sem matriz** primeiro, o número de colaboradores e quantos exames há. Embaixo do título, a tela avisa quantos GHEs estão sem matriz: os colaboradores deles ficam fora dos vencimentos. Clique no GHE.
 
-<figure><img src="../.gitbook/assets/esst-saude-matriz-01.png" alt="Matriz de exames de um GHE com as colunas dos tipos de ASO"><figcaption><p>Matriz de exames</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-matriz-01.png" alt="Matriz de exames de um GHE com as colunas dos tipos de ASO"><figcaption><p>Matriz de exames</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -66,6 +66,14 @@ Clique em **Salvar matriz**. A matriz sugere os exames do ASO e calcula os venci
 | "Exame repetido na matriz." | Tire o exame duplicado. |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>A GNRx sugere os exames?</summary>
+
+Sim. Na matriz do GHE, clique em **Sugerir pela NR-7**. A lista mostra os exames pelos agentes de risco do GHE, com os selos **Obrigatório pela NR-7** ou **A critério do médico** e **Já na matriz**; a fundamentação aparece ao passar o mouse. Marque os exames e clique em **Aplicar**. Na matriz vazia, use **Começar pela sugestão da NR-7**.
+
+</details>
 
 <details>
 

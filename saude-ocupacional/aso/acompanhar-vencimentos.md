@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Abra os vencimentos
 
-No eSocial SST, clique em **Saúde ocupacional › Vencimentos**. No topo, os números **Vencido**, **A vencer**, **Sem registro** e **Em dia**: clique num deles para filtrar. A tela já abre na situação mais urgente que tem gente: **Vencido**, depois **Sem registro**, depois **A vencer**.
+Na Saúde Ocupacional, clique em **Vencimentos**. No topo, os números **Vencido**, **A vencer**, **Sem registro** e **Em dia**: clique num deles para filtrar. A tela já abre na situação mais urgente que tem gente: **Vencido**, depois **Sem registro**, depois **A vencer**.
 
-<figure><img src="../.gitbook/assets/esst-saude-vencimentos-01.png" alt="Vencimentos com os números no topo e a lista de colaboradores"><figcaption><p>Vencimentos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-vencimentos-01.png" alt="Vencimentos com os números no topo e a lista de colaboradores"><figcaption><p>Vencimentos</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

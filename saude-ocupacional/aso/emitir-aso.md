@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Escolha o colaborador e o tipo
 
-No eSocial SST, clique em **Saúde ocupacional › ASOs** e depois em **Novo ASO**. Em **Colaborador e exame**, escolha o **Colaborador**, a **Data do ASO** e o **Tipo**. Aparecem o cargo, o setor, a unidade, os riscos e o coordenador do PCMSO, e os exames da matriz já entram.
+Na Saúde Ocupacional, clique em **ASOs** e depois em **Novo ASO**. Em **Colaborador e exame**, escolha o **Colaborador**, a **Data do ASO** e o **Tipo**. Aparecem o cargo, o setor, a unidade, os riscos e o coordenador do PCMSO, e os exames da matriz já entram.
 
-<figure><img src="../.gitbook/assets/esst-saude-aso-01.png" alt="Novo ASO com as seções Colaborador e exame, Médico examinador e Exames"><figcaption><p>Novo ASO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-aso-01.png" alt="Novo ASO com as seções Colaborador e exame, Médico examinador e Exames"><figcaption><p>Novo ASO</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -59,7 +59,7 @@ Em **Exames**, confira cada linha: **Exame**, **Data** e **Resultado do exame** 
 {% step %}
 ### Conclua e baixe
 
-Escolha o **Resultado**: Apto ou Inapto. Clique em **Salvar rascunho** e depois em **Concluir**. Se faltar algo, a lista **Para concluir:** mostra o quê. Concluído, baixe em **PDF** ou **Word** e [envie o S-2220](enviar-s2220.md).
+Escolha o **Resultado**: Apto ou Inapto. Clique em **Salvar rascunho** e depois em **Concluir**. Se faltar algo, a lista **Para concluir:** mostra o quê. Concluído, baixe em **PDF** ou **Word** e envie o S-2220 pelo módulo eSocial SST.
 {% endstep %}
 {% endstepper %}
 

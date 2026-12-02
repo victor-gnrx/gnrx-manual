@@ -35,9 +35,9 @@ layout:
 {% step %}
 ### Confira os exames
 
-No eSocial SST, clique em **Configurações › Exames**. Em **Da GNRx** estão os 20 exames comuns, como exame clínico, audiometria, espirometria e hemograma, cada um com o código da Tabela 27 do eSocial.
+Na Saúde Ocupacional, clique em **Configurações › Exames**. Em **Da GNRx** estão os 20 exames comuns, como exame clínico, audiometria, espirometria e hemograma, cada um com o código da Tabela 27 do eSocial.
 
-<figure><img src="../.gitbook/assets/esst-saude-exames-01.png" alt="Tela Exames com as seções Da empresa e Da GNRx"><figcaption><p>Exames</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-exames-01.png" alt="Tela Exames com as seções Da empresa e Da GNRx"><figcaption><p>Exames</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -68,6 +68,14 @@ Clique em **Configurações › Configuração da saúde**. Em **PCMSO e vencime
 | "CPF do médico inválido." | Corrija o CPF ou deixe em branco. |
 
 ## Dúvidas comuns
+
+<details>
+
+<summary>E se o exame do ASO tiver pendência?</summary>
+
+Na **Configuração da saúde**, escolha se o ASO com pendência nos exames (data, ordem da audiometria, observação) **avisa** (o padrão: conclui, mas o S-2220 dele fica recusado até corrigir) ou **bloqueia** a conclusão. O resultado, o médico e a data travam sempre.
+
+</details>
 
 <details>
 

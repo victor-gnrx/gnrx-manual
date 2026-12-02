@@ -31,7 +31,7 @@ layout:
 
 ## Antes de começar
 
-* [Conclua o ASO](emitir-aso.md).
+* Conclua o ASO: na Saúde Ocupacional ou, sem ela, [no próprio eSocial SST](registrar-aso.md).
 * Para transmitir pela GNRx, configure o empregador e o certificado A1 em **Configurações › Empregador e certificado**.
 
 ## Passo a passo
