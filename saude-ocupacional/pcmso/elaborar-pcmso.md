@@ -86,6 +86,14 @@ No vigente, clique em **Revisar**. Ela cria a versão seguinte em rascunho, com 
 
 <details>
 
+<summary>Desisti de um rascunho.</summary>
+
+Apague pela lixeira, que só aparece no rascunho, e confirme em **Apagar o rascunho?** com **Apagar**. O PCMSO vigente, se houver, continua valendo.
+
+</details>
+
+<details>
+
 <summary>Como mudo os textos para todos os PCMSOs?</summary>
 
 Clique em **PCMSO › Textos padrão do PCMSO**. Cada texto mostra o selo de origem; para voltar ao texto da norma, use **Voltar ao padrão**. São as 10 seções da NR-7 (objetivo, diretrizes, vigilância, responsabilidades, exames, critérios e condutas, ASO, prontuário, relatório analítico). Vazio volta ao texto da norma. Vale o mais específico: o do PCMSO, depois o da empresa, depois o da NR-7.
