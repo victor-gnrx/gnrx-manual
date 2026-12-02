@@ -41,7 +41,7 @@ layout:
 
 Clique em **PCMSO › Relatórios analíticos** e crie o relatório da unidade. O período começa no dia seguinte ao do relatório anterior (ou 12 meses antes do fim).
 
-<figure><img src="../.gitbook/assets/saude-relatorio-01.png" alt="Relatório analítico com os números das alíneas a a f"><figcaption><p>Relatório analítico</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-relatorio-01.png" alt="Relatório analítico com os números do período em destaque e as seções das alíneas a a f"><figcaption><p>Os números do período e as alíneas</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

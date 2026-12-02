@@ -35,9 +35,9 @@ layout:
 {% step %}
 ### Abra o painel
 
-No eSocial SST, clique em **Painel de eventos**. É a tela inicial do módulo. Em cima, a tabela mostra, para cada evento, quantos estão **Aguardando**, **Aceitos** e **Rejeitados ou com falha**. Clique num número para filtrar a lista.
+No eSocial SST, clique em **Painel de eventos**. É a tela inicial do módulo. No topo, o resumo: quantos colaboradores estão **Com S-2240 aceito**, os **S-2220 pendentes** e as **Rejeições no mês**, com os atalhos **Enviar S-2240** e **CATs em rascunho** e o gráfico **Eventos por mês**. Mais abaixo, a tabela mostra, para cada evento, quantos estão **Aguardando**, **Aceitos** e **Rejeitados ou com falha**. Clique num número para filtrar a lista.
 
-<figure><img src="../.gitbook/assets/esst-eventos-01.png" alt="Painel de eventos com a tabela de números por evento e a lista de envios"><figcaption><p>Painel de eventos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-eventos-01.png" alt="Painel de eventos com o resumo em destaque: Com S-2240 aceito, S-2220 pendentes e Rejeições no mês"><figcaption><p>Resumo do painel</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

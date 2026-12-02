@@ -42,19 +42,19 @@ layout:
 
 Clique em **PCMSO › PCMSO** e crie o PCMSO da unidade. Ele nasce em rascunho, com número, e traz ao vivo os GHEs, as funções, os riscos e os exames da matriz.
 
-<figure><img src="../.gitbook/assets/saude-pcmso-01.png" alt="PCMSO em rascunho com os GHEs, os riscos e os exames"><figcaption><p>PCMSO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-pcmso-01.png" alt="PCMSO em rascunho com Falta para concluir, Vale conferir, o Médico responsável marcado com 1 e Concluir com 2"><figcaption><p>1: escolha o médico. 2: conclua.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Preencha
 
-Escolha o médico responsável e a vigência (sem o fim, vale um ano). Os textos da NR-7 já vêm prontos; troque os que este PCMSO precisa mudar.
+Em **Identificação**, escolha o **Médico responsável** e a vigência (sem o fim, vale um ano). Os textos da NR-7 já vêm prontos; troque os que este PCMSO precisa mudar.
 {% endstep %}
 
 {% step %}
 ### Conclua e baixe
 
-Confira as pendências e os avisos e clique em **Concluir**. O PCMSO passa a vigente, e o anterior da unidade fica substituído. Clique em **PDF** ou **Word**, com a assinatura eletrônica do médico e o código de autenticidade.
+Confira **Falta para concluir** e **Vale conferir** e clique em **Concluir**. O PCMSO passa a vigente, e o anterior da unidade fica substituído. Clique em **Baixar PDF** ou **Baixar Word**, com a assinatura eletrônica do médico e o código de autenticidade.
 {% endstep %}
 {% endstepper %}
 

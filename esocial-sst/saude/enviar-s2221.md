@@ -41,7 +41,7 @@ layout:
 
 No eSocial SST, clique em **ASO, S-2220 e S-2221 › S-2221**. A lista mostra os exames que precisam de envio, com o que impede.
 
-<figure><img src="../.gitbook/assets/esst-s2221-01.png" alt="Lista de exames toxicológicos pendentes de S-2221"><figcaption><p>S-2221</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-s2221-01.png" alt="S-2221 com a caixa do exame marcada com 1, Transmitir selecionados com 2 e XML e Informar recibo com 3"><figcaption><p>1: marque. 2: transmita. 3: ou baixe o XML e informe o recibo.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

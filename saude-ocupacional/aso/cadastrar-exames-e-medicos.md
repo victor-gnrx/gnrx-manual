@@ -49,7 +49,7 @@ Clique em **Novo exame**. Informe o **Código da Tabela 27** e o **Nome na empre
 {% step %}
 ### Cadastre os médicos
 
-Clique em **Configurações › Médicos** e depois em **Novo médico**. Informe **Nome**, **CRM** e **UF**. O **CPF** é opcional.
+Clique em **Estruturas › Médicos** e depois em **Novo médico**. Informe **Nome**, **CRM** e **UF**. O **CPF** é opcional.
 {% endstep %}
 
 {% step %}

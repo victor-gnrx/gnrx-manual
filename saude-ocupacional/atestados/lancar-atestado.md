@@ -37,7 +37,7 @@ layout:
 
 Clique em **Saúde › Atestados** e em **Lançar atestado**. Escolha o **Colaborador** e o **Tipo**: doença, acidente ou doença do trabalho, acompanhamento de familiar, comparecimento ou outros. Informe o **Início** e os **Dias** (no comparecimento, as **Horas**). Busque o **CID-10** e marque **Relacionado ao trabalho (nexo)**, se for o caso. Informe o **Médico que atestou**, o **CRM** e a **UF**, e anexe o **Atestado digitalizado** (PDF ou foto, até 10 MB).
 
-<figure><img src="../.gitbook/assets/saude-atestado-01.png" alt="Atestado com o colaborador, o tipo, o CID e os alertas"><figcaption><p>Atestado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-atestado-01.png" alt="Detalhe do atestado com o aviso de nexo com o trabalho em destaque"><figcaption><p>Detalhe do atestado, com o aviso</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

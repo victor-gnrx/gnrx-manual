@@ -37,7 +37,7 @@ layout:
 
 Clique em **Saúde › Exames toxicológicos** e em **Registrar exame**. Escolha o **Colaborador** e informe a **Data do exame**, o **CNPJ do laboratório** e o **Código do exame** (2 letras e 9 algarismos). Informe o **Médico que leu o laudo**, o **CRM** e a **UF** (os três juntos ou nenhum) e anexe o **Laudo**.
 
-<figure><img src="../.gitbook/assets/saude-toxicologico-01.png" alt="Exame toxicológico com o laboratório, o código e o médico"><figcaption><p>Exame toxicológico</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-toxicologico-01.png" alt="Janela do exame toxicológico com o Código do exame marcado com 1 e Salvar com 2"><figcaption><p>1: o código do exame. 2: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

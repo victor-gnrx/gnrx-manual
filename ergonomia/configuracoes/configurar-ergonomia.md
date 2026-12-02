@@ -37,7 +37,7 @@ layout:
 
 Na Ergonomia, abra a configuração. Com o GRO / PGR, as AEPs novas usam a matriz dele, e a tela avisa.
 
-<figure><img src="../.gitbook/assets/ergo-configuracao-01.png" alt="Configuração da Ergonomia com a matriz de risco"><figcaption><p>Configuração</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-configuracao-01.png" alt="Configuração da ergonomia com o Porte marcado com 1, o Grau de risco com 2 e Salvar com 3"><figcaption><p>1: porte. 2: grau de risco. 3: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

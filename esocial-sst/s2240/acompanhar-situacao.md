@@ -41,7 +41,7 @@ layout:
 
 No módulo eSocial SST, clique em **Eventos › Condições ambientais (S-2240)**. Escolha a **Unidade** e busque em **Nome ou matrícula**. A caixa **Só pendentes** já vem marcada.
 
-<figure><img src="../.gitbook/assets/esst-situacao-01.png" alt="Lista do S-2240 com a situação e as pendências de cada colaborador"><figcaption><p>Situação do S-2240</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-situacao-01.png" alt="Situação do S-2240 com O que mais impede o envio marcado com 1 e Só pendentes com 2"><figcaption><p>1: o que impede o envio. 2: só os pendentes.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
