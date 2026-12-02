@@ -31,7 +31,7 @@ layout:
 
 ## Antes de começar
 
-* Registre o exame toxicológico na Saúde Ocupacional ou no próprio eSocial SST.
+* Registre o exame toxicológico na Saúde Ocupacional ou no eSocial SST, em **ASO, S-2220 e S-2221 › Exames toxicológicos**.
 
 ## Passo a passo
 
@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Abra os pendentes
 
-No eSocial SST, abra o S-2221. A lista mostra os exames que precisam de envio, com o que impede.
+No eSocial SST, clique em **ASO, S-2220 e S-2221 › S-2221**. A lista mostra os exames que precisam de envio, com o que impede.
 
 <figure><img src="../.gitbook/assets/esst-s2221-01.png" alt="Lista de exames toxicológicos pendentes de S-2221"><figcaption><p>S-2221</p></figcaption></figure>
 {% endstep %}
@@ -47,7 +47,7 @@ No eSocial SST, abra o S-2221. A lista mostra os exames que precisam de envio, c
 {% step %}
 ### Transmita ou baixe o XML
 
-Marque os exames (até 50) ou escolha a unidade e transmita pela GNRx. Ou baixe o XML para a folha e informe o recibo depois.
+Marque os exames e clique em **Transmitir selecionados** (até 50), ou escolha a unidade e clique em **Transmitir os da unidade**. Ou baixe o **XML** para a folha e use **Informar recibo** depois.
 {% endstep %}
 {% endstepper %}
 

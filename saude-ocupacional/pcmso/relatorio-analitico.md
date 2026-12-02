@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Crie o relatório
 
-Crie o relatório da unidade. O período começa no dia seguinte ao do relatório anterior (ou 12 meses antes do fim).
+Clique em **PCMSO › Relatórios analíticos** e crie o relatório da unidade. O período começa no dia seguinte ao do relatório anterior (ou 12 meses antes do fim).
 
 <figure><img src="../.gitbook/assets/saude-relatorio-01.png" alt="Relatório analítico com os números das alíneas a a f"><figcaption><p>Relatório analítico</p></figcaption></figure>
 {% endstep %}
@@ -59,7 +59,7 @@ O sistema calcula as alíneas:
 {% step %}
 ### Escreva a análise e conclua
 
-Escreva a análise do médico, obrigatória, e conclua. Os números ficam congelados. Baixe em PDF ou Word, com a assinatura eletrônica do médico.
+Escreva a análise do médico, obrigatória, e clique em **Concluir**. Os números ficam congelados. Baixe em PDF ou Word, com a assinatura eletrônica do médico.
 {% endstep %}
 {% endstepper %}
 

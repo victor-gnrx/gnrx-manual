@@ -40,7 +40,7 @@ layout:
 {% step %}
 ### Crie o rascunho
 
-Crie o PCMSO da unidade. Ele nasce em rascunho, com número, e traz ao vivo os GHEs, as funções, os riscos e os exames da matriz.
+Clique em **PCMSO › PCMSO** e crie o PCMSO da unidade. Ele nasce em rascunho, com número, e traz ao vivo os GHEs, as funções, os riscos e os exames da matriz.
 
 <figure><img src="../.gitbook/assets/saude-pcmso-01.png" alt="PCMSO em rascunho com os GHEs, os riscos e os exames"><figcaption><p>PCMSO</p></figcaption></figure>
 {% endstep %}
@@ -54,7 +54,7 @@ Escolha o médico responsável e a vigência (sem o fim, vale um ano). Os textos
 {% step %}
 ### Conclua e baixe
 
-Confira as pendências e os avisos e conclua. O PCMSO passa a vigente, e o anterior da unidade fica substituído. Baixe em PDF ou Word, com a assinatura eletrônica do médico e o código de autenticidade.
+Confira as pendências e os avisos e clique em **Concluir**. O PCMSO passa a vigente, e o anterior da unidade fica substituído. Clique em **PDF** ou **Word**, com a assinatura eletrônica do médico e o código de autenticidade.
 {% endstep %}
 {% endstepper %}
 
@@ -80,7 +80,7 @@ Não. GHE sem exames, matriz sem o exame clínico, risco sem possíveis agravos 
 
 <summary>Como reviso o PCMSO?</summary>
 
-No vigente, abra a revisão. Ela cria a versão seguinte em rascunho, com os textos e o médico copiados. Ao concluir, a anterior fica substituída. Cada unidade tem no máximo um rascunho e um vigente.
+No vigente, clique em **Revisar**. Ela cria a versão seguinte em rascunho, com os textos e o médico copiados. Ao concluir, a anterior fica substituída. Cada unidade tem no máximo um rascunho e um vigente.
 
 </details>
 
@@ -88,6 +88,6 @@ No vigente, abra a revisão. Ela cria a versão seguinte em rascunho, com os tex
 
 <summary>Como mudo os textos para todos os PCMSOs?</summary>
 
-Ajuste os textos padrão da empresa: as 10 seções da NR-7 (objetivo, diretrizes, vigilância, responsabilidades, exames, critérios e condutas, ASO, prontuário, relatório analítico). Vazio volta ao texto da norma. Vale o mais específico: o do PCMSO, depois o da empresa, depois o da NR-7.
+Clique em **PCMSO › Textos padrão do PCMSO**. Cada texto mostra o selo de origem; para voltar ao texto da norma, use **Voltar ao padrão**. São as 10 seções da NR-7 (objetivo, diretrizes, vigilância, responsabilidades, exames, critérios e condutas, ASO, prontuário, relatório analítico). Vazio volta ao texto da norma. Vale o mais específico: o do PCMSO, depois o da empresa, depois o da NR-7.
 
 </details>

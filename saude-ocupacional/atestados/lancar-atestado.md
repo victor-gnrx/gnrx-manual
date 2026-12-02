@@ -35,7 +35,7 @@ layout:
 {% step %}
 ### Lance o atestado
 
-Escolha o colaborador e o tipo: doença, acidente ou doença do trabalho, acompanhamento de familiar, comparecimento (em horas) ou outros. Informe as datas e busque o CID na CID-10. Anexe o arquivo (PDF ou foto, até 10 MB).
+Clique em **Saúde › Atestados** e em **Lançar atestado**. Escolha o **Colaborador** e o **Tipo**: doença, acidente ou doença do trabalho, acompanhamento de familiar, comparecimento ou outros. Informe o **Início** e os **Dias** (no comparecimento, as **Horas**). Busque o **CID-10** e marque **Relacionado ao trabalho (nexo)**, se for o caso. Informe o **Médico que atestou**, o **CRM** e a **UF**, e anexe o **Atestado digitalizado** (PDF ou foto, até 10 MB).
 
 <figure><img src="../.gitbook/assets/saude-atestado-01.png" alt="Atestado com o colaborador, o tipo, o CID e os alertas"><figcaption><p>Atestado</p></figcaption></figure>
 {% endstep %}
@@ -43,7 +43,7 @@ Escolha o colaborador e o tipo: doença, acidente ou doença do trabalho, acompa
 {% step %}
 ### Confira os alertas
 
-O atestado mostra os alertas que pedem ação:
+Depois de lançar, o detalhe abre sozinho, com os avisos que pedem ação:
 
 * mais de 15 dias: encaminhar ao INSS;
 * o mesmo CID somando mais de 15 dias em 60 dias;
@@ -60,9 +60,17 @@ O CID é dado sensível. Ele só aparece para quem tem a permissão de ver os at
 
 <details>
 
+<summary>Como acho um atestado?</summary>
+
+Filtre por **Unidade**, **Tipo**, **Nexo com o trabalho**, **Cancelados** e **Início do atestado**, ou busque pelo colaborador, pela matrícula ou pelo CID.
+
+</details>
+
+<details>
+
 <summary>Errei o atestado.</summary>
 
-Edite ou cancele. O colaborador não muda, e o atestado cancelado não edita.
+No detalhe, use **Editar** ou **Cancelar o atestado**. O colaborador não muda, e o atestado cancelado não edita. Para ver o arquivo, clique em **Ver o atestado**.
 
 </details>
 
