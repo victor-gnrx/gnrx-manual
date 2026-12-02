@@ -39,15 +39,15 @@ layout:
 {% step %}
 ### Crie a ação
 
-Na AEP, abra o plano e crie uma ação. Escolha o fator e preencha o quê, por quê, o responsável, o prazo, o local, como e o custo. Dê a prioridade.
+Na AEP, clique na aba **Plano de ação** e em **Nova ação**. Escolha o fator e preencha o quê, por quê, o responsável, o prazo, o local, como e o custo. Dê a prioridade.
 
-<figure><img src="../.gitbook/assets/ergo-plano-01.png" alt="Plano de ação da AEP com as ações por fator"><figcaption><p>Plano de ação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-plano-01.png" alt="Aba Plano de ação com Nova ação marcada com 1 e o lápis de editar a ação com 2"><figcaption><p>1: nova ação. 2: editar a ação.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Acompanhe
 
-Atualize a situação (planejada, em andamento ou concluída) e o andamento.
+Clique no lápis da ação e atualize a situação (planejada, em andamento ou concluída) e o andamento. Os números do topo mostram as ações concluídas, em andamento e atrasadas.
 {% endstep %}
 {% endstepper %}
 

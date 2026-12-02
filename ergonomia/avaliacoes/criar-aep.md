@@ -39,15 +39,15 @@ layout:
 {% step %}
 ### Crie a AEP
 
-Na Ergonomia, abra as AEPs e crie uma. Escolha a unidade e dê o nome da situação de trabalho (ex.: Caixa do checkout). A AEP nasce em rascunho, na versão 1.
+Clique em **Ergonomia › AEPs** e em **Nova AEP**. Informe a **Situação de trabalho** (ex.: Digitação no financeiro) e a **Unidade**; se quiser, o **Setor** e o **GHE**. Clique em **Criar AEP**. A AEP nasce em rascunho, na versão 1.
 
-<figure><img src="../.gitbook/assets/ergo-aep-01.png" alt="Nova AEP com a unidade e o nome da situação de trabalho"><figcaption><p>Nova AEP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-aep-01.png" alt="Janela Nova AEP com a Situação de trabalho marcada com 1, a Unidade com 2 e Criar AEP com 3"><figcaption><p>1: a situação. 2: a unidade. 3: crie.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Descreva a situação
 
-Na descrição, informe o setor, o cargo e o GHE, e descreva a atividade, o posto, a jornada, as pausas, o ritmo, a exigência de tempo, o mobiliário, o ambiente e os trabalhadores. Informe a data da avaliação e o profissional responsável.
+Na aba **Descrição**, informe o setor, o cargo e o GHE, e descreva a atividade, o posto, a jornada, as pausas, o ritmo, a exigência de tempo, o mobiliário, o ambiente e os trabalhadores. Informe a data da avaliação e o profissional responsável.
 {% endstep %}
 
 {% step %}

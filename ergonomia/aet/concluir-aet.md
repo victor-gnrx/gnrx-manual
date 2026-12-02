@@ -41,7 +41,7 @@ layout:
 
 Na aba **Escuta**, registre a escuta dos trabalhadores, obrigatória (17.3.8), como na [AEP](../avaliacoes/registrar-escuta.md). Na aba **Ferramentas**, aplique as ferramentas, com a foto do posto, como na [AEP](../avaliacoes/aplicar-ferramenta.md), sem o campo de fator.
 
-<figure><img src="../.gitbook/assets/ergo-aet-02.png" alt="AET com as etapas, a escuta, as ferramentas e as pendências"><figcaption><p>AET</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-aet-02.png" alt="AET na aba Etapas com Falta para concluir marcado com 1, Salvar etapas com 2 e Concluir a AET com 3"><figcaption><p>1: o que falta. 2: salve as etapas. 3: conclua.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -53,7 +53,7 @@ Na aba **Plano de ação**, crie as ações das recomendações (17.3.6), com o 
 {% step %}
 ### Conclua e baixe
 
-Confira **Falta para concluir**, na aba **Etapas**, e clique em **Concluir a AET**. Baixe o relatório em **PDF** ou **Word**, com o código de autenticidade e a assinatura do responsável técnico.
+Confira **Falta para concluir**, na aba **Etapas**, e clique em **Concluir a AET**. Baixe o relatório em **Baixar PDF** ou **Baixar Word**, com o código de autenticidade e a assinatura do responsável técnico.
 {% endstep %}
 {% endstepper %}
 

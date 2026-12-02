@@ -39,15 +39,15 @@ layout:
 {% step %}
 ### Inclua a escuta
 
-Na AEP, abra a escuta e inclua um registro.
+Na AEP, clique na aba **Escuta** e em **Nova escuta**.
 
-<figure><img src="../.gitbook/assets/ergo-escuta-01.png" alt="Registro de escuta com a forma, a data, os participantes e o relato"><figcaption><p>Escuta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-escuta-01.png" alt="Janela Nova escuta com a Forma marcada com 1, o Relato com 2 e Registrar escuta com 3"><figcaption><p>1: a forma. 2: o relato. 3: registre.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Preencha
 
-Escolha a forma: entrevista, questionário, roda de conversa, observação com diálogo no posto ou outra. Informe a data e os participantes: escolha os colaboradores ou só a quantidade. Escreva o relato.
+Escolha a **Forma**: entrevista, questionário, roda de conversa, observação com diálogo no posto ou outra. Informe a **Data** e os **Participantes**; se quiser, escolha os **Colaboradores ouvidos**. Escreva o **Relato** e clique em **Registrar escuta**.
 {% endstep %}
 {% endstepper %}
 

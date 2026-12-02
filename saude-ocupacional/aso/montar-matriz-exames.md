@@ -41,7 +41,7 @@ layout:
 
 Na Saúde Ocupacional, clique em **Configurações › Matriz de exames**. A lista mostra os GHEs, com os de selo **Sem matriz** primeiro, o número de colaboradores e quantos exames há. Embaixo do título, a tela avisa quantos GHEs estão sem matriz: os colaboradores deles ficam fora dos vencimentos. Clique no GHE.
 
-<figure><img src="../.gitbook/assets/saude-matriz-01.png" alt="Matriz de exames de um GHE com as colunas dos tipos de ASO"><figcaption><p>Matriz de exames</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-matriz-01.png" alt="Matriz de exames do GHE com Sugerir pela NR-7 marcado com 1, Incluir exame com 2, o Periódico em meses com 3 e Salvar matriz com 4"><figcaption><p>1: sugestão da NR-7. 2: inclua o exame. 3: os meses do periódico. 4: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

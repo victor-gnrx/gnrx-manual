@@ -75,7 +75,9 @@ Clique em **Abrir a CAT**. Aparece "CAT aberta em rascunho (OC-...). Complete e 
 
 <summary>A empresa tem a Gestão de Acidentes.</summary>
 
-Então a CAT nasce da ocorrência, e a página aponta para **Registrar a ocorrência**.
+Então **Nova CAT** mostra "Aqui, a CAT começa pela ocorrência": registre o acidente uma vez, e a CAT sai dele já preenchida, junto com a investigação e o afastamento. Clique em **Registrar a ocorrência**.
+
+<figure><img src="../.gitbook/assets/esst-cat-nova-01.png" alt="Nova CAT com a mensagem de que a CAT começa pela ocorrência e o botão Registrar a ocorrência em destaque"><figcaption><p>Com a Gestão de Acidentes</p></figcaption></figure>
 
 </details>
 

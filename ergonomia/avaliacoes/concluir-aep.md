@@ -40,21 +40,21 @@ layout:
 {% step %}
 ### Responda a conclusão
 
-Na conclusão, diga se a AEP indica a AET. Se sim, escolha a alínea do item 17.3.2 (a, b, c ou d). Escreva as medidas propostas e a conclusão (obrigatória quando não há fatores).
+Clique na aba **Conclusão**. Em **Indica AET?**, escolha **Não indica** ou **Indica AET**; se indica, escolha a alínea do item 17.3.2 (a, b, c ou d). Escreva as **Medidas propostas** e a **Conclusão** (obrigatória quando não há fatores) e clique em **Salvar conclusão**.
 
-<figure><img src="../.gitbook/assets/ergo-conclusao-01.png" alt="Conclusão da AEP com a indicação da AET e as pendências"><figcaption><p>Conclusão</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-conclusao-01.png" alt="Aba Conclusão com Falta para concluir marcado com 1, Indica AET com 2 e Concluir a AEP com 3"><figcaption><p>1: o que falta. 2: indica AET? 3: conclua.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Conclua
 
-Confira a lista do que falta e conclua. A AEP concluída não muda mais.
+Confira **Falta para concluir** e clique em **Concluir a AEP**. A AEP concluída não muda mais.
 {% endstep %}
 
 {% step %}
 ### Baixe o documento
 
-Baixe a AEP em PDF ou Word. O PDF sai com o tema da empresa, a assinatura do responsável técnico e o código de autenticidade. O rascunho sai sem código.
+Clique em **Baixar PDF** ou **Baixar Word**. O PDF sai com o tema da empresa, a assinatura do responsável técnico e o código de autenticidade. O rascunho sai sem código.
 {% endstep %}
 {% endstepper %}
 

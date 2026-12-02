@@ -41,7 +41,7 @@ layout:
 
 No módulo eSocial SST, clique em **Configurações › Configuração**. Enquanto nada foi salvo, aparece "Ainda não configurado: sem a obrigatoriedade e um responsável, nenhum S-2240 sai.".
 
-<figure><img src="../.gitbook/assets/esst-configuracao-01.png" alt="Configuração do eSocial SST com a data, as declarações e os responsáveis"><figcaption><p>Configuração do eSocial SST</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-configuracao-01.png" alt="Configuração do eSocial SST com o Início dos eventos de SST marcado com 1, as respostas de EPC e EPI com 2 e Salvar com 3"><figcaption><p>1: a data de início. 2: EPC e EPI. 3: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -59,7 +59,7 @@ Em **EPC e EPI**, responda **Os EPCs são eficazes?**, **Os EPIs são eficazes?*
 {% step %}
 ### Cadastre os responsáveis
 
-Em **Responsáveis pelos registros ambientais**, clique em **Responsável**. Preencha **Nome**, **CPF**, **Órgão de classe** (CRM, CREA ou Outros; em Outros, informe a **Sigla**), **Número** e **UF**. Sem responsável, nenhum S-2240 sai.
+Em **Responsáveis pelos registros ambientais**, escolha alguém do cadastro em **Incluir responsável**, ou clique em **Cadastrar novo**. O responsável precisa de nome, CPF, órgão de classe (CRM, CREA ou outro), número e UF. Sem responsável, nenhum S-2240 sai.
 {% endstep %}
 
 {% step %}

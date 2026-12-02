@@ -41,7 +41,7 @@ layout:
 
 Na Saúde Ocupacional, clique em **ASOs** e depois em **Novo ASO**. Em **Colaborador e exame**, escolha o **Colaborador**, a **Data do ASO** e o **Tipo**. Aparecem o cargo, o setor, a unidade, os riscos e o coordenador do PCMSO, e os exames da matriz já entram.
 
-<figure><img src="../.gitbook/assets/saude-aso-01.png" alt="Novo ASO com as seções Colaborador e exame, Médico examinador e Exames"><figcaption><p>Novo ASO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-aso-01.png" alt="Novo ASO com o Colaborador marcado com 1, o Tipo com 2, o Médico com 3 e o botão Exame com 4"><figcaption><p>1: colaborador. 2: tipo. 3: médico. 4: inclua os exames.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

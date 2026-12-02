@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Escolha a ferramenta
 
-Na AEP, abra as ferramentas e aplique uma. Escolha a ferramenta, o fator (se quiser) e descreva a tarefa e o lado do corpo.
+Na AEP, clique na aba **Ferramentas** e aplique uma. Escolha a ferramenta, o fator (se quiser) e descreva a tarefa e o lado do corpo.
 
-<figure><img src="../.gitbook/assets/ergo-ferramenta-01.png" alt="Aplicação do REBA com as entradas e o resultado"><figcaption><p>Aplicar a ferramenta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-ferramenta-01.png" alt="Aplicação do REBA preenchida, com o resultado Risco médio, Escore REBA 7 em destaque"><figcaption><p>O resultado aparece embaixo, na hora</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -62,7 +62,7 @@ O resultado aparece na hora, com o passo a passo do cálculo.
 {% step %}
 ### Salve e ponha a foto
 
-Salve a aplicação. Se quiser, em **Foto do posto**, clique em **Tirar ou escolher foto** (JPG, PNG ou WEBP, até 10 MB). A miniatura aparece na lista e abre a foto inteira; para mudar, use **Trocar a foto** ou **Tirar a foto**. A aplicação entra no documento, com a classificação.
+Clique em **Salvar aplicação**. Se quiser, em **Foto do posto**, clique em **Tirar ou escolher foto** (JPG, PNG ou WEBP, até 10 MB). A miniatura aparece na lista e abre a foto inteira; para mudar, use **Trocar a foto** ou **Tirar a foto**. A aplicação entra no documento, com a classificação.
 {% endstep %}
 {% endstepper %}
 

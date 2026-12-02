@@ -37,7 +37,7 @@ layout:
 
 Na Saúde Ocupacional, clique em **Configurações › Exames**. Em **Da GNRx** estão os 20 exames comuns, como exame clínico, audiometria, espirometria e hemograma, cada um com o código da Tabela 27 do eSocial.
 
-<figure><img src="../.gitbook/assets/saude-exames-01.png" alt="Tela Exames com as seções Da empresa e Da GNRx"><figcaption><p>Exames</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/saude-exames-01.png" alt="Tela Exames com as seções Da empresa e Da GNRx e o botão Novo exame em destaque"><figcaption><p>Exames da empresa e da GNRx</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
