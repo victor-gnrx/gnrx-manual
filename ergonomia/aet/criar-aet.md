@@ -46,7 +46,7 @@ Clique em **Abrir AET** numa sugestão de **Pedem AET**: a origem fica travada e
 * **dados de saúde** (atestados repetidos): alínea c). Em **O que os dados de saúde mostram**, descreva (ex.: 4 atestados osteomusculares no setor X);
 * **outro motivo:** escolha o motivo e diga **De onde veio a demanda**.
 
-<figure><img src="../.gitbook/assets/ergo-aet-01.png" alt="Lista de AETs com as sugestões de AEP, doença do trabalho e atestados"><figcaption><p>AETs e sugestões</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-aet-01.png" alt="Seção Pedem AET com o botão Abrir AET marcado com 1 e o botão Nova AET marcado com 2"><figcaption><p>1: abrir pela sugestão. 2: criar à mão.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
