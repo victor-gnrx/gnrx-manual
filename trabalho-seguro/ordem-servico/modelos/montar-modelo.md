@@ -66,7 +66,7 @@ Em **Documento**, escolha o **Estilo** (Formulário ou Relatório), a **Página*
 {% step %}
 ### Salve
 
-Salve. As ordens já abertas não mudam: cada uma guarda o modelo de quando foi criada.
+Salve. As ordens já abertas não mudam: cada uma guarda o modelo e o layout do PDF de quando foi criada. A OS por função e o comunicado guardam o layout de quando foram emitidos; o rascunho da OS segue o modelo até a emissão.
 {% endstep %}
 {% endstepper %}
 

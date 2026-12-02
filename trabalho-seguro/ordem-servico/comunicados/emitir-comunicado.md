@@ -43,7 +43,7 @@ Clique em **Comunicados › Novo comunicado**. Dê o **Título** e escolha um mo
 {% step %}
 ### Escolha quem recebe
 
-Em **Quem recebe**, filtre por **Unidades**, **Setores**, **Cargos**, **GHEs**, **Empresas terceiras** ou **Pessoas**. Os filtros se somam. Sem filtro, vai para todos que você vê. Confira a **Prévia**.
+Em **Quem recebe**, filtre por **Unidades**, **Setores**, **Cargos**, **GHEs**, **Empresas terceiras** ou **Pessoas**. A pessoa recebe se atender a todos os filtros preenchidos; dentro de cada filtro, vale qualquer item escolhido. Ex.: unidade Fábrica com o setor Solda = só a Solda da Fábrica. Sem filtro, vai para todos que você vê. Confira a **Prévia**.
 {% endstep %}
 
 {% step %}
