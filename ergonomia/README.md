@@ -29,7 +29,7 @@ layout:
 A Ergonomia é um módulo próprio, para o ergonomista ou o fisioterapeuta. Funciona sozinha, com as Estruturas e os GHEs. Com o GRO / PGR, os fatores vão para o inventário de riscos.
 {% endhint %}
 
-O **Painel** mostra as AEPs e as AETs em rascunho e concluídas, as AEPs que indicam AET e ainda não têm uma, as que indicam AET, as sem escuta, as não levadas ao inventário, as ações abertas e atrasadas, os fatores por grupo e nível e as ferramentas com mais resultados altos.
+No menu **Ergonomia** ficam **AEPs**, **AETs** e **Ferramentas**. O **Painel** mostra as AEPs e as **AETs** em rascunho e concluídas, a **AET pendente** (AEP que indica AET e ainda não tem uma, com o botão **Abrir as AETs pendentes**), as que indicam AET, as sem escuta, as não levadas ao inventário, as ações abertas e atrasadas, os fatores por grupo e nível e as ferramentas com mais resultados altos.
 
 ## Comece por aqui
 

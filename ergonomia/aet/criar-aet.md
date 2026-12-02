@@ -31,7 +31,7 @@ layout:
 
 ## Antes de começar
 
-* Veja as sugestões na lista de AETs: as AEPs concluídas que indicam AET, as doenças do trabalho registradas na Gestão de Acidentes e os atestados osteomusculares repetidos no mesmo setor.
+* Veja a seção **Pedem AET**, no topo de **Ergonomia › AETs**: as AEPs concluídas que indicam AET, as doenças do trabalho dos últimos 24 meses (Gestão de Acidentes) e os atestados osteomusculares ou do trabalho dos últimos 12 meses (Saúde Ocupacional).
 
 ## Passo a passo
 
@@ -39,12 +39,12 @@ layout:
 {% step %}
 ### Escolha a origem
 
-Crie a AET a partir de uma sugestão ou à mão. A origem define a alínea do 17.3.2:
+Clique em **Abrir AET** numa sugestão de **Pedem AET**: a origem fica travada e o resto vem preenchido. Ou clique em **Nova AET** e escolha em **Por que a AET**: **Uma AEP**, **Dados de saúde** ou **Outro motivo**. A origem sugere o **Motivo (NR-17, 17.3.2)**:
 
 * **AEP concluída:** alínea a). A AEP entra ligada sozinha;
 * **doença do trabalho** (Gestão de Acidentes): alínea d);
-* **atestados repetidos** (Saúde Ocupacional): alínea c). Descreva o motivo (ex.: 4 atestados osteomusculares no setor X);
-* **manual:** escolha a alínea.
+* **dados de saúde** (atestados repetidos): alínea c). Em **O que os dados de saúde mostram**, descreva (ex.: 4 atestados osteomusculares no setor X);
+* **outro motivo:** escolha o motivo e diga **De onde veio a demanda**.
 
 <figure><img src="../.gitbook/assets/ergo-aet-01.png" alt="Lista de AETs com as sugestões de AEP, doença do trabalho e atestados"><figcaption><p>AETs e sugestões</p></figcaption></figure>
 {% endstep %}
@@ -52,20 +52,20 @@ Crie a AET a partir de uma sugestão ou à mão. A origem define a alínea do 17
 {% step %}
 ### Descreva a situação
 
-Informe a unidade, o setor, o cargo, o GHE, a situação analisada, quantos trabalhadores, a data de início e o responsável técnico. Ligue as AEPs que a AET aprofunda.
+Informe a **Unidade**, o **Setor** e a **Situação analisada** e clique em **Criar AET**. Na aba **Identificação**, complete o cargo, o GHE, os **Trabalhadores na situação** e o **Profissional responsável** e clique em **Salvar identificação**. Na aba **AEPs e fatores**, use **Ligar AEPs** para ligar as AEPs que a AET aprofunda.
 {% endstep %}
 
 {% step %}
 ### Registre as etapas
 
-Escreva as etapas do 17.3.3:
+Na aba **Etapas**, escreva as seis etapas do 17.3.3 (o contador mostra quantas estão preenchidas) e clique em **Salvar etapas**:
 
 * a) a demanda;
 * b) o funcionamento da organização e da atividade;
 * c) os métodos, com a justificativa;
 * d) o diagnóstico;
 * e) as recomendações;
-* f) a restituição aos trabalhadores, com a data e os participantes.
+* f) a restituição aos trabalhadores, com **Restituída em** e **Trabalhadores presentes**.
 {% endstep %}
 {% endstepper %}
 
@@ -85,6 +85,6 @@ Ficam nas AEPs. A AET mostra os fatores das AEPs ligadas. Se a AET muda a avalia
 
 <summary>A empresa é pequena. Precisa de AET?</summary>
 
-Com o porte ME ou EPP e o grau de risco 1 ou 2 na [configuração](../configuracoes/configurar-ergonomia.md), a AET aberta pelas alíneas a) ou b) mostra o aviso de que ela pode não ser obrigatória (17.3.4). É só um aviso: a AET segue normal.
+Com **ME ou EPP** e o grau de risco 1 ou 2 na [configuração](../configuracoes/configurar-ergonomia.md), a AET aberta pelas alíneas a) ou b) mostra no resumo o aviso de que ela pode não ser obrigatória (17.3.4). É só um aviso: a AET segue normal.
 
 </details>

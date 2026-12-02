@@ -45,7 +45,7 @@ Na Ergonomia, abra a configuração. Com o GRO / PGR, as AEPs novas usam a matri
 
 O padrão é 3 × 3: probabilidade baixa, média e alta; severidade leve, moderada e grave; níveis baixo, moderado, alto e muito alto. Use de 3 a 5 graus em cada eixo.
 
-Informe também se a empresa é ME ou EPP e o grau de risco. ME ou EPP de grau 1 ou 2 recebe, na AET, o aviso de que ela pode não ser obrigatória (NR-17, item 17.3.4). Salve.
+Antes da matriz, em **Porte e grau de risco**, escolha o **Porte da empresa** (**Média ou grande** ou **ME ou EPP**) e o **Grau de risco (NR-4)**. ME ou EPP de grau 1 ou 2 recebe, na AET, o aviso de que ela pode não ser obrigatória (NR-17, item 17.3.4). Salve.
 {% endstep %}
 {% endstepper %}
 

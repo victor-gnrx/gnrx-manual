@@ -51,10 +51,10 @@ Na AEP, abra as ferramentas e aplique uma. Escolha a ferramenta, o fator (se qui
 * **REBA:** informe as posturas (tronco, pescoço, pernas, braço, antebraço, punho), a carga, a pega e a atividade. Os ângulos vêm de você: a ferramenta não sugere.
 * **NIOSH:** informe a carga, as distâncias horizontal e vertical, o deslocamento, a assimetria, a frequência, a duração e a pega. O resultado é o índice de levantamento.
 
-* **RULA:** a postura dos membros superiores, do pescoço, do tronco e das pernas, o uso muscular e a força. Escore de 1 a 7.
-* **OWAS:** costas, braços, pernas e carga. Categoria de 1 a 4.
-* **Strain Index:** intensidade, duração, esforços por minuto, postura da mão, velocidade e horas por dia.
-* **OCRA:** a pontuação de cada fator pela tabela do método e os minutos de trabalho repetitivo no turno.
+* **RULA:** o **Lado avaliado**; no grupo A, **Braço**, **Antebraço**, **Punho**, **Giro do punho** e a força; no grupo B, **Pescoço**, **Tronco** e **Pernas**. A força e o uso do grupo B ficam iguais aos do A se você não preencher. Escore de 1 a 7.
+* **OWAS:** **Costas**, **Braços**, **Pernas** e **Carga ou força**. O resultado traz o código de 4 dígitos e a categoria de 1 a 4.
+* **Strain Index:** **Intensidade do esforço**, **Postura da mão e do punho**, **Velocidade do trabalho**, **Duração do esforço (%)**, **Esforços por minuto** e **Horas por dia**.
+* **Checklist OCRA:** o **Lado avaliado**, os **Minutos repetitivos no turno** e a pontuação de cada fator pela tabela do método, nos blocos **Recuperação e frequência**, **Força e posturas** (com **Mãos acima da cabeça**) e **Fatores complementares**.
 
 O resultado aparece na hora, com o passo a passo do cálculo.
 {% endstep %}
@@ -62,7 +62,7 @@ O resultado aparece na hora, com o passo a passo do cálculo.
 {% step %}
 ### Salve e ponha a foto
 
-Salve a aplicação. Se quiser, anexe a foto do posto (JPG, PNG ou WEBP, até 10 MB). A aplicação entra no documento, com a classificação.
+Salve a aplicação. Se quiser, em **Foto do posto**, clique em **Tirar ou escolher foto** (JPG, PNG ou WEBP, até 10 MB). A miniatura aparece na lista e abre a foto inteira; para mudar, use **Trocar a foto** ou **Tirar a foto**. A aplicação entra no documento, com a classificação.
 {% endstep %}
 {% endstepper %}
 

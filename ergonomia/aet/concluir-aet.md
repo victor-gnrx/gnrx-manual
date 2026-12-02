@@ -39,7 +39,7 @@ layout:
 {% step %}
 ### Registre a escuta e as ferramentas
 
-Registre a escuta dos trabalhadores, obrigatória (17.3.8), como na [AEP](../avaliacoes/registrar-escuta.md). Aplique as ferramentas, com a foto do posto, como na [AEP](../avaliacoes/aplicar-ferramenta.md).
+Na aba **Escuta**, registre a escuta dos trabalhadores, obrigatória (17.3.8), como na [AEP](../avaliacoes/registrar-escuta.md). Na aba **Ferramentas**, aplique as ferramentas, com a foto do posto, como na [AEP](../avaliacoes/aplicar-ferramenta.md), sem o campo de fator.
 
 <figure><img src="../.gitbook/assets/ergo-aet-02.png" alt="AET com as etapas, a escuta, as ferramentas e as pendências"><figcaption><p>AET</p></figcaption></figure>
 {% endstep %}
@@ -47,13 +47,13 @@ Registre a escuta dos trabalhadores, obrigatória (17.3.8), como na [AEP](../ava
 {% step %}
 ### Monte o plano
 
-Crie as ações das recomendações (17.3.6), com o 5W2H, como no [plano da AEP](../avaliacoes/plano-de-acao.md).
+Na aba **Plano de ação**, crie as ações das recomendações (17.3.6), com o 5W2H, como no [plano da AEP](../avaliacoes/plano-de-acao.md). A ação aparece como "Recomendação da AET".
 {% endstep %}
 
 {% step %}
 ### Conclua e baixe
 
-Confira as pendências e conclua. Baixe o relatório em PDF ou Word, com o código de autenticidade e a assinatura do responsável técnico.
+Confira **Falta para concluir**, na aba **Etapas**, e clique em **Concluir a AET**. Baixe o relatório em **PDF** ou **Word**, com o código de autenticidade e a assinatura do responsável técnico.
 {% endstep %}
 {% endstepper %}
 
@@ -72,7 +72,7 @@ Confira as pendências e conclua. Baixe o relatório em PDF ou Word, com o códi
 
 <summary>Posso apagar uma AET concluída?</summary>
 
-Não. A AET concluída fica guardada por 20 anos (17.3.7). Só o rascunho sem ações no plano pode ser apagado.
+Não. A AET concluída fica guardada por 20 anos (17.3.7). Só o rascunho sem ações no plano pode ser apagado, pelo menu **…** › **Apagar o rascunho**.
 
 </details>
 
@@ -80,6 +80,6 @@ Não. A AET concluída fica guardada por 20 anos (17.3.7). Só o rascunho sem a�
 
 <summary>Como corrijo uma AET concluída?</summary>
 
-Abra a revisão. Ela cria a versão seguinte em rascunho, com os textos, as AEPs ligadas, a escuta e as ferramentas copiados. Ao concluir, a anterior fica substituída.
+Clique em **Revisar**. A revisão cria a versão seguinte em rascunho, com os textos, as AEPs ligadas, a escuta e as ferramentas copiados. Ao concluir, a anterior fica substituída.
 
 </details>
