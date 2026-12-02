@@ -1,5 +1,5 @@
 ---
-description: "Manual do Trabalho Seguro do GNRx: APR, Permissão de Trabalho e Ordem de Serviço."
+description: "Manual do Trabalho Seguro do GNRx: APR e Permissão de Trabalho, e o manual das Ordens de SST."
 icon: helmet-safety
 layout:
   width: default
@@ -23,22 +23,23 @@ layout:
 
 # Introdução ao Trabalho Seguro
 
-**Para que serve:** reunir num módulo a análise de risco da tarefa (APR), a liberação do trabalho de risco (Permissão de Trabalho, inclusive a PET) e a Ordem de Serviço da NR-1 de cada colaborador.
+**Para que serve:** reunir num módulo a análise de risco da tarefa (APR) e a liberação do trabalho de risco (Permissão de Trabalho, inclusive a PET).
 
 {% hint style="info" %}
-O Trabalho Seguro é um módulo com três funcionalidades. A empresa contrata as que quiser, e cada usuário é liberado em cada uma. No menu, **Trabalho Seguro** mostra só os grupos das funcionalidades liberadas: **APR**, **Permissões de Trabalho** e **Ordem de Serviço**. O painel mostra só os blocos delas. No bloco **Ordem de Serviço**, veja **Pendentes** (precisam de OS nova), **Aguardando ciência**, **Cientes** e **Emitidas** nos últimos 30 dias, e clique em **Emitir as OS**. Em notebook, o menu usa os nomes curtos **APR**, **PT** e **OS**; em tela pequena, só os ícones. Passe o mouse para ver o nome completo.
+O Trabalho Seguro é um módulo com duas funcionalidades, APR e Permissão de Trabalho. A empresa contrata as que quiser, e cada usuário é liberado em cada uma. No menu, **Trabalho Seguro** mostra só os grupos das funcionalidades liberadas: **APR** e **Permissões de Trabalho**. O painel mostra só os blocos delas. As Ordens de SST (OS por função, ordens por serviço, comunicados) são um módulo à parte, com manual nesta mesma área.
 {% endhint %}
 
-## As três funcionalidades
+## As funcionalidades
 
 * **[APR](apr/README.md):** os riscos e as medidas de uma tarefa, com o checklist e a assinatura de quem participa.
 * **[Permissão de Trabalho](permissao-trabalho/README.md):** a PT e a PET, com a equipe conferida, a liberação e o QR que mostra se ela ainda vale.
-* **[Ordem de Serviço](ordem-servico/README.md):** a OS de cada colaborador, com a ciência por assinatura facial ou escrita.
+* **[Ordens de SST](ordem-servico/README.md):** a OS de cada colaborador, as ordens por serviço, o bloqueio de energias, as preventivas e os comunicados. Desde dezembro de 2026, é um módulo próprio, com menu e painel; o manual dele fica aqui.
 
 ## Como elas se ligam
 
 * **APR e Permissão de Trabalho:** com as duas, a PT se liga a uma APR aprovada da mesma unidade, e a empresa pode exigir a APR para liberar a PT. Veja [Usar a APR e a PT juntas](permissao-trabalho/integracao/apr-e-pt-juntas.md).
-* **Com o GRO / PGR:** a APR puxa os riscos do inventário, e a OS sai do inventário publicado. Sem o GRO, a OS usa os riscos do GHE.
+* **Com o GRO / PGR:** a APR puxa os riscos do inventário, e a PT mostra os riscos da APR ligada ou do inventário.
+* **Com as Ordens de SST:** a PT pode ser ligada a uma máquina e a uma ordem por serviço. O modelo de ordem pode exigir uma PT liberada para a ordem entrar em execução.
 
 ## Comece por aqui
 

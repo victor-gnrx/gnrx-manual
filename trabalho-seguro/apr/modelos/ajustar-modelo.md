@@ -41,9 +41,27 @@ Na APR, clique em **APR › Modelos de APR**. Na Permissão de Trabalho, clique 
 {% endstep %}
 
 {% step %}
-### Informe as normas
+### Ajuste o geral e o fluxo
 
-Em normas, digite a norma e tecle Enter. Só o número já vira a NR (35 vira NR-35). A NR da atividade aparece como sugestão.
+Em **Geral**, informe o **Nome**, a **Descrição** e as **Normas** (digite e tecle Enter; só o número vira a NR). Em **Prefixo do código**, ponha o início do código (ex.: PT-ALT-): cada modelo tem a sua numeração; em branco, vale a numeração da empresa.
+
+Em **Fluxo**:
+
+* **Aprovação por usuário** (APR): desligada, a APR fecha quando todos assinam;
+* **Etapa de liberação** (PT): desligada, quem tem a permissão libera direto do rascunho;
+* **Assinatura em sequência:** cada papel assina depois dos que vêm antes;
+* **Exige medição da atmosfera** (PT);
+* **Exige APR aprovada** (PT): a PT só sai do rascunho ligada a uma APR aprovada. Em **De quais modelos de APR**, escolha os modelos ou deixe **Qualquer modelo de APR**.
+{% endstep %}
+
+{% step %}
+### Monte o cabeçalho e a equipe
+
+Em **Cabeçalho**, inclua os campos de abertura (texto, número, data, hora, opção ou colaborador). Os obrigatórios são cobrados ao enviar a PT ou aprovar a APR.
+
+Em **Equipe**, monte os papéis: nome, mínimo, se assina e se libera (ou aprova) dentro da equipe. A PET já vem com supervisor de entrada e vigia, que a NR-33 exige.
+
+Em **O que cada papel precisa ter**, escolha os treinamentos e os EPIs de cada papel. Eles se somam aos treinamentos exigidos pela atividade. O EPI precisa estar entregue, ativo e dentro do prazo de troca.
 {% endstep %}
 
 {% step %}
@@ -67,9 +85,9 @@ Ligue **Impede a liberação** nas respostas que barram o trabalho:
 {% endstep %}
 
 {% step %}
-### Salve
+### Ajuste o documento e salve
 
-Clique em **Salvar**.
+Em **Documento**, arrume os blocos do PDF, como nas Ordens de SST: estilo formulário ou relatório, blocos visíveis e a ordem. Clique em **Formulário em branco** para ver o PDF em branco, que também serve para imprimir. Clique em **Salvar**. Os documentos já abertos não mudam.
 {% endstep %}
 {% endstepper %}
 

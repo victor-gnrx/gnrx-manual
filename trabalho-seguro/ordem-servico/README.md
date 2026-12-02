@@ -21,15 +21,25 @@ layout:
     visible: true
 ---
 
-# Introdução à Ordem de Serviço
+# Introdução às Ordens de SST
 
-**Para que serve:** entregar a cada colaborador a Ordem de Serviço da NR-1 (item 1.4.1) com os riscos, as medidas, os EPIs e os treinamentos da função, e colher a ciência dele.
+**Para que serve:** reunir as ordens de SST da empresa: a Ordem de Serviço da NR-1 de cada colaborador (OS por função), as ordens por serviço (manutenção, serviço elétrico, inspeções), o bloqueio de energias, as preventivas, os comunicados de SST e o cadastro de máquinas.
 
 {% hint style="info" %}
-A Ordem de Serviço é uma funcionalidade do módulo [Trabalho Seguro](../README.md). Ela funciona sozinha: você não precisa ter o PGR feito no GNRx. No menu, fica em **Trabalho Seguro › Ordens de Serviço**.
+As Ordens de SST são um módulo próprio, com seletor, menu e painel. O menu tem **Estruturas** (com **Máquinas**), **OS por função**, **Ordens por serviço** (Ordens, Nova ordem, Bloqueio de energias e Preventivas), **Comunicados** e **Configurações** (com **Modelos**). Funciona sozinho: você não precisa ter o PGR feito no GNRx.
 {% endhint %}
 
-## De onde vêm os riscos
+## O que tem no módulo
+
+* **OS por função:** [emitir](os/emitir-os.md) e [colher a ciência](os/registrar-ciencia.md) da OS de cada colaborador.
+* **Ordens por serviço:** [abrir](ordens/abrir-ordem.md) e [conduzir](ordens/conduzir-ordem.md) a ordem, com a decisão que bloqueia ou libera a máquina.
+* **Bloqueio de energias (LOTO):** [bloquear e liberar](bloqueios/bloquear-energias.md) as energias da máquina.
+* **Preventivas:** [planejar](preventivas/planejar-preventiva.md) a manutenção de cada máquina.
+* **Comunicados de SST:** [emitir um comunicado](comunicados/emitir-comunicado.md) com a ciência de cada pessoa.
+* **Máquinas** e **Modelos:** [cadastrar a máquina](maquinas/cadastrar-maquina.md) e [montar os modelos](modelos/montar-modelo.md), com o formulário em PDF.
+
+## De onde vêm os riscos da OS por função
+
 
 * **Com o módulo GRO / PGR e o inventário publicado:** os riscos vêm do inventário, com o nível de risco, a exposição e as medidas avaliadas.
 * **Sem o GRO / PGR:** os riscos vêm do cadastro de cada GHE, com a fonte, as possíveis lesões e as medidas da biblioteca de agentes. Nesse caso, a OS não mostra nível de risco nem exposição.

@@ -72,6 +72,22 @@ Clique em **Salvar alterações**. Depois, [monte a equipe](montar-equipe.md) e 
 
 <details>
 
+<summary>A PT pode ser ligada a uma máquina ou ordem?</summary>
+
+Sim, com as Ordens de SST. A PT ligada mostra a **Máquina** e a **Ordem**, com o link para cada uma. Quando o modelo de ordem exige PT, a ordem só entra em execução com a PT liberada.
+
+</details>
+
+<details>
+
+<summary>Como sai o PDF?</summary>
+
+No formulário do modelo, com caixas e assinaturas, como nas Ordens de SST. O Word sai no formato de relatório.
+
+</details>
+
+<details>
+
 <summary>E o espaço confinado?</summary>
 
 Escolha a atividade de espaço confinado: a permissão vira a PET da NR-33. Veja [Emitir uma PET](emitir-pet.md).

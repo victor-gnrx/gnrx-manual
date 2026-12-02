@@ -59,7 +59,16 @@ Em **Texto da OS**, ligue **Texto próprio da empresa** e escreva o texto, com a
 {% step %}
 ### Confira a emissão automática
 
-Em **Emissão automática**, o interruptor **Emitir a OS automaticamente (na admissão e quando cargo, GHE ou riscos mudarem)** vem ligado e vale com ou sem o GRO / PGR. De hora em hora, a GNRx emite sozinha a OS do colaborador admitido e de quem mudou de cargo, de GHE ou de riscos. Com o GRO, ela também emite quando sai uma versão nova do inventário. Desligada, a emissão é só pelo botão, em **Ordens de Serviço**.
+Em **Emissão da OS por função**, **Emitir automaticamente** vem ligado e vale com ou sem o GRO / PGR. De hora em hora, a GNRx emite sozinha a OS do colaborador admitido e de quem mudou de cargo, de GHE ou de riscos. Com o GRO, ela também emite quando sai uma versão nova do inventário. Desligada, a emissão é só pelo botão, em **Ordens de Serviço**.
+{% endstep %}
+
+{% step %}
+### Ajuste as outras opções
+
+* **Revisar antes de emitir:** a emissão automática e o "emitir pendentes" geram rascunho, para alguém revisar e emitir. Quem tem a OS editada à mão sempre recebe rascunho.
+* **Prefixo:** vai no código da OS (ex.: OS-12). A numeração é uma só na empresa.
+* **Modelo padrão:** o modelo de OS por função usado quando nem o GHE nem o cargo têm modelo. Ou **Só o texto padrão**.
+* **Desbloqueio da máquina:** **Só por ordem** ou **Também à mão**, por quem pode cuidar das máquinas, com justificativa.
 {% endstep %}
 
 {% step %}

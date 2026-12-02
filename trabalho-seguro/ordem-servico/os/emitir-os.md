@@ -41,7 +41,7 @@ layout:
 {% step %}
 ### Abra as pendências
 
-Clique em **Ordens de Serviço**, aba **Pendentes**. A coluna **Riscos vêm de** mostra **Inventário do PGR** ou **Cadastro do GHE**. A coluna **Situação da OS** diz o motivo: sem OS, mudança de função, novo inventário ou **Mudaram os riscos do GHE**.
+Clique em **OS por função › Situação dos colaboradores**. A coluna **Riscos vêm de** mostra **Inventário do PGR** ou **Cadastro do GHE**. A coluna **Situação da OS** diz o motivo: sem OS, mudança de função, novo inventário ou **Mudaram os riscos do GHE**.
 
 <figure><img src="../../.gitbook/assets/os-emitir-01.png" alt="Ordens de Serviço com os colaboradores pendentes e o botão de emitir"><figcaption><p>OS pendentes</p></figcaption></figure>
 {% endstep %}
@@ -78,6 +78,14 @@ Inclua o colaborador em um GHE e emita de novo.
 <summary>Por que a OS não mostra o nível de risco?</summary>
 
 Porque os riscos vieram do cadastro do GHE, que não avalia o risco. Com o módulo GRO / PGR e o inventário publicado, a OS traz o nível e a exposição.
+
+</details>
+
+<details>
+
+<summary>Quero escrever a OS de alguém à mão.</summary>
+
+Clique em **Nova OS**, escolha a pessoa e de onde a OS começa: **Dos GHEs do colaborador** (pronta, para revisar), **De um modelo** (você escreve os riscos) ou **Em branco**. A OS nasce em **Rascunho**: revise os riscos, os EPIs, os treinamentos e as orientações e clique em **Emitir OS**. Ao emitir, ela ganha número e código e fica congelada. A OS editada à mão ganha o selo **Editada** e, na reemissão, vira rascunho para não perder o que foi escrito.
 
 </details>
 

@@ -63,7 +63,15 @@ Clique em **Assinar** em cada pessoa. Escolha **Escrita** ou **Facial** e clique
 
 <summary>A pessoa tem pendência.</summary>
 
-Com o bloqueio ligado, ela não entra: resolva a pendência (treinamento ou documento) e confira de novo. Com o bloqueio desligado, use **Tentar incluir mesmo assim**: a pendência fica registrada na PT.
+Com o bloqueio ligado, ela não entra: resolva a pendência (treinamento, documento ou EPI do papel) e confira de novo. Com o bloqueio desligado, use **Tentar incluir mesmo assim**: a pendência fica registrada na PT.
+
+</details>
+
+<details>
+
+<summary>O que a conferência olha?</summary>
+
+Os treinamentos exigidos pela atividade e pelo papel do modelo, os documentos (com a Gestão de Documentos) e os EPIs do papel (com a Gestão de EPI): entregue, ativo e dentro do prazo de troca. O que barra e o que só avisa está em [Bloqueio e validade](../configuracoes/bloqueio-e-validade.md).
 
 </details>
 

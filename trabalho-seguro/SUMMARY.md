@@ -71,11 +71,18 @@
 * [Revalidar ou encerrar uma PT](permissao-trabalho/permissoes/revalidar-encerrar.md)
 * [Conferir uma PT pelo QR](permissao-trabalho/permissoes/conferir-pelo-qr.md)
 
-## Ordens de Serviço
+## Ordens de SST
 
-* [Introdução à Ordem de Serviço](ordem-servico/README.md)
+* [Introdução às Ordens de SST](ordem-servico/README.md)
 * [Emitir as Ordens de Serviço](ordem-servico/os/emitir-os.md)
 * [Registrar a ciência na Ordem de Serviço](ordem-servico/os/registrar-ciencia.md)
+* [Abrir uma ordem por serviço](ordem-servico/ordens/abrir-ordem.md)
+* [Conduzir e concluir uma ordem](ordem-servico/ordens/conduzir-ordem.md)
+* [Bloquear as energias da máquina](ordem-servico/bloqueios/bloquear-energias.md)
+* [Planejar uma preventiva](ordem-servico/preventivas/planejar-preventiva.md)
+* [Emitir um comunicado de SST](ordem-servico/comunicados/emitir-comunicado.md)
+* [Cadastrar uma máquina](ordem-servico/maquinas/cadastrar-maquina.md)
+* [Montar um modelo](ordem-servico/modelos/montar-modelo.md)
 
 ## Configurações
 

@@ -43,7 +43,7 @@ Clique em **Configurações › Bloqueio e validade**.
 {% step %}
 ### Ajuste e salve
 
-Ligue **Treinamento ausente ou vencido bloqueia** e **Documento irregular bloqueia**. Com a APR liberada, ligue **Exigir APR aprovada**, se quiser. Em **Validade padrão (horas)**, informe de 1 a 24. Clique em **Salvar**. Aparece "Configuração salva.".
+Em **Equipe da PT**, ligue **Barrar por treinamento** e **Barrar por documento**. Em **EPI do papel**, escolha **Barrar**, **Avisar** (o padrão) ou **Não conferir**: é o EPI exigido no papel do modelo, que precisa estar entregue, ativo e dentro do prazo de troca. Com a APR liberada, ligue **Exigir APR aprovada**, se quiser. Em **Validade padrão**, informe de 1 a 24 horas. Clique em **Salvar**. Aparece "Configuração salva.".
 {% endstep %}
 {% endstepper %}
 
