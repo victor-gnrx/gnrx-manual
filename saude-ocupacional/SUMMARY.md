@@ -53,6 +53,11 @@
   * [Inativar uma unidade](estruturas/unidades/desativar-unidade.md)
 
 
+## PCMSO
+
+* [Elaborar o PCMSO](pcmso/elaborar-pcmso.md)
+* [Fazer o relatório analítico](pcmso/relatorio-analitico.md)
+
 ## Exames e ASO
 
 * [Cadastrar exames e médicos](aso/cadastrar-exames-e-medicos.md)
@@ -60,6 +65,8 @@
 * [Emitir um ASO](aso/emitir-aso.md)
 * [Importar o ASO da clínica](aso/importar-aso.md)
 * [Acompanhar os vencimentos dos exames](aso/acompanhar-vencimentos.md)
+* [Lançar um atestado](atestados/lancar-atestado.md)
+* [Registrar o exame toxicológico](toxicologico/registrar-toxicologico.md)
 
 ## Minha Empresa
 

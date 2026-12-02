@@ -50,7 +50,7 @@ Com o [envio automático](configuracoes/configurar-esocial-sst.md) ligado, a GNR
 
 ## ASO e S-2220
 
-O S-2220 sai de cada ASO concluído. Com o módulo Saúde Ocupacional, o ASO vem de lá, com a matriz de exames e os vencimentos. Sem ele, [registre o ASO no próprio eSocial SST](saude/registrar-aso.md). Veja [Enviar o S-2220](saude/enviar-s2220.md).
+O S-2220 sai de cada ASO concluído. Com o módulo Saúde Ocupacional, o ASO vem de lá, com a matriz de exames e os vencimentos. Sem ele, [registre o ASO no próprio eSocial SST](saude/registrar-aso.md). Veja [Enviar o S-2220](saude/enviar-s2220.md). O exame toxicológico do motorista vai como S-2221: veja [Enviar o S-2221](saude/enviar-s2221.md).
 
 ## Comece por aqui
 

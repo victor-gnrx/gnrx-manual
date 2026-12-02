@@ -71,6 +71,7 @@
 
 * [Registrar o ASO no eSocial SST](saude/registrar-aso.md)
 * [Enviar o S-2220](saude/enviar-s2220.md)
+* [Enviar o S-2221](saude/enviar-s2221.md)
 
 ## Eventos
 
