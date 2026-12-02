@@ -85,7 +85,7 @@ Porque os riscos vieram do cadastro do GHE, que não avalia o risco. Com o módu
 
 <summary>Quero escrever a OS de alguém à mão.</summary>
 
-Clique em **Nova OS**, escolha a pessoa e de onde a OS começa: **Dos GHEs do colaborador** (pronta, para revisar), **De um modelo** (você escreve os riscos) ou **Em branco**. A OS nasce em **Rascunho**: revise os riscos, os EPIs, os treinamentos e as orientações e clique em **Emitir OS**. Ao emitir, ela ganha número e código e fica congelada. A OS editada à mão ganha o selo **Editada** e, na reemissão, vira rascunho para não perder o que foi escrito.
+Clique em **Nova OS**, escolha a pessoa e de onde a OS começa: **Dos GHEs do colaborador** (pronta, para revisar), **De um modelo** (você escreve os riscos) ou **Em branco**. A OS nasce em **Rascunho**: revise os riscos, os EPIs, os treinamentos e as orientações e clique em **Emitir OS**. Ao emitir, ela ganha número e código e fica congelada. A OS editada à mão ganha o selo **Editada**. Na emissão automática e na emissão para os pendentes sem ninguém marcado, ela vira rascunho, para não perder o que foi escrito. Com a pessoa marcada, a OS sai direto.
 
 </details>
 

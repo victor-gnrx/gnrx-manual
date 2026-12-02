@@ -33,7 +33,7 @@ O Trabalho Seguro é um módulo com duas funcionalidades, APR e Permissão de Tr
 
 * **[APR](apr/README.md):** os riscos e as medidas de uma tarefa, com o checklist e a assinatura de quem participa.
 * **[Permissão de Trabalho](permissao-trabalho/README.md):** a PT e a PET, com a equipe conferida, a liberação e o QR que mostra se ela ainda vale.
-* **[Ordens de SST](ordem-servico/README.md):** a OS de cada colaborador, as ordens por serviço, o bloqueio de energias, as preventivas e os comunicados. Desde dezembro de 2026, é um módulo próprio, com menu e painel; o manual dele fica aqui.
+* **[Ordens de SST](ordem-servico/README.md):** a OS de cada colaborador, as ordens por serviço, o bloqueio de energias, as preventivas e os comunicados. É um módulo próprio, com menu e painel; o manual dele fica aqui.
 
 ## Como elas se ligam
 
