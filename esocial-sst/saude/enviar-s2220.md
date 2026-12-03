@@ -42,7 +42,7 @@ layout:
 
 No eSocial SST, clique em **Saúde ocupacional › S-2220**. A lista mostra os ASOs concluídos que nunca foram enviados ou que foram rejeitados, com o que impede o envio.
 
-<figure><img src="../.gitbook/assets/esst-s2220-01.png" alt="Lista de ASOs pendentes de S-2220 com os impedimentos"><figcaption><p>S-2220</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-s2220-01.png" alt="S-2220 sem ASO pendente, com o filtro Unidade marcado com 1 e Transmitir selecionados com 2"><figcaption><p>1: a unidade. 2: transmita os marcados.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

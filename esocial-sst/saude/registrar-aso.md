@@ -39,15 +39,15 @@ layout:
 {% step %}
 ### Crie o ASO
 
-No eSocial SST, abra os ASOs e crie um. Escolha o colaborador, a data e o tipo. Inclua os exames feitos: sem a matriz de exames, você escolhe cada um.
+No eSocial SST, no grupo **ASO, S-2220 e S-2221**, abra **ASOs** e clique em **Novo ASO**. Escolha o colaborador, a data e o tipo. Inclua os exames feitos: sem a matriz de exames, você escolhe cada um.
 
-<figure><img src="../.gitbook/assets/esst-aso-01.png" alt="ASO no eSocial SST com o colaborador, o tipo e os exames"><figcaption><p>ASO no eSocial SST</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-aso-01.png" alt="Lista de ASOs do eSocial SST com Novo ASO marcado com 1 e Importar ASO com 2"><figcaption><p>1: novo ASO. 2: importar o ASO da clínica.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Registre o resultado
 
-Informe o médico examinador (nome, CRM e UF), o resultado de cada exame e o resultado do ASO: apto ou inapto. Se quiser, importe o ASO da clínica: a IA lê o arquivo e você confere ao lado do original.
+Informe o médico examinador (nome, CRM e UF), o resultado de cada exame e o resultado do ASO: apto ou inapto. Se quiser, clique em **Importar ASO**: a IA lê o arquivo da clínica e você confere ao lado do original.
 {% endstep %}
 
 {% step %}

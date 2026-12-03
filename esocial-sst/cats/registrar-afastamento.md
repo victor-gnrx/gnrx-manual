@@ -40,8 +40,6 @@ layout:
 ### Registre o afastamento
 
 Abra a CAT em **Eventos › CATs**. No fim, em **Afastamento e eSocial (S-2230)**, clique em **Registrar afastamento**. Informe o **Primeiro dia afastado**, o **Retorno previsto**, **Acidente de trânsito?** (ou **Não foi de trânsito**) e a **Observação**. Clique em **Registrar**.
-
-<figure><img src="../.gitbook/assets/esst-afastamento-01.png" alt="Seção Afastamento e eSocial com o botão Registrar afastamento"><figcaption><p>Afastamento e eSocial (S-2230)</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -63,7 +61,9 @@ Quando a pessoa voltar, clique em **Registrar retorno** e informe o **Primeiro d
 
 <summary>Onde vejo os afastamentos?</summary>
 
-Em **Eventos › Afastamentos** ficam todos, inclusive os ainda não enviados. A lista abre em **Em aberto**; troque para **Encerrados** ou **Todos** e filtre por **Unidade** ou **Colaborador**. Ela mostra o período e a situação do **Início no eSocial** e do **Término no eSocial**. Clique num deles para abrir **Afastamento de ...**, onde você envia o início, registra o retorno e envia o término. Para registrar um afastamento novo, abra a CAT do acidente.
+Em **Eventos › Afastamentos** ficam todos, inclusive os ainda não enviados. A lista abre em **Em aberto**; troque para **Encerrados** ou **Todos** e filtre por **Unidade**, **Envio ao eSocial**, **Início do afastamento** ou **Colaborador**. Ela mostra o período e a situação do **Início no eSocial** e do **Término no eSocial**. Clique num deles para abrir **Afastamento de ...**, onde você envia o início, registra o retorno e envia o término. Para registrar um afastamento novo, clique em **Abrir CATs** e abra a CAT do acidente.
+
+<figure><img src="../.gitbook/assets/esst-afastamento-01.png" alt="Tela Afastamentos com o filtro Situação marcado com 1 e Abrir CATs com 2"><figcaption><p>1: em aberto, encerrados ou todos. 2: para registrar um novo.</p></figcaption></figure>
 
 </details>
 

@@ -39,7 +39,9 @@ layout:
 {% step %}
 ### Envie o arquivo
 
-Na Saúde Ocupacional, clique em **Importar ASO**. Arraste o arquivo ou clique em **Escolher arquivo**.
+Na Saúde Ocupacional, clique em **Importar ASO**. Arraste o arquivo ou clique em **Escolher arquivo**. Quem lê o documento é a Norma, a IA da GNRx.
+
+<figure><img src="../.gitbook/assets/saude-importar-01.png" alt="Tela Importar ASO com o botão Escolher arquivo em destaque"><figcaption><p>Importar ASO</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -52,8 +54,6 @@ Aparece "A IA está lendo o documento. Leva alguns segundos.". A importação ta
 ### Confira ao lado do original
 
 O original fica à esquerda e o formulário, já preenchido, à direita. Confira cada campo e a lista **Confira:**, com os avisos (ex.: colaborador não achado pelo CPF ou exame não reconhecido).
-
-<figure><img src="../.gitbook/assets/saude-importar-01.png" alt="Original do ASO à esquerda e o formulário preenchido pela IA à direita"><figcaption><p>Revisar o ASO importado</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
