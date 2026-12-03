@@ -41,7 +41,7 @@ layout:
 
 Abra a campanha. Ela mostra quantos foram convidados, quantos responderam e a adesão de cada grupo.
 
-<figure><img src="../.gitbook/assets/psico-adesao-01.png" alt="Adesão por grupo com convidados e respondidos"><figcaption><p>Adesão</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-adesao-01.png" alt="Campanha aberta com a adesão marcada com 1, as barras por grupo com 2 e Encerrar com 3"><figcaption><p>1: a adesão da unidade. 2: quantos responderam em cada grupo. 3: encerre no fim do período.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

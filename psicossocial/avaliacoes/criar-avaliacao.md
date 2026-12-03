@@ -41,7 +41,7 @@ layout:
 
 No módulo Psicossocial, clique em **Nova avaliação**. Escolha a unidade e o recorte: GHE, setor ou cargo. **Use o GHE**: ele bate com o PGR.
 
-<figure><img src="../.gitbook/assets/psico-avaliacao-01.png" alt="Nova avaliação com a unidade, o recorte e os grupos"><figcaption><p>Nova avaliação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-avaliacao-01.png" alt="Nova avaliação com a Unidade marcada com 1, Avaliar por com 2, os Grupos com 3 e Criar avaliação com 4"><figcaption><p>1: a unidade. 2: o recorte (use o GHE). 3: os grupos que entram. 4: crie a avaliação.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -53,13 +53,13 @@ Marque os grupos que entram, com o número de pessoas de cada um. Grupo com meno
 {% step %}
 ### Informe o responsável e a preparação
 
-Informe o responsável técnico e o registro. Na preparação, anote o contexto: afastamentos, acidentes e queixas. O Guia do MTE pede para reunir esses dados.
+Em **Identificação e responsável técnico**, informe o responsável técnico e o registro. Se ainda não tiver, informe depois, em **Editar**. Em **Preparação**, anote o contexto: afastamentos, acidentes e queixas. O Guia do MTE pede para reunir esses dados.
 {% endstep %}
 
 {% step %}
 ### Salve
 
-Salve. A avaliação começa em planejamento e passa para andamento sozinha, quando abre o primeiro questionário ou entra o primeiro levantamento.
+Clique em **Criar avaliação**. A avaliação começa em planejamento e passa para andamento sozinha, quando abre o primeiro questionário ou entra o primeiro levantamento.
 {% endstep %}
 {% endstepper %}
 

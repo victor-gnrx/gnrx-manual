@@ -41,7 +41,7 @@ layout:
 
 Na avaliação, clique na aba **Participação** e depois em **Registrar participação**. Para a devolutiva do resultado, use **Registrar devolutiva**.
 
-<figure><img src="../.gitbook/assets/psico-participacao-01.png" alt="Diálogo Registrar participação com o tipo, a data e os participantes"><figcaption><p>Registrar participação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-participacao-01.png" alt="Registrar participação com Tipo, Data e Participantes marcados com 1, O que aconteceu com 2 e Registrar com 3"><figcaption><p>1: o tipo, a data e quantas pessoas. 2: o que aconteceu, sem nomes. 3: registre.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -53,7 +53,7 @@ Escolha o **Tipo**: consulta ou escuta, devolutiva do resultado, reunião da CIP
 {% step %}
 ### Salve
 
-Salve o registro.
+Clique em **Registrar**.
 {% endstep %}
 {% endstepper %}
 

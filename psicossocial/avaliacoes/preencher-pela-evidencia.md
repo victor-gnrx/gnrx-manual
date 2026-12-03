@@ -41,7 +41,7 @@ layout:
 
 Na aba **Análise**, clique em **Preencher pela evidência**. Acima da grade aparece o **Rascunho pela evidência**.
 
-<figure><img src="../.gitbook/assets/psico-evidencia-01.png" alt="Grade da análise com as células sugeridas pela evidência"><figcaption><p>Rascunho pela evidência</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-evidencia-01.png" alt="Grade da análise com as células sugeridas pela evidência e uma delas marcada"><figcaption><p>Cada célula sugerida mostra a conclusão, a confiança e a justificativa.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -63,7 +63,7 @@ Em **Ações sugeridas**, use **Criar ação** para as medidas recomendadas do c
 
 <summary>Qual a diferença para a sugestão com IA?</summary>
 
-O **Preencher pela evidência** segue regras fixas e não usa IA. O **Sugerir com IA** pede um rascunho escrito pela IA. Nos dois, nada é gravado sozinho. Veja [Sugerir a análise com IA](sugerir-analise-ia.md).
+O **Preencher pela evidência** segue regras fixas e não usa IA. O **Pedir à Norma** pede um rascunho escrito pela Norma, a IA da GNRx. Nos dois, nada é gravado sozinho. Veja [Sugerir a análise com IA](sugerir-analise-ia.md).
 
 </details>
 

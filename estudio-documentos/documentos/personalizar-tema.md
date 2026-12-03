@@ -47,7 +47,7 @@ Em **Configurações › Documentos**, clique em **Duplicar e personalizar** num
 
 Use as abas **Cores**, **Tipografia**, **Página**, **Capa**, **Cabeçalho**, **Rodapé** e **Componentes**. A prévia ao lado mostra o PDF de verdade, com capa, tabela de riscos, checklist e assinaturas.
 
-<figure><img src="../.gitbook/assets/estudio-editor-01.png" alt="Editor de tema na aba Cores com a prévia do PDF ao lado"><figcaption><p>Editor do tema</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/estudio-editor-01.png" alt="Editor do tema com as abas marcadas com 1, Cor principal com 2, Ver mais páginas com 3 e Salvar com 4"><figcaption><p>1: as abas do tema. 2: um ajuste da aba Cores. 3: veja as outras páginas da prévia. 4: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

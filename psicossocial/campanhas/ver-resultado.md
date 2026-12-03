@@ -41,13 +41,13 @@ layout:
 
 Na campanha encerrada, abra o resultado.
 
-<figure><img src="../.gitbook/assets/psico-resultado-01.png" alt="Resultado por dimensão e grupo em semáforo"><figcaption><p>Resultado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-resultado-01.png" alt="Resultado por dimensão com as notas por grupo marcadas com 1, a legenda com 2 e Registrar devolutiva com 3"><figcaption><p>1: a nota de cada dimensão em cada grupo, na cor da situação. 2: a legenda. 3: registre a devolutiva depois de apresentar.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Leia o semáforo
 
-Cada dimensão em cada grupo sai como **Favorável**, **Atenção** ou **Desfavorável**, numa escala de 0 a 100. Ao lado, os fatores do Guia que a dimensão mede.
+Cada dimensão em cada grupo sai com uma nota de 0 a 100, no sentido do questionário (em algumas dimensões o número alto é ruim, em outras é bom), e a cor diz a situação: **Favorável**, **Atenção** ou **Desfavorável**. Só aparecem os grupos que passaram do corte mínimo. Ao lado, os fatores do Guia que a dimensão mede.
 {% endstep %}
 
 {% step %}

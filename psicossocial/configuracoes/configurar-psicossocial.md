@@ -37,37 +37,32 @@ layout:
 
 No módulo Psicossocial, abra **Configurações**.
 
-<figure><img src="../.gitbook/assets/psico-configuracao-01.png" alt="Configuração do Psicossocial com o corte mínimo de respostas"><figcaption><p>Configuração</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-configuracao-01.png" alt="Configuração do Psicossocial com o Corte mínimo marcado com 1, O que o supervisor vê no app com 2 e Conectar o WhatsApp com 3"><figcaption><p>1: o corte mínimo de respostas. 2: o que o supervisor vê. 3: conecte o WhatsApp para os convites.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Ajuste o corte mínimo
-
-Informe o número mínimo de respostas para um grupo mostrar resultado, de 3 a 50. O padrão é 5.
-{% endstep %}
-
-{% step %}
-### Ajuste a matriz, se não tiver o GRO
-
-Sem o módulo GRO / PGR, ajuste a matriz de risco do módulo. Para voltar à matriz da GNRx, clique em **Voltar ao padrão**. Com o GRO, a matriz é a dele, e essa parte não aparece.
-{% endstep %}
-
-{% step %}
-### Informe o template do WhatsApp, se for usar
-
-Em **Convite por WhatsApp**, informe o **Nome do template** aprovado pela Meta (ex.: convite_pesquisa_trabalho), com os parâmetros nome e link. Vazio, o convite sai só por e-mail.
+Em **Anonimato e participação**, ajuste o **Corte mínimo** com **−** e **+**: o número mínimo de respostas para um grupo mostrar resultado, de 3 a 50. O padrão é 5.
 {% endstep %}
 
 {% step %}
 ### Defina o que o supervisor vê no app
+Em **O que o supervisor vê no app**, escolha **Só a contagem** ou **Nomes de quem falta**. Para mostrar os nomes, confirme em **Mostrar ao supervisor quem falta?** com **Estou ciente, ligar**: oriente o supervisor a incentivar, nunca a cobrar. Ninguém vê o que alguém respondeu, em nenhum caso. Em **Lembrete ao supervisor**, escolha de quanto em quanto tempo ele recebe no app um lembrete para incentivar a equipe: 12, 24, 48 ou 72 horas.
+{% endstep %}
 
-Em **App do colaborador**, ligue ou desligue **Supervisor vê quem da equipe falta responder**. Ligado (o padrão), o supervisor vê os nomes de quem falta, sempre com uma orientação para incentivar sem pressionar. Desligado, ele vê só quantos responderam e pode mandar um lembrete.
+{% step %}
+### Configure o convite pelo WhatsApp, se for usar
+Em **Convites**, sem o WhatsApp da empresa conectado, clique em **Conectar o WhatsApp**. Com ele conectado, informe em **Convite pelo WhatsApp** o nome do template aprovado pela Meta (ex.: convite_pesquisa_trabalho). Vazio, o convite sai por e-mail e, para quem não tem e-mail nem telefone, pelo código impresso.
+{% endstep %}
+
+{% step %}
+### Ajuste a matriz, se não tiver o GRO
+Em **Matriz de risco**, sem o módulo GRO / PGR, ajuste a matriz do módulo. Para voltar à matriz da GNRx, clique em **Voltar ao padrão**. Com o GRO, a matriz é a dele: clique em **Abrir a matriz do GRO** para mudar lá.
 {% endstep %}
 
 {% step %}
 ### Salve
-
-Salve. O corte vale para as campanhas abertas daqui em diante.
+Clique em **Salvar alterações**. As mudanças valem para as campanhas abertas daqui em diante.
 {% endstep %}
 {% endstepper %}
 

@@ -40,9 +40,9 @@ layout:
 {% step %}
 ### Abra a aba Análise
 
-Na avaliação, clique na aba **Análise**. No topo, **Unidade, últimos 12 meses** mostra **Denúncias de assédio**, **Afastamentos** e **Acidentes**. Na grade, as linhas são os fatores, e as colunas são **Unidade toda** e os grupos.
+Na avaliação, clique na aba **Análise**. No topo, a faixa mostra **Células analisadas**, **Fatores presentes** e, nos últimos 12 meses da unidade, **Denúncias de assédio**, **Afastamentos** e **Acidentes**. Na grade, as linhas são os fatores, e as colunas são **Unidade toda** e os grupos.
 
-<figure><img src="../.gitbook/assets/psico-analise-01.png" alt="Grade de fatores por grupo com as evidências e os indicadores da unidade"><figcaption><p>Análise técnica</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-analise-01.png" alt="Aba Análise com os indicadores da unidade marcados com 1, uma célula com 2 e os botões Preencher pela evidência, Pedir à Norma e Levar ao inventário do GRO com 3"><figcaption><p>1: os indicadores da unidade nos últimos 12 meses. 2: clique na célula para analisar. 3: rascunhos e envio ao inventário.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -56,7 +56,7 @@ A célula tracejada ainda não foi analisada. Ela mostra **Analisar** ou as evid
 
 Confira as **Evidências**. Se quiser, marque **Considerar os indicadores da unidade (denúncias, afastamentos e acidentes)**. Em **Conclusão**, escolha **Presente** ou **Não identificado**. Se presente, escolha a **Exposição** e clique na célula da matriz em **Probabilidade × severidade**: o nível aparece ao lado, com as **Medidas recomendadas** do fator. Escreva a **Justificativa**.
 
-<figure><img src="../.gitbook/assets/psico-analise-02.png" alt="Diálogo do fator com as evidências, a conclusão, a matriz e a justificativa"><figcaption><p>Decisão do fator</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-analise-02.png" alt="Análise do fator com Conclusão marcada com 1, Exposição com 2, a célula da matriz com 3, Justificativa com 4 e Gravar análise com 5"><figcaption><p>1: presente ou não identificado. 2: a exposição. 3: probabilidade × severidade. 4: a justificativa. 5: grave.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -102,7 +102,7 @@ Não. A análise usa a matriz do GRO / PGR ou a da configuração, e ela fica co
 
 <summary>A IA pode ajudar?</summary>
 
-Sim, com um rascunho para você revisar. Veja [Sugerir a análise com IA](sugerir-analise-ia.md).
+Sim. Clique em **Pedir à Norma** para receber um rascunho e revise. Veja [Sugerir a análise com IA](sugerir-analise-ia.md).
 
 </details>
 

@@ -40,9 +40,9 @@ layout:
 {% step %}
 ### Escolha quem enviar
 
-Em **Eventos › Condições ambientais (S-2240)**, marque os colaboradores e clique em **Transmitir selecionados**, até 50 por vez. Ou escolha a **Unidade**, clique em **Transmitir pendentes da unidade** e confirme. Só dá para marcar quem não tem impedimento nem está aguardando o eSocial. Para um só, abra a prévia e clique em **Transmitir**.
+Em **Eventos › Condições ambientais (S-2240)**, a tela **Situação do S-2240** abre. Marque os colaboradores e clique em **Transmitir selecionados**, até 50 por vez. A caixa **Só pendentes** deixa na lista só quem falta enviar, e **O que mais impede o envio** mostra o que trava os outros, com o link para corrigir. Ou escolha a **Unidade**, clique em **Transmitir pendentes da unidade** e confirme. Só dá para marcar quem não tem impedimento nem está aguardando o eSocial. Para um só, abra a prévia e clique em **Transmitir**.
 
-<figure><img src="../.gitbook/assets/esst-transmitir-01.png" alt="Lista do S-2240 com colaboradores marcados para transmitir"><figcaption><p>Transmitir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-transmitir-01.png" alt="Situação do S-2240 com colaboradores marcados com 1, Transmitir selecionados com 2 e O que mais impede o envio com 3"><figcaption><p>1: marque quem enviar. 2: transmita. 3: o que impede o envio dos outros, com o link para corrigir.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

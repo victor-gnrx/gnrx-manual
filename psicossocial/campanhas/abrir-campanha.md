@@ -40,23 +40,23 @@ layout:
 {% step %}
 ### Crie a campanha
 
-Na avaliação, abra a aba **Questionários** e clique em **Nova campanha**. Escolha o questionário (o **HSE-IT** já vem pronto), **Abre em** e **Fecha em** (até 90 dias depois). Ajuste a **Mensagem de abertura própria**, se quiser. Clique em **Salvar rascunho**.
+Na avaliação, abra a aba **Questionários** e clique em **Nova campanha**. Em **Nova campanha de questionário**, escolha o questionário (o **HSE-IT** já vem pronto), **Abre em** e **Fecha em** (até 90 dias depois). Ajuste a **Mensagem de abertura própria**, se quiser. Clique em **Criar campanha**: ela nasce em rascunho.
 
-<figure><img src="../.gitbook/assets/psico-campanha-01.png" alt="Nova campanha com o questionário, o período e a mensagem"><figcaption><p>Nova campanha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-campanha-01.png" alt="Nova campanha de questionário com o Questionário marcado com 1, Abre em e Fecha em com 2 e Criar campanha com 3"><figcaption><p>1: o questionário. 2: o período. 3: crie a campanha.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Abra
 
-Escolha o canal, **Código impresso** ou **Link**, e clique em **Abrir e gerar códigos**. O GNRx gera um código para cada trabalhador dos grupos.
+Na campanha, clique em **Abrir e gerar códigos**. Em **Abrir a campanha?**, escolha o canal, **Código impresso** ou **Link**, e clique em **Abrir campanha**. O GNRx gera um código para cada trabalhador dos grupos. Depois de abrir, o período e a mensagem não mudam mais.
 {% endstep %}
 
 {% step %}
 ### Entregue os códigos agora
 
-Clique em **Imprimir**, **Baixar CSV** ou **Copiar** para distribuir os códigos e os links. Depois, clique em **Já guardei os códigos**. Para quem não usa celular, baixe o **Formulário para impressão** (PDF ou Word): a pessoa responde no papel e depois lança as respostas na página da pesquisa com o próprio código.
+Na janela dos códigos gerados, clique em **Imprimir**, **Baixar CSV** ou **Copiar** para distribuir os códigos e os links. Depois, marque **Já guardei os códigos** e clique em **Fechar**. Para quem não usa celular, baixe o **Formulário para impressão** (PDF ou Word): a pessoa responde no papel e depois lança as respostas na página da pesquisa com o próprio código.
 
-<figure><img src="../.gitbook/assets/psico-campanha-02.png" alt="Lista de códigos de acesso para imprimir ou copiar o link"><figcaption><p>Códigos de acesso</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-campanha-02.png" alt="Janela dos códigos gerados com Imprimir, Baixar CSV e Copiar marcados com 1 e Já guardei os códigos com 2"><figcaption><p>1: imprima, baixe ou copie os códigos. 2: confirme só depois de guardar.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

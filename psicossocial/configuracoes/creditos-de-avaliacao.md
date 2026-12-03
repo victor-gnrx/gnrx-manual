@@ -43,7 +43,7 @@ layout:
 
 No Psicossocial, clique em **Configurações › Créditos de avaliação**. Veja o saldo e os 50 últimos movimentos: reservas, devoluções, compras e ajustes.
 
-<figure><img src="../.gitbook/assets/psico-creditos-01.png" alt="Créditos de avaliação com o saldo e o extrato"><figcaption><p>Créditos de avaliação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-creditos-01.png" alt="Créditos de avaliação com o saldo marcado com 1, Por campanha com 2 e Movimentos com 3"><figcaption><p>1: o saldo. 2: o que cada campanha reservou e devolveu. 3: os últimos movimentos.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

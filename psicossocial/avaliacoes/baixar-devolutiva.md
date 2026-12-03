@@ -41,7 +41,7 @@ layout:
 
 Na avaliação, clique em **Documentos**. Em **Devolutiva aos trabalhadores**, clique em **Baixar PDF** ou **Baixar Word**.
 
-<figure><img src="../.gitbook/assets/psico-devolutiva-01.png" alt="Devolutiva com o resultado em semáforo e as ações"><figcaption><p>Devolutiva</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-devolutiva-01.png" alt="Página da devolutiva em PDF com a situação por grupo e dimensão e as ações em O que vamos fazer"><figcaption><p>Trecho da devolutiva</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

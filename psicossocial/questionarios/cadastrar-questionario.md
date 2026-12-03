@@ -42,7 +42,7 @@ layout:
 
 No módulo Psicossocial, abra os questionários e clique em **Novo questionário**. Dê o nome e, se quiser, a sigla, a descrição, a fonte e a licença. Marque **Questionário validado no Brasil** só se tiver o estudo de validação.
 
-<figure><img src="../.gitbook/assets/psico-questionario-01.png" alt="Editor do questionário com escalas, dimensões e itens"><figcaption><p>Questionário</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-questionario-01.png" alt="Questionário HSE-IT do catálogo com as abas marcadas com 1, as dimensões com 2 e Ajustes do cálculo com 3"><figcaption><p>1: Perguntas, Escalas de resposta e Sobre o questionário. 2: as dimensões. 3: como a nota da dimensão é calculada.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -54,7 +54,7 @@ Cadastre as escalas de resposta (ex.: de "Nunca" a "Sempre"), com 2 a 11 opçõe
 {% step %}
 ### Monte as dimensões e os itens
 
-Para cada dimensão (ex.: Demandas no trabalho), escolha **Maior é pior** ou **Maior é melhor**, ajuste **Favorável até** e **Desfavorável a partir de** e marque os **Fatores do Guia do MTE**. Inclua as perguntas. Marque **Invertida** na pergunta escrita no sentido contrário ao da dimensão. Clique em **Salvar rascunho**.
+Para cada dimensão (ex.: Demandas no trabalho), abra **Ajustes do cálculo**: em **Quando a nota da dimensão é alta**, escolha **É ruim** ou **É bom** e ajuste **Favorável até** e **Desfavorável desde**. Marque os **Fatores do Guia do MTE**. Inclua as perguntas. Na pergunta escrita no sentido contrário ao da dimensão, clique em **Inverter**: o botão passa a mostrar **Invertida**. Clique em **Salvar rascunho**.
 
 Se o questionário já está pronto num arquivo, use **Colar JSON**. O formato está em **Colar o conteúdo pronto**, mais abaixo.
 {% endstep %}
@@ -97,7 +97,7 @@ Clique em **Publicar versão** (com o número da versão). Só a versão publica
 ```
 
 * **escalas:** as opções de resposta. O menor valor vira 0 e o maior vira 100.
-* **sentido:** `maior_pior` (ex.: exigências) ou `maior_melhor` (ex.: apoio da chefia).
+* **sentido:** `maior_pior` (nota alta é ruim, ex.: demandas) ou `maior_melhor` (nota alta é boa, ex.: apoio da chefia).
 * **faixas:** onde termina o favorável e começa o desfavorável, de 0 a 100.
 * **fatores:** os fatores do Guia que a dimensão mede, pelo nome, igual à lista **Fatores do Guia do MTE** do editor. Acento e maiúscula não fazem diferença. O nome que não bater fica de fora: marque na tela depois de colar.
 * **itens:** as perguntas. `escala` é a `chave` de uma escala; `invertido` vale `true` na pergunta escrita ao contrário.

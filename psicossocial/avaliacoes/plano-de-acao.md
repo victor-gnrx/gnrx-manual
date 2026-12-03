@@ -41,7 +41,7 @@ layout:
 
 Na avaliação, clique na aba **Plano de ação** e depois em **Nova ação**.
 
-<figure><img src="../.gitbook/assets/psico-plano-01.png" alt="Plano de ação com as ações por fator e grupo, prazo e situação"><figcaption><p>Plano de ação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-plano-01.png" alt="Plano de ação com Nova ação marcada com 1 e a situação de uma ação com o lápis de editar com 2"><figcaption><p>1: inclua uma ação. 2: a situação da ação; clique no lápis para editar.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

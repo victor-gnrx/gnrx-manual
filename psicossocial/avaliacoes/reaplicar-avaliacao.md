@@ -53,7 +53,7 @@ Na nova avaliação, [abra a campanha](../campanhas/abrir-campanha.md) com o mes
 
 Depois de encerrar a campanha, clique na aba **Comparação**. Em **Questionário**, cada dimensão mostra "antes · depois" por grupo, com seta verde para melhora e vermelha para piora, e "Melhorou na unidade" ou "Piorou na unidade". Em **Análise técnica**, cada fator mostra a situação antes e depois. Para ver a avaliação anterior, clique em **Abrir a anterior**.
 
-<figure><img src="../.gitbook/assets/psico-comparacao-01.png" alt="Comparação antes e depois por dimensão e por fator"><figcaption><p>Comparação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-comparacao-01.png" alt="Aba Comparação com uma célula antes e depois marcada com 1 e Abrir a anterior com 2"><figcaption><p>1: em cada célula, antes, depois e a variação. 2: abra a avaliação anterior.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

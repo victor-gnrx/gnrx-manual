@@ -41,7 +41,7 @@ layout:
 
 Clique na linha do colaborador e em **Baixar XML para a folha**. Em **Baixar o XML para a folha?**, clique em **Baixar XML**. Ele sai sem assinatura, para a folha assinar e transmitir.
 
-<figure><img src="../.gitbook/assets/esst-xml-01.png" alt="Opção de baixar o XML do S-2240 de um colaborador"><figcaption><p>Baixar o XML</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-xml-01.png" alt="Prévia do S-2240 com o botão Baixar XML para a folha marcado"><figcaption><p>Baixar XML para a folha</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

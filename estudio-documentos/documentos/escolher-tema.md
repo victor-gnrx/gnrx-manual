@@ -35,9 +35,9 @@ layout:
 {% step %}
 ### Abra a galeria
 
-Em qualquer módulo, clique em **Configurações › Documentos**. No topo, **Tema dos documentos** mostra o tema em uso.
+Em qualquer módulo, clique em **Configurações › Documentos**. No topo, **Tema dos documentos** mostra o tema em uso, que também tem o selo **Em uso** na galeria.
 
-<figure><img src="../.gitbook/assets/estudio-galeria-01.png" alt="Galeria de temas com o tema em uso e os padrões GNRx"><figcaption><p>Temas dos documentos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/estudio-galeria-01.png" alt="Padrões GNRx com o selo Em uso marcado com 1, Usar com 2 e Duplicar e personalizar com 3"><figcaption><p>1: o tema em uso. 2: use outro tema. 3: crie uma cópia para personalizar.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

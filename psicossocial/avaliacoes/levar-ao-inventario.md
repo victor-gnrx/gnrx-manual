@@ -42,7 +42,7 @@ layout:
 
 Na aba **Análise**, clique em **Levar ao inventário do GRO**. Sem o GRO / PGR, o botão é **Levar aos riscos do GHE**. Ele fica desligado enquanto não há fator presente.
 
-<figure><img src="../.gitbook/assets/psico-integrar-01.png" alt="Diálogo Fatores levados com os fatores incluídos e a lista manual"><figcaption><p>Fatores levados</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-integrar-01.png" alt="Janela Fatores levados com o número de fatores incluídos no rascunho do inventário e o botão Abrir o inventário marcado"><figcaption><p>Abra o inventário para revisar e publicar no GRO.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -50,7 +50,7 @@ Na aba **Análise**, clique em **Levar ao inventário do GRO**. Sem o GRO / PGR,
 
 Abre **Fatores levados**:
 
-* **Com o GRO / PGR:** os fatores entram no rascunho do inventário da unidade. Clique em **Abrir o inventário**, revise e publique lá.
+* **Com o GRO / PGR:** os fatores entram no rascunho do inventário da unidade. A janela diz quantos entraram e quantos já estavam lá (esses ficam como estavam). Clique em **Abrir o inventário**, revise e publique lá.
 * **Sem o GRO / PGR:** os fatores passam a constar nos riscos do GHE, e a Ordem de Serviço passa a citá-los.
 * **Recorte por setor ou cargo, ou a unidade toda:** não há GHE para a linha. A lista mostra o fator, o grupo e o nível para você incluir à mão.
 {% endstep %}

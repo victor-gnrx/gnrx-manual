@@ -41,25 +41,25 @@ layout:
 
 Na avaliação, abra a aba **Levantamentos** e clique em **Novo levantamento**.
 
-<figure><img src="../.gitbook/assets/psico-levantamento-01.png" alt="Levantamento qualitativo com os fatores do Guia do MTE"><figcaption><p>Levantamento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-levantamento-01.png" alt="Novo levantamento com Grupo e Método marcados com 1, a situação de um fator com 2 e Imprimir roteiro com 3"><figcaption><p>1: o grupo e o método. 2: a situação de cada fator. 3: o roteiro para conduzir a conversa.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Informe como foi
 
-Escolha o grupo (ou a unidade toda) e o método: observação, entrevista, oficina ou outro. Informe a data, **quantas** pessoas participaram e quem conduziu.
+Escolha o **Grupo** (ou a unidade toda) e o **Método**: observação da atividade, entrevista, oficina ou grupo de discussão, ou outro. Ao lado aparece o roteiro do método; clique em **Imprimir roteiro** para levar no papel. Informe a data, **quantas** pessoas participaram e quem conduziu.
 {% endstep %}
 
 {% step %}
 ### Passe pelos fatores
 
-Para cada fator do Guia do MTE, marque: identificado, não identificado ou a investigar. Escreva a observação, se quiser.
+Para cada fator do Guia do MTE, marque **Identificado**, **Não identificado** ou **A investigar**. O que ficar sem marcar não entra no registro. Escreva a observação, se quiser.
 {% endstep %}
 
 {% step %}
 ### Salve
 
-Salve o levantamento.
+Clique em **Registrar**.
 {% endstep %}
 {% endstepper %}
 

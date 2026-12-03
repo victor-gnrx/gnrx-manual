@@ -42,7 +42,7 @@ layout:
 
 Em **Configurações › Documentos**, vá até **Assinatura digital (ICP-Brasil)**.
 
-<figure><img src="../.gitbook/assets/estudio-assinatura-01.png" alt="Bloco Assinatura digital ICP-Brasil com a lista de certificados"><figcaption><p>Assinatura digital (ICP-Brasil)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/estudio-assinatura-01.png" alt="Assinatura digital ICP-Brasil com o certificado escolhido marcado com 1 e Certificados com 2"><figcaption><p>1: o certificado que assina os PDFs. 2: envie, troque ou desative o certificado.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

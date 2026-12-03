@@ -41,15 +41,15 @@ layout:
 {% step %}
 ### Confira o responsável
 
-Na avaliação, o quadro **Para concluir:** mostra o que falta: o responsável técnico, um método registrado e a análise técnica de pelo menos um fator, na aba **Análise**.
+Na avaliação, a barra de etapas mostra **Coleta**, **Análise técnica**, **Plano de ação**, **Participação** e **Conclusão**. Na **Conclusão** aparece "Pronta para concluir" ou o que falta. O quadro **Para concluir:** mostra o que falta: o responsável técnico, um método registrado e a análise técnica de pelo menos um fator, na aba **Análise**.
 {% endstep %}
 
 {% step %}
 ### Conclua
 
-Conclua a avaliação.
+Clique em **Concluir**.
 
-<figure><img src="../.gitbook/assets/psico-concluir-01.png" alt="Avaliação pronta para concluir"><figcaption><p>Concluir a avaliação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-concluir-01.png" alt="Avaliação com a barra de etapas marcada com 1 e o botão Concluir com 2"><figcaption><p>1: o que já foi feito em cada etapa. 2: conclua quando a Conclusão estiver pronta.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

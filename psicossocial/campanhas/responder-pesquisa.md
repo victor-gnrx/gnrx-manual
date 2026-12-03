@@ -41,15 +41,15 @@ layout:
 
 Abra o link no celular ou no computador. Se recebeu o código impresso, abra a página **/pesquisa** do GNRx e digite o código, com ou sem hífen, em letra maiúscula ou minúscula.
 
-<figure><img src="../.gitbook/assets/psico-responder-01.png" alt="Página da pesquisa com a mensagem de abertura sobre o anonimato"><figcaption><p>Abertura da pesquisa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-responder-01.png" alt="Página da pesquisa com a mensagem de abertura sobre o anonimato e o botão Começar marcado"><figcaption><p>Leia a mensagem e clique em Começar.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Leia a mensagem e responda
 
-Leia a mensagem de abertura. Responda todas as perguntas pensando nas últimas semanas de trabalho. O andamento fica salvo no aparelho até o envio.
+Leia a mensagem de abertura e clique em **Começar**. Responda todas as perguntas pensando nas últimas semanas de trabalho. O andamento fica salvo no aparelho até o envio.
 
-<figure><img src="../.gitbook/assets/psico-responder-02.png" alt="Perguntas da pesquisa com a barra de progresso"><figcaption><p>Perguntas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/psico-responder-02.png" alt="Perguntas da pesquisa com o andamento marcado com 1 e uma resposta escolhida com 2"><figcaption><p>1: quantas perguntas já foram respondidas. 2: a resposta escolhida fica destacada.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
