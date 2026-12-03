@@ -74,6 +74,14 @@ O rascunho novo é uma revisão: ele começa como cópia da versão vigente. Vej
 
 <details>
 
+<summary>A CIPA levantou riscos com os trabalhadores. Aparecem aqui?</summary>
+
+Sim. No inventário, o bloco **Percepção dos trabalhadores (CIPA)** mostra as situações que os trabalhadores percebem e o inventário não tem, com os relatos. Filtre por **Levantamento** e, em **Mostrar**, escolha **Só o que falta no inventário** ou **Todas as percepções**. O bloco vem aberto no rascunho e recolhido na versão vigente.
+
+</details>
+
+<details>
+
 <summary>Posso ter dois rascunhos na mesma unidade?</summary>
 
 Não. Cada unidade tem um rascunho por vez. Abra o que já existe.

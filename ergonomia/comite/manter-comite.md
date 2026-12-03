@@ -93,6 +93,6 @@ No menu **…** do membro, clique em **Editar ou registrar a saída** e informe 
 
 <summary>Como marco um encaminhamento como feito?</summary>
 
-Abra a ata, marque a caixa de concluído do encaminhamento e salve a correção. O número de **Encaminhamentos em aberto** fica no topo do comitê.
+Na linha da reunião realizada, marque a caixa do encaminhamento em aberto: não precisa abrir a ata. O número de **Encaminhamentos em aberto** fica no topo do comitê.
 
 </details>
