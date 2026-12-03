@@ -40,13 +40,15 @@ layout:
 {% step %}
 ### Leve ao inventário
 
-Na AEP concluída, leve os fatores ao inventário.
+Na AEP concluída, clique em **Integrar ao GRO**. Se a AEP já foi integrada, o botão passa a **Integrar de novo**.
 
-<figure><img src="../.gitbook/assets/ergo-integrar-01.png" alt="Resultado da integração com os fatores incluídos"><figcaption><p>Levar ao inventário</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-integrar-01.png" alt="Janela Fatores integrados com o botão Abrir o inventário em destaque"><figcaption><p>Fatores integrados</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Confira o resultado
+
+A janela **Fatores integrados** diz quantos riscos entraram e quantos já estavam lá. Com o GRO / PGR, clique em **Abrir o inventário** para ver as linhas. Sem GHE na AEP, a janela se chama **Integração manual**.
 
 * **Com o GRO / PGR:** cada risco entra como linha no rascunho do inventário, com o fator de maior nível. As ações concluídas entram como medida implantada.
 * **Sem o GRO / PGR:** os riscos entram nos riscos do GHE, e a OS passa a citá-los.

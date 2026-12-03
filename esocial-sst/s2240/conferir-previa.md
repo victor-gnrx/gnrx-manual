@@ -41,7 +41,7 @@ layout:
 
 Em **Eventos › Condições ambientais (S-2240)**, clique na linha do colaborador.
 
-<figure><img src="../.gitbook/assets/esst-previa-01.png" alt="Prévia do S-2240 com os agentes, a medição e o EPI com CA"><figcaption><p>Prévia do S-2240</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/esst-previa-01.png" alt="Prévia do S-2240 com O que impede o envio marcado com 1 e Transmitir com 2"><figcaption><p>1: o que corrigir antes. 2: transmita quando nada impedir.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
