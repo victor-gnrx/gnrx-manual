@@ -41,7 +41,7 @@ A ginástica laboral não é exigência da NR-17. É uma prática de prevenção
 
 Clique em **Ergonomia › Ginástica laboral** e em **Novo programa**. Escolha a **Unidade** e a **Modalidade** (preparatória, compensatória, de relaxamento ou combinada). Informe o **Nome**, o **Profissional responsável**, as **Vezes por semana** e a **Duração (min)**. Clique em **Criar programa**.
 
-<figure><img src="../.gitbook/assets/ergo-ginastica-01.png" alt="Programa de ginástica laboral com Nova turma marcada com 1, Lançar com 2 e a Adesão com 3"><figcaption><p>1: crie a turma. 2: lance a sessão. 3: a adesão do período.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-ginastica-01.png" alt="Programa de ginástica laboral com Nova turma marcada com 1, Lançar sessão com 2 e a Adesão com 3"><figcaption><p>1: crie a turma. 2: lance a sessão. 3: a adesão do período.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
