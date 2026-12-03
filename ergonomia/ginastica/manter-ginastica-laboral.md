@@ -39,30 +39,32 @@ A ginástica laboral não é exigência da NR-17. É uma prática de prevenção
 {% step %}
 ### Crie o programa
 
-Crie o programa da unidade: o nome, a modalidade (preparatória, compensatória, de relaxamento ou combinada), o profissional, quantas vezes por semana e a duração.
+Clique em **Ergonomia › Ginástica laboral** e em **Novo programa**. Escolha a **Unidade** e a **Modalidade** (preparatória, compensatória, de relaxamento ou combinada). Informe o **Nome**, o **Profissional responsável**, as **Vezes por semana** e a **Duração (min)**. Clique em **Criar programa**.
 
-<figure><img src="../.gitbook/assets/ergo-ginastica-01.png" alt="Programa de ginástica laboral com as turmas e a adesão"><figcaption><p>Ginástica laboral</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ergo-ginastica-01.png" alt="Programa de ginástica laboral com Nova turma marcada com 1, Lançar com 2 e a Adesão com 3"><figcaption><p>1: crie a turma. 2: lance a sessão. 3: a adesão do período.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Monte as turmas
 
-Para cada turma, informe os dias da semana, a hora, o local, quem conduz e quantas pessoas são esperadas por sessão. Escolha de onde vem a presença:
+Em **Turmas**, clique em **Nova turma**. Informe o **Nome**, os **Dias da semana**, o **Horário**, as **Pessoas esperadas**, o **Local** e **Quem conduz a sessão**. Com o DDS ativo, escolha **De onde vem a presença**:
 
-* **do DDS:** a turma fica ligada a uma agenda do DDS, e a presença vem dele. Só para quem tem o DDS;
-* **lançada aqui:** você lança a sessão do dia.
+* **Pelo DDS:** escolha a **Agenda do DDS**. A presença vem dele, e a turma ganha o selo "Presença pelo DDS";
+* **Lançada aqui:** você lança a sessão do dia.
+
+Clique em **Criar turma**.
 {% endstep %}
 
 {% step %}
 ### Lance as sessões
 
-Nas turmas lançadas aqui, registre a sessão do dia: a quantidade ou a lista de quem participou. Se não houve, informe o motivo.
+Clique em **Lançar**, na turma, ou em **Lançar sessão**, no topo. Informe o **Dia** e se a sessão foi **Realizada** ou **Não realizada**. Em **Quem participou**, escolha **Só a quantidade** ou **Lista de nomes**. Se não houve, preencha **Por que não aconteceu**. Clique em **Lançar sessão**.
 {% endstep %}
 
 {% step %}
 ### Acompanhe a adesão
 
-Veja o resumo do período, geral e por turma. A adesão é o número de participantes sobre os esperados.
+No topo, veja **Sessões realizadas**, **Não realizadas**, **Participações** e **Adesão**, e a adesão de cada turma. Use **De** e **Até** para o período (sem datas, os últimos 90 dias). A adesão é o número de participantes sobre os esperados, só nas sessões realizadas.
 {% endstep %}
 {% endstepper %}
 
@@ -72,7 +74,15 @@ Veja o resumo do período, geral e por turma. A adesão é o número de particip
 
 <summary>Lancei a sessão errada.</summary>
 
-Lance de novo no mesmo dia: cada turma tem uma sessão por dia, e a nova corrige a anterior.
+Em **Sessões**, use o menu **…** › **Corrigir**, ou lance de novo no mesmo dia: cada turma tem uma sessão por dia. A sessão que veio do DDS é só para leitura.
+
+</details>
+
+<details>
+
+<summary>Não consigo apagar a turma ou o programa.</summary>
+
+Com sessão lançada, não se apaga: inative a turma ou use **Encerrar o programa**, no menu **…**.
 
 </details>
 
