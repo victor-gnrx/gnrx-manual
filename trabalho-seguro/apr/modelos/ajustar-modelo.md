@@ -35,9 +35,9 @@ layout:
 {% step %}
 ### Copie o modelo
 
-Na APR, clique em **APR › Modelos de APR**. Na Permissão de Trabalho, clique em **Permissões de Trabalho › Modelos de PT**. Você só vê os modelos dos módulos que a empresa contratou. Os modelos da GNRx não mudam: clique em **Copiar para a empresa**. Para um modelo do zero, clique em **Novo modelo**.
+Na APR, clique em **APR › Modelos de APR**. Na Permissão de Trabalho, clique em **Permissões de Trabalho › Modelos de PT**. Você só vê os modelos dos módulos que a empresa contratou. Os modelos da GNRx não mudam: clique em **Novo modelo**, em **A partir de um modelo da GNRx** e em **Usar este** (ou em **Já copiado: abrir**, se a cópia já existe). Em **Novo modelo** há também **Cópia de um modelo da empresa** e **Do zero**.
 
-<figure><img src="../../.gitbook/assets/ts-modelos-01.png" alt="Lista de modelos com Copiar para a empresa e Já copiado: abrir cópia"><figcaption><p>Modelos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ts-modelos-01.png" alt="Janela Escolha o modelo da GNRx com Usar este e Já copiado: abrir em destaque"><figcaption><p>Modelos da GNRx</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -81,7 +81,7 @@ Ligue **Impede a liberação** nas respostas que barram o trabalho:
 * em número, o valor fora da faixa (ex.: tensão acima de 0 V, com **Aceitável até** 0);
 * em escolha, as opções marcadas (ex.: Chuva, Ventos fortes).
 
-<figure><img src="../../.gitbook/assets/ts-modelos-02.png" alt="Item de única opção com Chuva e Ventos fortes marcadas como impeditivas"><figcaption><p>Impede a liberação</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ts-modelos-02.png" alt="Janela Editar item com as opções Chuva, Ventos fortes e Descargas atmosféricas marcadas e a chave Impede a liberação em destaque"><figcaption><p>Opções que impedem a liberação</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

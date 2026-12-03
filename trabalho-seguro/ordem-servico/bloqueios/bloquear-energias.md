@@ -41,7 +41,7 @@ layout:
 
 Na máquina ou na ordem, clique em **Bloquear energias**. Informe o **Motivo** e o **Responsável pelo bloqueio**. Em **Cadeados pessoais**, inclua cada trabalhador com o **Nº do cadeado**. Clique em **Aplicar bloqueio**.
 
-<figure><img src="../../.gitbook/assets/os-bloqueio-01.png" alt="Bloqueio de energias com os pontos e os cadeados pessoais"><figcaption><p>Bloqueio de energias</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-bloqueio-01.png" alt="Bloqueio de energias com um ponto de energia marcado com 1 e um cadeado pessoal com 2"><figcaption><p>1: cadeado, etiqueta, bloqueio e energia zero de cada ponto. 2: os cadeados pessoais.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

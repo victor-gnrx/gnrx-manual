@@ -47,11 +47,11 @@ Aponte a câmera do celular para o QR da PT e abra o link.
 
 Faixa verde "Vale agora até dd/mm hh:mm": a PT está liberada e no prazo.
 
-<figure><img src="../../.gitbook/assets/pt-qr-01.png" alt="Página pública do QR com a faixa verde Vale agora até"><figcaption><p>PT valendo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-qr-01.png" alt="Página pública do QR com a faixa verde Vale agora até em destaque"><figcaption><p>A PT vale</p></figcaption></figure>
 
 Faixa vermelha "Não vale mais: trabalho deve parar": a PT venceu, foi encerrada ou cancelada.
 
-<figure><img src="../../.gitbook/assets/pt-qr-02.png" alt="Página pública do QR com a faixa vermelha Não vale mais: trabalho deve parar"><figcaption><p>PT que não vale</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-qr-02.png" alt="Página pública do QR com a faixa vermelha Não vale mais: trabalho deve parar em destaque"><figcaption><p>A PT não vale mais</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

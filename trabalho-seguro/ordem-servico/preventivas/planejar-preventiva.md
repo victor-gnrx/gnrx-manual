@@ -41,7 +41,7 @@ layout:
 
 Clique em **Ordens por serviço › Preventivas** e em **Nova preventiva**.
 
-<figure><img src="../../.gitbook/assets/os-preventiva-01.png" alt="Plano de preventiva com a máquina, o modelo e a periodicidade"><figcaption><p>Nova preventiva</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-preventiva-01.png" alt="Janela Nova preventiva com a Máquina e o Modelo marcados com 1, a Periodicidade com 2 e Criar plano com 3"><figcaption><p>1: a máquina e o modelo. 2: a periodicidade. 3: crie o plano.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

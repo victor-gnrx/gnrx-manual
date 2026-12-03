@@ -42,7 +42,7 @@ layout:
 
 Clique em **Ordens por serviço › Nova ordem**.
 
-<figure><img src="../../.gitbook/assets/os-ordem-nova-01.png" alt="Tela Nova ordem com o modelo, a máquina e a equipe"><figcaption><p>Nova ordem</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-ordem-nova-01.png" alt="Nova ordem com o Modelo marcado com 1, a Máquina com 2 e Criar ordem com 3"><figcaption><p>1: o modelo. 2: a máquina. 3: crie.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

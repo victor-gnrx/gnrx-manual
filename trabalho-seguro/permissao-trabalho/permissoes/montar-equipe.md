@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Escolha a pessoa e o papel
 
-Na PT, em equipe, clique em **Escolher colaborador** e no papel (executante ou responsável; na PET, também vigia e supervisor de entrada). O GNRx confere na hora e diz se a pessoa está apta ou tem pendência.
+Na PT, em **Incluir na equipe**, escolha o **Colaborador** e o **Papel** (executante ou responsável; na PET, também vigia e supervisor de entrada) e clique em **Conferir**. O GNRx confere na hora e diz se a pessoa está apta ou tem pendência.
 
-<figure><img src="../../.gitbook/assets/pt-equipe-01.png" alt="Conferência da equipe mostrando um treinamento vencido"><figcaption><p>Conferência da equipe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-equipe-01.png" alt="Equipe da PT com Incluir na equipe marcado com 1 e as pessoas barradas por documento irregular com 2"><figcaption><p>1: escolha a pessoa e o papel e confira. 2: quem não entrou e por quê.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

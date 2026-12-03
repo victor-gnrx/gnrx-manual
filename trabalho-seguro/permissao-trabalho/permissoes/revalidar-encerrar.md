@@ -41,7 +41,7 @@ layout:
 
 Clique em **Revalidar**. Em **Estender por (horas)**, informe até 24 e escreva a **Observação**. Clique em **Revalidar**. A equipe é conferida de novo.
 
-<figure><img src="../../.gitbook/assets/pt-revalidar-01.png" alt="Janela Revalidar permissão com as horas e a observação"><figcaption><p>Revalidar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-revalidar-01.png" alt="Janela Revalidar permissão com Estender por (horas) marcado com 1 e Revalidar com 2"><figcaption><p>1: as horas. 2: revalide.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -49,7 +49,7 @@ Clique em **Revalidar**. Em **Estender por (horas)**, informe até 24 e escreva 
 
 Clique em **Encerrar**. Escolha o motivo (atividade concluída, condição não prevista, saída de todos...). Clique em **Encerrar**. Aparece "Permissão encerrada.".
 
-<figure><img src="../../.gitbook/assets/pt-encerrar-01.png" alt="Janela Encerrar permissão com o motivo"><figcaption><p>Encerrar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-encerrar-01.png" alt="Janela Encerrar permissão com o Motivo marcado com 1 e Encerrar com 2"><figcaption><p>1: o motivo. 2: encerre.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

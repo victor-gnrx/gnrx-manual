@@ -41,7 +41,7 @@ layout:
 
 Clique em **Configurações › Configuração da OS**.
 
-<figure><img src="../../.gitbook/assets/os-configuracao-01.png" alt="Configuração da OS com o PGR de referência, o texto da OS e a emissão automática"><figcaption><p>Configuração da OS</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-configuracao-01.png" alt="Configuração da OS com Emitir automaticamente marcado com 1 e o PGR de referência com 2"><figcaption><p>1: a emissão automática. 2: o PGR de referência.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

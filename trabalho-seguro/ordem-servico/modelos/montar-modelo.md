@@ -42,7 +42,7 @@ Clique em **Configurações › Modelos** e em **Novo modelo**. Escolha:
 * **Importar do checklist:** traz as seções e os itens de um modelo da Auditoria. Os tipos que as ordens não usam ficam de fora, e a tela mostra quais;
 * **Do zero**.
 
-<figure><img src="../../.gitbook/assets/os-modelos-01.png" alt="Modelos com a biblioteca GNRx e os modelos da empresa"><figcaption><p>Modelos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-modelos-01.png" alt="Modelos com o botão Copiar da Biblioteca GNRx marcado com 1 e Novo modelo com 2"><figcaption><p>1: copie um modelo da GNRx. 2: ou crie um novo.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -60,7 +60,7 @@ Clique em **Configurações › Modelos** e em **Novo modelo**. Escolha:
 
 Em **Documento**, escolha o **Estilo** (Formulário ou Relatório), a **Página** e a **Densidade**. Arrume os blocos na ordem do papel: mostre, esconda, mude o título da faixa e a referência legal. Clique em **Formulário em branco** para ver o PDF em branco, que também serve para imprimir e preencher à mão.
 
-<figure><img src="../../.gitbook/assets/os-modelo-documento-01.png" alt="Editor do documento do modelo com os blocos e a prévia"><figcaption><p>Documento</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-modelo-documento-01.png" alt="Bloco Documento do modelo com Estilo, Página e Densidade marcados com 1, as setas dos blocos com 2 e Formulário em PDF com 3"><figcaption><p>1: estilo, página e densidade. 2: a ordem dos blocos. 3: veja o PDF.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

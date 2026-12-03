@@ -39,15 +39,15 @@ layout:
 {% step %}
 ### Exija a APR, se quiser
 
-Na Permissão de Trabalho, clique em **Configurações › Bloqueio e validade**. Ligue **Exigir APR aprovada** e clique em **Salvar**. Daí em diante, a PT só vai para liberação ligada a uma APR aprovada.
+Na Permissão de Trabalho, clique em **Configurações › Bloqueio e validade**. Ligue **Exigir APR aprovada** e clique em **Salvar alterações**. Daí em diante, a PT só vai para liberação ligada a uma APR aprovada.
 
-<figure><img src="../../.gitbook/assets/ts-integracao-01.png" alt="Bloqueio e validade com Exigir APR aprovada ligado"><figcaption><p>Exigir APR aprovada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ts-integracao-01.png" alt="Bloqueio e validade com Exigir APR aprovada marcado com 1 e Salvar alterações com 2"><figcaption><p>1: exija a APR. 2: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Aprove a APR
 
-Na APR, faça a APR da tarefa, colha as assinaturas e clique em **Aprovar**.
+Na APR, faça a APR da tarefa, colha as assinaturas e clique em **Aprovar APR**.
 {% endstep %}
 
 {% step %}
@@ -55,7 +55,7 @@ Na APR, faça a APR da tarefa, colha as assinaturas e clique em **Aprovar**.
 
 Na APR aprovada, clique em **Emitir PT desta APR**. Ou, em **Nova permissão**, escolha a **APR da atividade**. A APR precisa ser da mesma unidade da PT.
 
-<figure><img src="../../.gitbook/assets/ts-integracao-02.png" alt="APR aprovada com o botão Emitir PT desta APR"><figcaption><p>Emitir PT desta APR</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ts-integracao-02.png" alt="APR aprovada com o botão Emitir PT desta APR em destaque"><figcaption><p>Emitir PT desta APR</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

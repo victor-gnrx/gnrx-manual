@@ -37,13 +37,13 @@ layout:
 
 Clique em **Configurações › Bloqueio e validade**.
 
-<figure><img src="../../.gitbook/assets/pt-bloqueio-01.png" alt="Tela Bloqueio e validade com os bloqueios da equipe e a validade padrão"><figcaption><p>Bloqueio e validade</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-bloqueio-01.png" alt="Tela Bloqueio e validade com Barrar por treinamento marcado com 1, Barrar por documento com 2, a Validade padrão com 3 e Salvar alterações com 4"><figcaption><p>1 e 2: os bloqueios da equipe. 3: a validade padrão. 4: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Ajuste e salve
 
-Em **Equipe da PT**, ligue **Barrar por treinamento** e **Barrar por documento**. Em **EPI do papel**, escolha **Barrar**, **Avisar** (o padrão) ou **Não conferir**: é o EPI exigido no papel do modelo, que precisa estar entregue, ativo e dentro do prazo de troca. Com a APR liberada, ligue **Exigir APR aprovada**, se quiser. Em **Validade padrão**, informe de 1 a 24 horas. Clique em **Salvar**. Aparece "Configuração salva.".
+Em **Equipe da PT**, ligue **Barrar por treinamento** e **Barrar por documento**. Em **EPI do papel**, escolha **Barrar**, **Avisar** (o padrão) ou **Não conferir**: é o EPI exigido no papel do modelo, que precisa estar entregue, ativo e dentro do prazo de troca. Com a APR liberada, ligue **Exigir APR aprovada**, se quiser. Em **Validade padrão**, informe de 1 a 24 horas. Clique em **Salvar alterações**. Aparece "Configuração salva.".
 {% endstep %}
 {% endstepper %}
 

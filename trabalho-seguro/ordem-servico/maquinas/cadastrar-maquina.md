@@ -37,13 +37,13 @@ layout:
 
 Clique em **Estruturas › Máquinas** e em **Nova máquina**.
 
-<figure><img src="../../.gitbook/assets/os-maquina-01.png" alt="Cadastro de máquina com a TAG, o nome e a unidade"><figcaption><p>Nova máquina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-maquina-01.png" alt="Janela Nova máquina com a TAG e o Nome marcados com 1, a Unidade com 2 e Cadastrar com 3"><figcaption><p>1: TAG e nome. 2: a unidade. 3: cadastre.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Preencha
 
-Informe a TAG (única na empresa), o nome, o tipo, o fabricante, o modelo, o **Nº de série**, o ano, a unidade e o setor. Salve.
+Informe a TAG (única na empresa), o nome, o tipo, o fabricante, o modelo, o **Nº de série**, o ano, a unidade e o setor. Clique em **Cadastrar**.
 {% endstep %}
 
 {% step %}

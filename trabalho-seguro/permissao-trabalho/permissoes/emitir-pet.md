@@ -47,7 +47,7 @@ Em **Nova permissão**, escolha a atividade de espaço confinado. A tela vira **
 
 Em **Medição da atmosfera**, escolha o **Momento** (**Antes da entrada**, periódica ou reentrada). Informe **Oxigênio (%)**, **LEL (%)**, **H₂S (ppm)**, **CO (ppm)** e o **Equipamento**. Clique em **Registrar medição**.
 
-<figure><img src="../../.gitbook/assets/pt-pet-01.png" alt="Medição da atmosfera registrada na PET"><figcaption><p>Medição da atmosfera</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-pet-01.png" alt="Medição da atmosfera com a medição registrada marcada com 1 e Registrar medição com 2"><figcaption><p>1: a medição. 2: registre outra.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -55,7 +55,7 @@ Em **Medição da atmosfera**, escolha o **Momento** (**Antes da entrada**, peri
 
 Inclua pelo menos um executante, um supervisor de entrada e um vigia. Todos assinam. Veja [Montar a equipe](montar-equipe.md).
 
-<figure><img src="../../.gitbook/assets/pt-pet-02.png" alt="Equipe da PET com executante, supervisor de entrada e vigia"><figcaption><p>Equipe da PET</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-pet-02.png" alt="Equipe da PET com Incluir na equipe marcado com 1 e Assinar com 2"><figcaption><p>1: inclua executante, supervisor e vigia. 2: cada um assina.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

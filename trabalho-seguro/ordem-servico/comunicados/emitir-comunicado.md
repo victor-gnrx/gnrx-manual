@@ -37,7 +37,7 @@ layout:
 
 Clique em **Comunicados › Novo comunicado**. Dê o **Título** e escolha um modelo ou escreva o **Texto próprio**. Use as variáveis, como {{nome}}, {{cargo}}, {{setor}} e {{data}}: cada pessoa recebe os dados dela.
 
-<figure><img src="../../.gitbook/assets/os-comunicado-01.png" alt="Novo comunicado com o texto, os destinatários e a prévia"><figcaption><p>Novo comunicado</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-comunicado-01.png" alt="Novo comunicado com o Título marcado com 1, as variáveis com 2, os filtros de Quem recebe com 3 e Emitir com 4"><figcaption><p>1: o título. 2: as variáveis. 3: quem recebe. 4: emita.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

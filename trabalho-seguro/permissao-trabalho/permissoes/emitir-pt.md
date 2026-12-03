@@ -42,7 +42,7 @@ layout:
 
 Clique em **Permissões de Trabalho › Nova permissão**. Escolha a atividade, o modelo e a unidade. Com a APR liberada, escolha também a **APR da atividade**. Informe o **Início** e a **Validade (horas)**. Clique em **Criar permissão**.
 
-<figure><img src="../../.gitbook/assets/pt-emitir-01.png" alt="Nova permissão de trabalho preenchida e ligada à APR"><figcaption><p>Nova permissão</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-emitir-01.png" alt="Nova permissão de trabalho com a Atividade e o Modelo marcados com 1, a APR da atividade com 2, o Início e a Validade com 3 e Criar permissão com 4"><figcaption><p>1: atividade e modelo. 2: a APR. 3: início e validade. 4: crie.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -50,7 +50,7 @@ Clique em **Permissões de Trabalho › Nova permissão**. Escolha a atividade, 
 
 Em **Checklist do modelo**, responda cada item. A resposta que bloqueia aparece em vermelho, com "...: impede a liberação". Nos itens de imagem, envie as fotos (JPEG, PNG ou WebP, até 10 MB).
 
-<figure><img src="../../.gitbook/assets/pt-emitir-02.png" alt="Checklist da PT com um item que impede a liberação e um item com foto"><figcaption><p>Checklist</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-emitir-02.png" alt="Checklist da PT com o item Não conforme marcado com 1 e o aviso em Para liberar com 2"><figcaption><p>1: a resposta que impede. 2: o aviso em Para liberar.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

@@ -42,7 +42,7 @@ layout:
 
 Em **Ordens de Serviço**, clique em **Ver OS** no colaborador. Confira com ele os riscos, os itens de proteção e os treinamentos. A seção de riscos mostra a fonte: **Fonte: Inventário do PGR** ou **Fonte: Cadastro do GHE**.
 
-<figure><img src="../../.gitbook/assets/os-ciencia-01.png" alt="Ordem de Serviço aguardando ciência com os riscos, EPIs e treinamentos"><figcaption><p>Ordem de Serviço</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-ciencia-01.png" alt="Ordem de Serviço aguardando ciência com o botão Registrar ciência em destaque"><figcaption><p>Registrar ciência</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -50,7 +50,7 @@ Em **Ordens de Serviço**, clique em **Ver OS** no colaborador. Confira com ele 
 
 Clique em **Registrar ciência**. Escolha **Escrita** (o colaborador assina na tela) ou **Facial** (o GNRx confere o rosto com o cadastro). Clique em **Confirmar assinatura**. Aparece "Ciência registrada.".
 
-<figure><img src="../../.gitbook/assets/os-ciencia-02.png" alt="Janela de assinatura com as opções Escrita e Facial"><figcaption><p>Registrar ciência</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-ciencia-02.png" alt="Janela de assinatura com as abas Escrita e Facial marcadas com 1, a assinatura com 2 e Confirmar assinatura com 3"><figcaption><p>1: escrita ou facial. 2: o colaborador assina. 3: confirme.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

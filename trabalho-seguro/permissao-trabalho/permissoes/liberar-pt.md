@@ -41,7 +41,7 @@ layout:
 
 Em **Permissões de Trabalho**, abra a PT que aguarda liberação. Se algo impedir, o quadro **Para liberar:** mostra o quê.
 
-<figure><img src="../../.gitbook/assets/pt-liberar-01.png" alt="PT aguardando liberação com os botões Liberar e Devolver"><figcaption><p>Aguardando liberação</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-liberar-01.png" alt="PT aguardando liberação com o quadro Para liberar marcado com 1 e Liberar com 2"><figcaption><p>1: o que falta. 2: libere.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -49,7 +49,7 @@ Em **Permissões de Trabalho**, abra a PT que aguarda liberação. Se algo imped
 
 Clique em **Liberar**. O GNRx confere de novo a equipe, os itens que impedem, as medições e as assinaturas. Aparece "Permissão liberada.".
 
-<figure><img src="../../.gitbook/assets/pt-liberar-02.png" alt="Permissão liberada com a data e hora de validade"><figcaption><p>PT liberada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-liberar-02.png" alt="Permissão liberada com a validade marcada com 1 e os botões Revalidar e Encerrar com 2"><figcaption><p>1: até quando vale. 2: revalide ou encerre.</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

@@ -41,7 +41,7 @@ layout:
 
 Abra a ordem em **Ordens por serviço › Ordens**. Preencha o cabeçalho, os itens, as tabelas e as fotos. A lista **Para concluir** mostra o que falta antes de cada clique.
 
-<figure><img src="../../.gitbook/assets/os-ordem-01.png" alt="Ordem com a barra de etapas, a equipe e a lista Para concluir"><figcaption><p>Ordem por serviço</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-ordem-01.png" alt="Ordem em rascunho com a barra de etapas marcada com 1, a lista Para concluir com 2 e Passar para Em execução com 3"><figcaption><p>1: as etapas. 2: o que falta. 3: avance.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

@@ -39,17 +39,17 @@ layout:
 {% step %}
 ### Crie a APR
 
-Clique em **APR › Nova APR**. Escolha a atividade, o modelo, a unidade e o setor. Dê o **Título**, a **Descrição da atividade**, o **Local exato** e a **Data prevista**. Salve.
+Clique em **APR › Nova APR**. Escolha a atividade, o modelo, a unidade e o setor. Dê o **Título**, a **Descrição da atividade**, o **Local exato** e a **Data prevista**. Clique em **Criar APR**.
 
-<figure><img src="../../.gitbook/assets/apr-fazer-01.png" alt="Nova APR preenchida com atividade, modelo, unidade e local"><figcaption><p>Nova APR</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/apr-fazer-01.png" alt="Nova APR com a Atividade marcada com 1, o Modelo com 2 e Criar APR com 3"><figcaption><p>1: a atividade. 2: o modelo. 3: crie.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Registre os riscos
 
-Em **Riscos e medidas**, inclua cada etapa, perigo, consequência e medida. Com o GRO / PGR, clique em **Puxar do inventário** para trazer os riscos do inventário da unidade.
+Em **Riscos e medidas**, inclua cada etapa, perigo, consequência e medida. Com o GRO / PGR, clique em **Puxar do inventário**, marque as linhas do inventário da unidade e clique em **Incluir na APR**.
 
-<figure><img src="../../.gitbook/assets/apr-fazer-02.png" alt="Janela Puxar do inventário de riscos com as linhas para escolher"><figcaption><p>Puxar do inventário</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/apr-fazer-02.png" alt="Janela Puxar do inventário de riscos com uma linha marcada com 1 e Incluir na APR com 2"><figcaption><p>1: marque as linhas. 2: inclua na APR.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -57,15 +57,15 @@ Em **Riscos e medidas**, inclua cada etapa, perigo, consequência e medida. Com 
 
 Responda o **Checklist do modelo**. Inclua os participantes e clique em **Assinar** em cada um: **Escrita** ou **Facial**.
 
-<figure><img src="../../.gitbook/assets/apr-fazer-03.png" alt="Participantes da APR, um assinado e outro com o botão Assinar"><figcaption><p>Participantes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/apr-fazer-03.png" alt="Participantes da APR com Incluir participante marcado com 1 e Assinar com 2"><figcaption><p>1: inclua o participante. 2: colha a assinatura.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Aprove
 
-Clique em **Salvar alterações** e depois em **Aprovar**. Aparece "APR aprovada. O conteúdo foi congelado e não muda mais.". Com a Permissão de Trabalho liberada, clique em **Emitir PT desta APR** para seguir. Veja [APR e PT juntas](../integracao/apr-e-pt-juntas.md).
+Clique em **Salvar alterações** e depois em **Aprovar APR**. Aparece "APR aprovada. O conteúdo foi congelado e não muda mais.". Com a Permissão de Trabalho liberada, clique em **Emitir PT desta APR** para seguir. Veja [APR e PT juntas](../integracao/apr-e-pt-juntas.md).
 
-<figure><img src="../../.gitbook/assets/apr-fazer-04.png" alt="APR pronta com o botão Aprovar"><figcaption><p>Aprovar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/apr-fazer-04.png" alt="APR com as etapas cumpridas e o botão Aprovar APR em destaque"><figcaption><p>Aprovar APR</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

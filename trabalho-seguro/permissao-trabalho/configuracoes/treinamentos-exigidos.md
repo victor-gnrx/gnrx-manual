@@ -41,19 +41,19 @@ layout:
 
 Clique em **Configurações › Treinamentos exigidos**.
 
-<figure><img src="../../.gitbook/assets/pt-exigencias-01.png" alt="Treinamentos exigidos por atividade e por papel"><figcaption><p>Treinamentos exigidos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pt-exigencias-01.png" alt="Treinamentos exigidos com Usar a sugestão da GNRx marcado com 1 e o botão Treinamento de uma atividade com 2"><figcaption><p>1: a sugestão da GNRx. 2: inclua um treinamento na atividade.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Inclua as exigências
 
-Escolha a atividade, o treinamento e o papel (ou **Todos os papéis**). Clique em **Incluir exigência**.
+Na linha da atividade, clique em **Treinamento**. Escolha o **Treinamento** e, em **Vale para**, o papel (ou **Toda a equipe**). Para começar pela matriz pronta, clique em **Usar a sugestão da GNRx**.
 {% endstep %}
 
 {% step %}
 ### Salve
 
-Clique em **Salvar**. Aparece "Treinamentos exigidos salvos.".
+Clique em **Salvar alterações**. Aparece "Treinamentos exigidos salvos.".
 {% endstep %}
 {% endstepper %}
 

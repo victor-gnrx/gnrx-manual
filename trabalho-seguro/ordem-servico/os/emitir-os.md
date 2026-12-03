@@ -43,7 +43,7 @@ layout:
 
 Clique em **OS por função › Situação dos colaboradores**. A coluna **Riscos vêm de** mostra **Inventário do PGR** ou **Cadastro do GHE**. A coluna **Situação da OS** diz o motivo: sem OS, mudança de função, novo inventário ou **Mudaram os riscos do GHE**.
 
-<figure><img src="../../.gitbook/assets/os-emitir-01.png" alt="Ordens de Serviço com os colaboradores pendentes e o botão de emitir"><figcaption><p>OS pendentes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-emitir-01.png" alt="Ordens de Serviço com a chave Só quem precisa de OS nova marcada com 1 e Emitir para todos os pendentes com 2"><figcaption><p>1: só quem precisa de OS nova. 2: emita para todos.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -55,9 +55,9 @@ Escolha a unidade e clique em **Emitir para os pendentes da unidade**. Para algu
 {% step %}
 ### Confira o resultado
 
-Aparece **Emissão concluída**. Quem não está em nenhum GHE fica de fora e aparece na lista.
+Aparece o total (ex.: "12 OS emitidas"). Quem não está em nenhum GHE fica de fora e aparece em **Ficaram de fora, sem GHE**, com o link **Incluir em um GHE**.
 
-<figure><img src="../../.gitbook/assets/os-emitir-02.png" alt="Janela Emissão concluída com os colaboradores sem GHE"><figcaption><p>Emissão concluída</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/os-emitir-02.png" alt="Janela com o total de OS emitidas, quem ficou de fora sem GHE e o link Incluir em um GHE em destaque"><figcaption><p>Resultado da emissão</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 
