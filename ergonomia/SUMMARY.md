@@ -68,6 +68,11 @@
 * [Abrir uma AET](aet/criar-aet.md)
 * [Concluir a AET](aet/concluir-aet.md)
 
+## Comitê e ginástica laboral
+
+* [Manter o comitê de ergonomia](comite/manter-comite.md)
+* [Manter a ginástica laboral](ginastica/manter-ginastica-laboral.md)
+
 ## Configurações
 
 * [Ajustar uma ferramenta](ferramentas/ajustar-ferramenta.md)
