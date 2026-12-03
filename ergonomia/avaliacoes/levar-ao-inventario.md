@@ -58,7 +58,7 @@ Na AEP concluída, leve os fatores ao inventário.
 
 | Mensagem na tela | O que fazer |
 | --- | --- |
-| "A unidade não tem rascunho de inventário no GRO. Abra a revisão do inventário e integre de novo." | No GRO / PGR, abra a revisão e volte aqui. |
+| "O inventário da unidade não está em revisão" | Clique em **Abrir os inventários do GRO**, abra a revisão do inventário da unidade e volte aqui. |
 | "A AEP não tem fatores identificados: não há o que levar ao inventário ou ao GHE." | Não há o que levar. |
 
 ## Dúvidas comuns
