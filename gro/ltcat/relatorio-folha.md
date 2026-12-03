@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Abra o relatório
 
-No LTCAT emitido, clique em **Relatório para a folha**. Abre **Aposentadoria especial na folha**. Leia o aviso do topo e, se quiser, filtre pelo **Grau**.
+No LTCAT, clique em **Relatório para a folha**. Abre **Aposentadoria especial na folha**. Leia o aviso do topo e, se quiser, filtre pelo **Grau**.
 
-<figure><img src="../.gitbook/assets/gro-ltcat-folha-01.png" alt="Relatório para a folha com o grau de exposição de cada colaborador"><figcaption><p>Relatório para a folha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-ltcat-folha-01.png" alt="Tela Aposentadoria especial na folha com os totais por tempo marcados com 1, o botão PPP com 2 e Exportar CSV com 3"><figcaption><p>1: quantos em 15, 20 e 25 anos, com a alíquota. 2: o PPP do colaborador. 3: exporte.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

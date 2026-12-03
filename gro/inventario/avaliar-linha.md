@@ -47,7 +47,7 @@ No rascunho, o cabeçalho de cada GHE mostra quantas linhas estão **a avaliar**
 
 Em **1. Onde e qual o perigo**, escolha o GHE e o **Agente de risco**. O texto da biblioteca preenche **Perigo ou fonte** e **Possíveis lesões ou agravos**. Ajuste para a sua realidade. Se o GHE não existe, digite o nome e clique em **Criar o GHE "nome"**. No código eSocial, use o atalho **Usar ..., o código de ... na biblioteca**.
 
-<figure><img src="../.gitbook/assets/gro-linha-01.png" alt="Seção Onde e qual o perigo com o agente escolhido e o texto da biblioteca"><figcaption><p>1. Onde e qual o perigo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-linha-01.png" alt="Seção 1. Onde e qual o perigo com o GHE marcado com 1, o Agente de risco com 2 e Perigo ou fonte com 3"><figcaption><p>1: o GHE. 2: o agente. 3: o texto que veio da biblioteca.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -55,7 +55,7 @@ Em **1. Onde e qual o perigo**, escolha o GHE e o **Agente de risco**. O texto d
 
 Em **2. Avaliação**, escolha a **Exposição** e o **Tipo de avaliação**. Na quantitativa, informe o valor medido, a unidade, o limite de tolerância e o nível de ação. Clique na célula da matriz.
 
-<figure><img src="../.gitbook/assets/gro-linha-02.png" alt="Matriz de probabilidade por severidade com uma célula marcada"><figcaption><p>2. Avaliação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-linha-02.png" alt="Seção 2. Avaliação com a Exposição marcada com 1, o Tipo de avaliação com 2 e a célula da matriz com 3"><figcaption><p>1: a exposição. 2: o tipo. 3: clique na célula.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -63,7 +63,7 @@ Em **2. Avaliação**, escolha a **Exposição** e o **Tipo de avaliação**. Na
 
 Em **3. Medidas de prevenção**, clique nas sugestões do agente para incluir: medidas, EPIs do catálogo e treinamentos pela NR. Elas vêm na ordem da NR-1: eliminação, substituição, coletiva, administrativa e, por último, EPI. Marque cada uma como implantada ou proposta.
 
-<figure><img src="../.gitbook/assets/gro-linha-03.png" alt="Medidas de prevenção com as sugestões do agente em botões"><figcaption><p>3. Medidas de prevenção</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-linha-03.png" alt="Seção 3. Medidas de prevenção com as sugestões marcadas com 1, Implantada ou Proposta com 2 e Escrever uma medida com 3"><figcaption><p>1: clique nas sugestões. 2: implantada ou proposta. 3: escreva outra medida.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

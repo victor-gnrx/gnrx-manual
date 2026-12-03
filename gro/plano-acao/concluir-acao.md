@@ -37,11 +37,11 @@ layout:
 
 {% stepper %}
 {% step %}
-### Clique em Mudar situação
+### Clique em Situação
 
-No plano, abra a ação e clique em **Mudar situação**.
+No plano, clique em **Situação** na linha da ação. Abre a janela **Mudar situação**.
 
-<figure><img src="../.gitbook/assets/gro-acao-situacao-01.png" alt="Janela Mudar situação com a nova situação e o resultado"><figcaption><p>Mudar situação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-acao-situacao-01.png" alt="Janela Mudar situação com a Nova situação marcada com 1, o Resultado com 2 e Confirmar com 3"><figcaption><p>1: a nova situação. 2: o resultado. 3: confirme.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -57,7 +57,7 @@ Escolha a **Nova situação**. Ao concluir, escreva o **Resultado (aferição da
 
 <summary>Concluí por engano.</summary>
 
-Abra a ação e clique em **Reabrir ação**. Ela volta a pendente.
+Clique em **Reabrir** na linha da ação e confirme na janela **Reabrir ação**. Ela volta a pendente.
 
 </details>
 

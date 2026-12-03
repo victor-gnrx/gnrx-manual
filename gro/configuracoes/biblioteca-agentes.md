@@ -37,7 +37,7 @@ layout:
 
 Clique em **Configurações › Biblioteca de agentes**. Use **Buscar agente** e abra o agente.
 
-<figure><img src="../.gitbook/assets/gro-biblioteca-01.png" alt="Agente aberto na biblioteca com o texto da ficha"><figcaption><p>Texto da ficha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-biblioteca-01.png" alt="Agente aberto na biblioteca com a aba Texto da ficha em destaque"><figcaption><p>Texto da ficha</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -51,7 +51,7 @@ Na aba **Texto da ficha**, ajuste **Fontes geradoras típicas**, **Possíveis le
 
 Na aba **Sugestões**, clique em **Nova sugestão**. Escolha medida (com o tipo), EPI do catálogo ou treinamento pela NR. Clique em **Incluir sugestão**. Os EPIs ficam no grupo **EPIs do catálogo (último recurso)**, porque vêm depois das outras medidas.
 
-<figure><img src="../.gitbook/assets/gro-biblioteca-02.png" alt="Aba Sugestões do agente com medidas, EPIs e treinamentos"><figcaption><p>Sugestões</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-biblioteca-02.png" alt="Aba Sugestões do agente com o botão Nova sugestão em destaque"><figcaption><p>Sugestões</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

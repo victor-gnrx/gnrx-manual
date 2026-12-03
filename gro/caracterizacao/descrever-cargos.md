@@ -41,7 +41,7 @@ layout:
 
 Em **Gerenciamento de riscos › Caracterização**, escolha a unidade e clique em **Cargos**. O aviso mostra quantos cargos estão sem descrição ou sem CBO.
 
-<figure><img src="../.gitbook/assets/gro-cargos-01.png" alt="Aba Cargos com a descrição das atividades e o CBO de cada cargo"><figcaption><p>Cargos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-cargos-01.png" alt="Aba Cargos com o CBO e o botão Salvar de um cargo em destaque"><figcaption><p>CBO, descrição e Salvar de cada cargo</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

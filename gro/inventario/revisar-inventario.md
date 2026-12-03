@@ -41,7 +41,7 @@ layout:
 
 Abra o inventário vigente e clique em **Abrir revisão**. Aparece "Revisão v... aberta.".
 
-<figure><img src="../.gitbook/assets/gro-revisao-01.png" alt="Inventário vigente com o botão Abrir revisão"><figcaption><p>Abrir revisão</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-revisao-01.png" alt="Inventário vigente com o botão Abrir revisão em destaque"><figcaption><p>Abrir revisão</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

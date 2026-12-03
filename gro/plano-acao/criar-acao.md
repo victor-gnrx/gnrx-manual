@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Abra o plano
 
-Clique em **Gerenciamento de riscos › Plano de ação**. Abra a ação ou clique em **Nova ação**.
+Clique em **Gerenciamento de riscos › Plano de ação**. Clique em **Editar** na linha da ação ou em **Nova ação**.
 
-<figure><img src="../.gitbook/assets/gro-acao-01.png" alt="Plano de ação ordenado pela prioridade GUT"><figcaption><p>Plano de ação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-acao-01.png" alt="Plano de ação com a ordem Por prioridade (GUT) e o botão Nova ação em destaque"><figcaption><p>Plano de ação</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -49,7 +49,7 @@ Clique em **Gerenciamento de riscos › Plano de ação**. Abra a ação ou cliq
 
 Preencha **O quê**, **Por quê**, **Onde** (unidade, GHE e local), o prazo (quando), o responsável (quem), **Como** e o custo previsto (quanto). Só o quê, a unidade e o tipo são obrigatórios.
 
-<figure><img src="../.gitbook/assets/gro-acao-02.png" alt="Janela da ação com o 5W2H e as notas GUT"><figcaption><p>5W2H e GUT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-acao-02.png" alt="Janela da ação com a Prioridade (GUT) marcada com 1 e Salvar com 2"><figcaption><p>1: as notas GUT. 2: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

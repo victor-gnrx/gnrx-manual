@@ -42,7 +42,7 @@ layout:
 
 Em **Gerenciamento de riscos › Caracterização**, preencha o estabelecimento (CNAE e grau de risco), o ambiente de cada GHE, as atividades e o CBO de cada cargo e as imagens. Veja [Caracterizar a unidade](../caracterizacao/caracterizar-unidade.md).
 
-<figure><img src="../.gitbook/assets/gro-caracterizacao-02.png" alt="Aba Estabelecimento com o CNAE e o grau de risco pelo quadro da NR-4"><figcaption><p>Caracterização da unidade</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-caracterizacao-02.png" alt="Aba Estabelecimento com a CNAE marcada com 1 e o Grau de risco com 2"><figcaption><p>1: a CNAE. 2: o grau de risco.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -50,7 +50,7 @@ Em **Gerenciamento de riscos › Caracterização**, preencha o estabelecimento 
 
 Em **Gerenciamento de riscos › Inventário de riscos**, clique em **Novo rascunho** e traga o que já está nos GHEs. Veja [Criar o rascunho](../inventario/criar-rascunho.md).
 
-<figure><img src="../.gitbook/assets/gro-rascunho-02.png" alt="Janela Novo rascunho de inventário com a opção de trazer o que já está nos GHEs"><figcaption><p>Novo rascunho</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-rascunho-02.png" alt="Janela Novo rascunho de inventário com a Unidade marcada com 1, a opção de trazer dos GHEs com 2 e Criar rascunho com 3"><figcaption><p>1: a unidade. 2: traga o que já está nos GHEs. 3: crie.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -58,7 +58,7 @@ Em **Gerenciamento de riscos › Inventário de riscos**, clique em **Novo rascu
 
 Use **Adicionar atividades** para montar os riscos de um GHE de uma vez (trabalho em altura, solda...). Use **Nova linha** para um risco avulso. Veja [Adicionar atividades padrão](../inventario/adicionar-atividades.md).
 
-<figure><img src="../.gitbook/assets/gro-atividades-01.png" alt="Janela Adicionar atividades ao GHE com uma atividade marcada e a prévia dos riscos"><figcaption><p>Adicionar atividades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-atividades-01.png" alt="Janela Adicionar atividades ao GHE com o GHE marcado com 1, a atividade com 2 e Adicionar ao GHE com 3"><figcaption><p>1: o GHE. 2: marque as atividades. 3: adicione.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -66,7 +66,7 @@ Use **Adicionar atividades** para montar os riscos de um GHE de uma vez (trabalh
 
 Abra cada linha marcada **a avaliar**. Escolha a célula da matriz e confira as medidas. Clique em **Salvar avaliação**. Veja [Avaliar uma linha](../inventario/avaliar-linha.md).
 
-<figure><img src="../.gitbook/assets/gro-linha-02.png" alt="Matriz de probabilidade por severidade com uma célula marcada"><figcaption><p>Avaliação na matriz</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-linha-02.png" alt="Seção 2. Avaliação com a Exposição marcada com 1, o Tipo de avaliação com 2 e a célula da matriz com 3"><figcaption><p>1: a exposição. 2: o tipo. 3: clique na célula.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -82,7 +82,7 @@ No cartão **Identificação**, clique em **Editar**, informe o responsável e s
 
 Cada medida proposta virou uma ação em **Plano de ação**: complete o 5W2H e a nota GUT. No inventário, clique em **Baixar PGR**. Veja [Criar ou completar uma ação](../plano-acao/criar-acao.md) e [Baixar o PGR](../inventario/baixar-pgr.md).
 
-<figure><img src="../.gitbook/assets/gro-acao-01.png" alt="Plano de ação ordenado pela prioridade GUT"><figcaption><p>Plano de ação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-acao-01.png" alt="Plano de ação com a ordem Por prioridade (GUT) e o botão Nova ação em destaque"><figcaption><p>Plano de ação</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

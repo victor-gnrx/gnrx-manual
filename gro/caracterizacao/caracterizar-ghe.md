@@ -39,9 +39,9 @@ layout:
 {% step %}
 ### Abra o GHE
 
-Em **Gerenciamento de riscos › Caracterização**, escolha a unidade e vá até **Ambiente do GHE** do grupo.
+Em **Gerenciamento de riscos › Caracterização**, escolha a unidade e clique na aba **GHEs**. Cada grupo tem os seus campos e o seu **Salvar**.
 
-<figure><img src="../.gitbook/assets/gro-caracterizacao-ghe-01.png" alt="Ambiente do GHE com ambiente de trabalho, processos, máquinas e produtos químicos"><figcaption><p>Ambiente do GHE</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-caracterizacao-ghe-01.png" alt="Aba GHEs da caracterização com os quatro campos do ambiente e o botão Salvar em destaque"><figcaption><p>Aba GHEs: preencha e salve cada grupo</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

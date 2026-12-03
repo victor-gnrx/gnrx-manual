@@ -45,9 +45,9 @@ No rascunho, no cartão **Identificação**, clique em **Editar**. Abre **Identi
 {% step %}
 ### Confira o que falta
 
-Se algo impedir, aparece o quadro **Para publicar:** com o que falta.
+Se algo impedir, aparece o quadro **Falta para publicar**, com o que falta.
 
-<figure><img src="../.gitbook/assets/gro-publicar-01.png" alt="Quadro Para publicar com as pendências do rascunho"><figcaption><p>Para publicar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-publicar-01.png" alt="Rascunho com o quadro Falta para publicar marcado com 1, Editar com 2 e Publicar com 3"><figcaption><p>1: o que falta. 2: informe o responsável. 3: publique.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

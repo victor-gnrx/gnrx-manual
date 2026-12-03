@@ -41,7 +41,7 @@ layout:
 
 Clique em **Gerenciamento de riscos › Caracterização** e escolha a unidade.
 
-<figure><img src="../.gitbook/assets/gro-caracterizacao-01.png" alt="Lista de unidades na tela Caracterização"><figcaption><p>Escolha a unidade</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-caracterizacao-01.png" alt="Tela Caracterização com a lista de unidades e a primeira em destaque"><figcaption><p>Escolha a unidade</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -49,7 +49,7 @@ Clique em **Gerenciamento de riscos › Caracterização** e escolha a unidade.
 
 Na aba **Estabelecimento**, digite a **CNAE (classe)** com 5 dígitos (ex.: 33.13-9). O GNRx consulta o quadro da NR-4 e sugere o **Grau de risco**.
 
-<figure><img src="../.gitbook/assets/gro-caracterizacao-02.png" alt="Aba Estabelecimento com o CNAE e o grau de risco pelo quadro da NR-4"><figcaption><p>CNAE e grau de risco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-caracterizacao-02.png" alt="Aba Estabelecimento com a CNAE marcada com 1 e o Grau de risco com 2"><figcaption><p>1: digite a CNAE. 2: o grau de risco sugerido.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

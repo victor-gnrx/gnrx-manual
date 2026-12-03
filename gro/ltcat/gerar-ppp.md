@@ -41,7 +41,7 @@ layout:
 
 Em **Gerenciamento de riscos › LTCAT e PPP**, clique em **Gerar PPP** e busque o **Colaborador** (a busca inclui os inativos). Também há o botão **PPP** na linha do [relatório para a folha](relatorio-folha.md) e na ficha do colaborador, em **Estruturas › Colaboradores**.
 
-<figure><img src="../.gitbook/assets/gro-ppp-01.png" alt="Busca de colaborador para gerar o PPP"><figcaption><p>Gerar PPP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-ppp-01.png" alt="Janela Gerar PPP com a busca marcada com 1 e o colaborador com 2"><figcaption><p>1: busque. 2: escolha o colaborador.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

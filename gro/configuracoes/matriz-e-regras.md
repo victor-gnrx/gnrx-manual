@@ -37,7 +37,7 @@ layout:
 
 Clique em **Configurações › Matriz e regras**. Sem ajuste, vale a configuração padrão da GNRx.
 
-<figure><img src="../.gitbook/assets/gro-matriz-01.png" alt="Tela Matriz e regras com a matriz de risco e os níveis"><figcaption><p>Matriz e regras</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-matriz-01.png" alt="Tela Matriz e regras com o botão Nível marcado com 1 e Salvar com 2"><figcaption><p>1: inclua um nível. 2: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

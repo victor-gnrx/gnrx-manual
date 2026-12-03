@@ -41,7 +41,7 @@ layout:
 
 Em **Gerenciamento de riscos › Caracterização**, escolha a unidade e clique em **Enviar imagem**.
 
-<figure><img src="../.gitbook/assets/gro-imagens-01.png" alt="Janela Enviar imagem com o tipo e a legenda"><figcaption><p>Enviar imagem</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-imagens-01.png" alt="Janela Enviar imagem com Escolher imagem marcado com 1, o Tipo com 2 e Enviar com 3"><figcaption><p>1: escolha a imagem. 2: o tipo. 3: envie.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

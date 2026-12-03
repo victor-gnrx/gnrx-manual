@@ -37,7 +37,7 @@ layout:
 
 Clique em **Configurações › Atividades padrão**. A GNRx já traz 20, como trabalho em altura, espaço confinado e soldagem.
 
-<figure><img src="../.gitbook/assets/gro-atividades-padrao-01.png" alt="Atividades padrão com uma atividade da empresa aberta"><figcaption><p>Atividades padrão</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-atividades-padrao-01.png" alt="Atividade da empresa aberta com Riscos marcado com 1, NRs obrigatórias com 2 e Salvar com 3"><figcaption><p>1: os riscos. 2: as NRs. 3: salve.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

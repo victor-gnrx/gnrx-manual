@@ -48,7 +48,7 @@ Clique em **Gerenciamento de riscos › Inventário de riscos** e abra a versão
 
 Clique em **Baixar PGR** para o PDF ou em **Baixar Word** para a cópia editável. Os dois botões só aparecem na versão publicada.
 
-<figure><img src="../.gitbook/assets/gro-baixar-pgr-01.png" alt="Inventário com o botão Baixar PGR"><figcaption><p>Baixar PGR</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-baixar-pgr-01.png" alt="Inventário vigente com os botões Baixar PGR e Baixar Word em destaque"><figcaption><p>Baixar PGR e Baixar Word</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

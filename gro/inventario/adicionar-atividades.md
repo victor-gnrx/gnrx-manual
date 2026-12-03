@@ -41,7 +41,7 @@ layout:
 
 No rascunho, clique em **Adicionar atividades** e escolha o GHE.
 
-<figure><img src="../.gitbook/assets/gro-atividades-01.png" alt="Janela Adicionar atividades ao GHE com uma atividade marcada e a prévia dos riscos"><figcaption><p>Adicionar atividades ao GHE</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-atividades-01.png" alt="Janela Adicionar atividades ao GHE com o GHE marcado com 1, a atividade com 2 e Adicionar ao GHE com 3"><figcaption><p>1: o GHE. 2: marque as atividades. 3: adicione.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -53,9 +53,9 @@ Use **Buscar atividade** e marque uma ou mais. Em **O que entra**, confira os ri
 {% step %}
 ### Adicione ao GHE
 
-Clique em **Adicionar ao GHE**. As linhas novas aparecem destacadas com **Acabou de entrar** e **a avaliar**.
+Clique em **Adicionar ao GHE**. As linhas novas aparecem destacadas, com **Acabou de entrar** e **Pendente de avaliação**.
 
-<figure><img src="../.gitbook/assets/gro-atividades-02.png" alt="Inventário com as linhas recém-adicionadas destacadas e marcadas a avaliar"><figcaption><p>Linhas novas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-atividades-02.png" alt="Inventário com as linhas novas destacadas, com Acabou de entrar e Pendente de avaliação em destaque"><figcaption><p>Linhas novas</p></figcaption></figure>
 {% endstep %}
 {% endstepper %}
 

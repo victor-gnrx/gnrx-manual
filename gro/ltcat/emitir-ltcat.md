@@ -41,7 +41,7 @@ layout:
 
 No rascunho, a seção **Para emitir** lista o que falta: os elementos obrigatórios do laudo (IN 128/2022, art. 276) e os agentes ainda para conferir. Com tudo certo, aparece "Tudo pronto. O laudo pode ser emitido."
 
-<figure><img src="../.gitbook/assets/gro-ltcat-03.png" alt="LTCAT com a lista de pendências para emitir"><figcaption><p>Pendências</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-ltcat-03.png" alt="LTCAT em rascunho com o quadro Para emitir marcado com 1 e Emitir com 2"><figcaption><p>1: o que falta. 2: emita.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

@@ -37,7 +37,7 @@ layout:
 
 Clique em **Gerenciamento de riscos › Modelo do PGR**.
 
-<figure><img src="../.gitbook/assets/gro-modelo-pgr-01.png" alt="Modelo do PGR com a lista de seções e uma seção aberta"><figcaption><p>Modelo do PGR</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-modelo-pgr-01.png" alt="Seções do modelo do PGR com a chave da seção marcada com 1 e Escrever texto próprio com 2"><figcaption><p>1: liga ou desliga a seção. 2: troque o texto.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -51,7 +51,7 @@ Em **Modelo pela norma do setor**, clique em **Usar este modelo** no cartão e c
 
 O cartão em uso mostra "É a base do modelo atual". Depois, você edita como qualquer modelo.
 
-<figure><img src="../.gitbook/assets/gro-modelo-pgr-02.png" alt="Modelos prontos por norma com o botão Usar este modelo"><figcaption><p>Modelos prontos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-modelo-pgr-02.png" alt="Modelos prontos por norma com o botão Usar este modelo em destaque"><figcaption><p>Modelos prontos</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

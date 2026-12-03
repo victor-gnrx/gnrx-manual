@@ -42,7 +42,7 @@ layout:
 
 Clique em **Gerenciamento de riscos › Inventário de riscos** e depois em **Novo rascunho**.
 
-<figure><img src="../.gitbook/assets/gro-rascunho-01.png" alt="Lista de inventários de riscos com a versão, o responsável e a situação"><figcaption><p>Inventário de riscos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-rascunho-01.png" alt="Lista de inventários de riscos com o botão Novo rascunho em destaque"><figcaption><p>Inventário de riscos</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -50,7 +50,7 @@ Clique em **Gerenciamento de riscos › Inventário de riscos** e depois em **No
 
 Escolha a **Unidade**. Deixe marcado **Trazer o que já está nos GHEs da unidade**. Clique em **Criar rascunho**.
 
-<figure><img src="../.gitbook/assets/gro-rascunho-02.png" alt="Janela Novo rascunho de inventário com a opção de trazer o que já está nos GHEs"><figcaption><p>Novo rascunho de inventário</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/gro-rascunho-02.png" alt="Janela Novo rascunho de inventário com a Unidade marcada com 1, a opção de trazer dos GHEs com 2 e Criar rascunho com 3"><figcaption><p>1: a unidade. 2: traga o que já está nos GHEs. 3: crie.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
