@@ -53,9 +53,9 @@ Toque em **Escolher do catálogo** ou **Escrever meu próprio tema**. Escolha a 
 {% step %}
 ### Registre a presença
 
-Use **Rosto** para fotografar cada participante, ou **Mostrar QR** para cada um ler com o app, em **Pendências › DDS**. Se quiser, tire a **Foto de evidência**.
+Use **Rosto** para fotografar cada participante, ou **Mostrar QR** para cada um ler com o app, em **Pendências › DDS**. Em **Fotos**, toque em **Tirar foto** para registrar a evidência. Sem internet, a foto fica no celular e sobe quando a conexão voltar.
 
-<figure><img src="../.gitbook/assets/app-dds-02.png" alt="DDS em andamento no aplicativo com a presença, os botões Rosto e Mostrar QR e a Foto de evidência"><figcaption><p>Presença no DDS</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/app-dds-02.png" alt="DDS em andamento no aplicativo com os botões Mostrar QR e Rosto, a presença e a seção Fotos com Tirar foto"><figcaption><p>Presença no DDS</p></figcaption></figure>
 {% endstep %}
 
 {% step %}

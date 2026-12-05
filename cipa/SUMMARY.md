@@ -68,6 +68,7 @@
 ## Mandatos
 
 * [Acompanhar o mandato](mandatos/acompanhar-mandato.md)
+* [Importar o mandato vigente](mandatos/importar-mandato-vigente.md)
 * [Conduzir as reuniões da CIPA](mandatos/agendar-reuniao.md)
 * [Assinar uma ata](atas/assinar-ata.md)
 * [Assinar a ata pelo aplicativo](atas/assinar-ata-pelo-app.md)
